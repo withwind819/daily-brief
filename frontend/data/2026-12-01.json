@@ -1,0 +1,670 @@
+{
+"date": "2026-12-01",
+"total": 94,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "AI 产品上线后，第一批用户从哪里来？",
+"link": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796151599.0
+},
+{
+"source": "InfoQ 中国",
+"title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
+"link": "https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796144105.0
+},
+{
+"source": "InfoQ 中国",
+"title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+"link": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796138952.0
+},
+{
+"source": "InfoQ 中国",
+"title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+"link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796137337.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+"link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796134272.0
+},
+{
+"source": "InfoQ 中国",
+"title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+"link": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796133600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1",
+"link": "https://www.infoq.cn/article/8jgQZPlA5o7NQmuxbEyg?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796132883.0
+},
+{
+"source": "InfoQ 中国",
+"title": "阶跃发布新一代旗舰模型 Step 5！采用稀疏MoE架构，总参约600B",
+"link": "https://www.infoq.cn/article/hL8iKSwtz4mQ1Vjf3T5W?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796132708.0
+},
+{
+"source": "InfoQ 中国",
+"title": "模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑",
+"link": "https://www.infoq.cn/article/y4HX42UICFaJpPV1rkhE?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796130000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "支持 200 多项服务，CloudFormation 测试通过率却不到五分之一：AWS Emulator 能替代 LocalStack 吗？",
+"link": "https://www.infoq.cn/article/IN2duNcU6q4e1E8pRv8Q?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796126400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量",
+"link": "https://www.infoq.cn/article/2lD2HAAcxyIiD3tkx6KI?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796122800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+"link": "https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796121799.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+"link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+"summary": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chie…",
+"published": 1796121431.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+"link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+"summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and secur…",
+"published": 1796120716.0
+},
+{
+"source": "InfoQ 中国",
+"title": "智能体系统的风险归因与防御｜AICon北京",
+"link": "https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796119200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Cloudflare 的后量子 GeoKey Manager 进入封闭测试阶段，暂不支持基于属性加密",
+"link": "https://www.infoq.cn/article/CYZFjG3K0zKY5Wb7CWf8?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796119200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Rust 版本号迈入三位数，等了十年的Never类型终于落地",
+"link": "https://www.infoq.cn/article/HpY0MsOXewp2AhGzWXyV?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796119130.0
+},
+{
+"source": "量子位",
+"title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+"link": "https://www.qbitai.com/2026/12/514193.html",
+"summary": "用更少的Token，兑现更强的智能。",
+"published": 1796117953.0
+},
+{
+"source": "InfoQ 中国",
+"title": ".NET MAUI 11 默认改用 CoreCLR，Android x86 支持退场：升级要注意什么？",
+"link": "https://www.infoq.cn/article/9hD4HayGOLc0XKS1kNQk?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796117747.0
+},
+{
+"source": "量子位",
+"title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+"link": "https://www.qbitai.com/2026/12/514133.html",
+"summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+"published": 1796117158.0
+},
+{
+"source": "InfoQ 中国",
+"title": "当 Agent 开发的门槛越来越低，企业规模化应用的门槛在哪里？",
+"link": "https://www.infoq.cn/article/KLWAP1ueDfRiiSuN23lX?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796115600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "产品缺客户？企业缺产品？极客绽放加速器全球招募启动！",
+"link": "https://www.infoq.cn/article/xzBbxz7LttgXmpbMLcxV?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796113080.0
+},
+{
+"source": "量子位",
+"title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+"link": "https://www.qbitai.com/2026/12/514127.html",
+"summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+"published": 1796101379.0
+},
+{
+"source": "量子位",
+"title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+"link": "https://www.qbitai.com/2026/12/514115.html",
+"summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+"published": 1796097675.0
+},
+{
+"source": "量子位",
+"title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+"link": "https://www.qbitai.com/2026/12/514071.html",
+"summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+"published": 1796096757.0
+},
+{
+"source": "量子位",
+"title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+"link": "https://www.qbitai.com/2026/12/514038.html",
+"summary": "不必从头训模型",
+"published": 1796085623.0
+},
+{
+"source": "量子位",
+"title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+"link": "https://www.qbitai.com/2026/12/514008.html",
+"summary": "全球AI前沿研究，又盯上了游戏",
+"published": 1796085192.0
+},
+{
+"source": "HN AI 热门",
+"title": "GPT-6 Astra sabotages AI safety efforts",
+"link": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+"summary": "Article URL: https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/ Comments URL: https://news.ycombinator.com/item?id=50708911 Points: 88 # Comments: 35",
+"published": 1796084535.0
+}
+],
+"科技": [
+{
+"source": "36氪",
+"title": "双杰电气：国家电网恢复公司投标资格",
+"link": "https://36kr.com/newsflashes/4093568605618692?f=rss",
+"summary": "36氪获悉，双杰电气公告，国家电网自2026年12月1日起，恢复了公司在其系统内对全部品类的投标资格（山东省内箱式变电站品类除外）。",
+"published": 1796123599.0
+},
+{
+"source": "36氪",
+"title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
+"link": "https://36kr.com/newsflashes/4093567692227328?f=rss",
+"summary": "36氪获悉，东山精密在互动平台表示，公司2026年三季度1.6T光模块产品主要做客户测试验证，四季度起进入相对批量出货。",
+"published": 1796123543.0
+},
+{
+"source": "36氪",
+"title": "对话《星布谷地》丨最有活人感的生活模拟游戏要来了？",
+"link": "https://36kr.com/p/4093515614880514?f=rss",
+"summary": "文丨果脯 今早，米哈游新作《星布谷地》正式开启预下载。同步放出的，还有产品团队长达30分钟的幕后纪录片。 《星布谷地》纪录片 不得不说，作为继「原崩绝」后的新作，《星布谷地》的气质实在特别——它没有选择公司以往擅长的领域，选择了生活模拟赛道，并放弃了一贯的抽卡系统，甚至看起来压根不二次元。 但从公司角度看，《星布谷地》无疑是米哈游布局中的重要产品。它立项于《原神》成功后不久，由公司元老级员工CiCi担任制作人，前后估计开发了5年左右。在游戏公测前瞻节目里，CEO刘伟也登场站台…",
+"published": 1796123486.0
+},
+{
+"source": "36氪",
+"title": "申菱环境：拟投建“新一代液冷算力基础设施智造基地项目”",
+"link": "https://36kr.com/newsflashes/4093564360688129?f=rss",
+"summary": "36氪获悉，申菱环境公告，拟投资建设“新一代液冷算力基础设施智造基地项目”，项目总投资不少于20亿元。",
+"published": 1796123340.0
+},
+{
+"source": "36氪",
+"title": "格科微：0.5微米2亿像素图像传感器产品实现量产出货",
+"link": "https://36kr.com/newsflashes/4093563116519945?f=rss",
+"summary": "36氪获悉，格科微公告，近日，公司0.5微米2亿像素图像传感器产品实现量产出货。截至目前，公司5000万像素图像传感器产品已累计实现出货超2亿颗。0.5微米2亿像素图像传感器产品量产出货，进入品牌手机后主摄市场，有助于巩固和提升公司的核心竞争力。",
+"published": 1796123264.0
+},
+{
+"source": "36氪",
+"title": "通用电梯：拟2.31亿元收购凡贤电子60%股权",
+"link": "https://36kr.com/newsflashes/4093559738270466?f=rss",
+"summary": "36氪获悉，通用电梯公告，公司拟以现金收购苏州凡贤电子科技有限公司（简称“凡贤电子”）60%的股权，交易对价2.31亿元。交易完成后，凡贤电子将成为公司的控股子公司。",
+"published": 1796123058.0
+},
+{
+"source": "36氪",
+"title": "上海：推动多主体投资、多渠道供给保障性租赁住房",
+"link": "https://36kr.com/newsflashes/4093557561541378?f=rss",
+"summary": "36氪获悉，上海市人民政府办公厅印发《关于加快发展上海市保障性租赁住房的实施意见》，意见提出，统筹考虑人口、产业、土地和重点发展区域，发挥政府引导和市场机制作用，深挖潜力，推动多主体投资、多渠道供给保障性租赁住房。加强保障性租赁住房空间规划，重点在新城等人口导入区域、产业园区及周边、轨道交通站点附近布局，强化供需适配，促进产城融合、职住平衡。继续推进利用集体经营性建设用地、企事业单位自有土地、产业园区配套用地、新供应国有建设用地和存量闲置房屋，新建、配建、改建保障性租赁住房。…",
+"published": 1796122925.0
+},
+{
+"source": "36氪",
+"title": "从行业出发，43位商业大咖给出的关键词背后是怎样的2026｜WISE2026商业之王",
+"link": "https://36kr.com/p/4093557312029188?f=rss",
+"summary": "平时，我们大多从自己熟悉的行业出发，理解这一年发生的事。每年WISE，我们都会向来自不同领域的嘉宾征集“年度关键词”。把这些词和解读放在一起，是想让大家看看，同行在想什么，其他行业的人又在经历什么。也许有些你平时没留意的变化，正是别人这一年最在意的事。和我们一起看到2026年商业的不同侧面。 人工智能与产业应用：从回答问题到完成任务 一个智能体能不能把事情办完？要跟进一段行程、参与一次教学协作，它得记得事情的前因后果，也得知道用户愿意把哪些行动交给它。“记忆模型”和“代理权”…",
+"published": 1796122924.0
+},
+{
+"source": "The Verge",
+"title": "Is this working?",
+"link": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+"summary": "Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are protocols and rules and core values, yet there is also an opaque …",
+"published": 1796122802.0
+},
+{
+"source": "36氪",
+"title": "具身智能，先落在轮子上 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4093524118422281?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796122701.0
+},
+{
+"source": "36氪",
+"title": "太空算力爆火一年：从哪里来，要到哪里去 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4093547699208713?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796122561.0
+},
+{
+"source": "36氪",
+"title": "“重做一遍”的想象力 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4093510297240321?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796122498.0
+},
+{
+"source": "36氪",
+"title": "艾比森：拟1亿元—2亿元回购公司股份",
+"link": "https://36kr.com/newsflashes/4093550058832648?f=rss",
+"summary": "36氪获悉，艾比森公告，拟以不低于1亿元且不超过2亿元回购公司股份，回购价格不超过15.37元/股，回购的股份用于员工持股计划或股权激励、维护公司价值及股东权益。",
+"published": 1796122467.0
+},
+{
+"source": "爱范儿",
+"title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+"link": "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "把「摄影机」装进口袋之后#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796122451.0
+},
+{
+"source": "36氪",
+"title": "特朗普据悉正考虑让美国政府入股英伟达",
+"link": "https://36kr.com/newsflashes/4093546683663105?f=rss",
+"summary": "12月1日，据报道，特朗普正考虑让美国政府入股英伟达。（界面）",
+"published": 1796122261.0
+},
+{
+"source": "36氪",
+"title": "飞亚达：机器人领域业务仍处培育发展期，前三季收入占比不足5%",
+"link": "https://36kr.com/newsflashes/4093545998877193?f=rss",
+"summary": "36氪获悉，飞亚达公告，公司关注到近期市场对机器人概念关注度较高，相关板块市场表现活跃。目前公司机器人领域业务的主要产品为精密减速器及精密结构件，该业务仍处于培育发展期，2026年前三季度机器人领域业务收入占公司整体营业收入比例不足5%，预计短期内不会对公司经营业绩产生重大影响。",
+"published": 1796122219.0
+},
+{
+"source": "36氪",
+"title": "向上，然后算账 商业航天，正在穿越的黄金航程 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4093450944660225?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796121800.0
+},
+{
+"source": "36氪",
+"title": "山鹰国际：程俊拟要约收购公司5%股份",
+"link": "https://36kr.com/newsflashes/4093538798289671?f=rss",
+"summary": "36氪获悉，山鹰国际公告，公司当日收到收购人程俊出具的要约收购报告书。程俊拟向公司全体股东发出部分要约，要约收购股份数量为3.1亿股，要约收购价格为1.18元/股。此次要约收购完成后，收购人将最多持有公司3.1亿股股份，占公司已发行股份总数的5%。",
+"published": 1796121780.0
+},
+{
+"source": "36氪",
+"title": "ST沈化：12月3日起撤销其他风险警示",
+"link": "https://36kr.com/newsflashes/4093535867405064?f=rss",
+"summary": "36氪获悉，ST沈化公告，公司股票将于12月2日停牌一天，12月3日开市起复牌并撤销其他风险警示，证券简称由“ST沈化”变更为“沈阳化工”，股票交易的日涨跌幅限制为10%。",
+"published": 1796121601.0
+},
+{
+"source": "36氪",
+"title": "英伟达宣布推出全新开源产品组合Aerial Sense",
+"link": "https://36kr.com/newsflashes/4093534575280642?f=rss",
+"summary": "英伟达宣布推出全新开源产品组合NVIDIA Aerial Sense，其可从5G（以及未来的 6G）信号中提取信息，从而在无需专用雷达硬件的情况下，实现对物体的检测、追踪与定位。Aerial Sense包含软件、开发工具、数据集和示例应用程序，旨在帮助开发者构建并评估感知服务。通过采用包括Neural MTI（该技术有助于检测和跟踪移动目标）在内的AI技术，NVIDIA Aerial Sense的检测精度相比未经加速的方法最高可提升1.4倍。（界面）",
+"published": 1796121522.0
+},
+{
+"source": "36氪",
+"title": "华达科技：拟定增募资不超10.2亿元，用于商用车压铸零部件等项目",
+"link": "https://36kr.com/newsflashes/4093531297383168?f=rss",
+"summary": "36氪获悉，华达科技公告，拟募资不超10.2亿元，用于商用车压铸零部件生产基地建设项目、挤压零部件生产基地建设项目、冲压零部件生产基地技术改造项目、新兴领域金属部件研发项目以及补充流动资金。",
+"published": 1796121322.0
+},
+{
+"source": "36氪",
+"title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+"link": "https://36kr.com/p/4093529413730819?f=rss",
+"summary": "每年WISE，36氪都会回看这一年商业发生了什么，也追问哪些变化可能塑造未来。11月28日，WISE2026商业之王大会在北京亦庄收官。把这三天聊到的变化放进更长的时间里，我们想问：今天发生的事，哪些会成为未来二十年的起点？ 11月28日傍晚，北京亦庄，随着WISE2026年度关键词发布，为期三天的WISE2026商业之王大会落幕。这场大会由36氪主办，以「请以我的名字呼唤我」为主题，带来80余场商业对话、2000平米未来之城展区、数百家企业现场对接，以及「具身智能&文商旅」…",
+"published": 1796121272.0
+},
+{
+"source": "36氪",
+"title": "英伟达：美光拟在美投资超2500亿美元用于先进半导体存储器制造和研发",
+"link": "https://36kr.com/newsflashes/4093528321327624?f=rss",
+"summary": "英伟达表示，美光科技宣布将在爱达荷州、纽约州和弗吉尼亚州投入超过2500亿美元，用于先进半导体存储器制造和研发，预计将支持美国境内超过9万个就业岗位。（界面）",
+"published": 1796121140.0
+},
+{
+"source": "36氪",
+"title": "一张账单的距离：AI公司从技术到收入还差什么",
+"link": "https://36kr.com/p/4093523650953984?f=rss",
+"summary": "两张图片，一段五秒钟的视频，累计税前费用0.48美元。 这是11月26日Airwallex 空中云汇AI Revenue Lab上海站上的一段产品演示。Airwallex 空中云汇Billing全球产品负责人Sean Li虚构了一家AI公司的收费过程。模拟界面里，用Fast模型、标准强度生成两张图片，费用为0.08美元；再生成五秒视频，增加0.40美元。后台随之留下每项任务的模型、用量、单价和费用明细。 这笔看似微不足道模拟费用，展示了AI商业化正在面对的复杂性。同样一张图片…",
+"published": 1796121098.0
+},
+{
+"source": "36氪",
+"title": "机构今日买入福晶科技等23股，卖出冰山冷热2.91亿元",
+"link": "https://36kr.com/newsflashes/4093525672641030?f=rss",
+"summary": "盘后数据显示，12月1日龙虎榜中，共52只个股出现了机构的身影，有23只股票呈现机构净买入，29只股票呈现机构净卖出。当天机构净买入前三的股票分别是福晶科技、莲花控股、超声电子，净买入金额分别为4.83亿元、1.81亿元、1.71亿元。当天机构净卖出前三的股票分别是冰山冷热、金海通、腾景科技，净卖出金额分别为2.91亿元、2.27亿元、1.53亿元。（第一财经）",
+"published": 1796120979.0
+},
+{
+"source": "36氪",
+"title": "英伟达与Cerebras合作加速AI智能体推理，采用双阶段计算架构",
+"link": "https://36kr.com/newsflashes/4093521140466440?f=rss",
+"summary": "英伟达与人工智能芯片公司Cerebras宣布合作，通过整合英伟达加速计算技术与Cerebras晶圆级引擎（Wafer Scale Engines），加速AI智能体推理，并为不同计算负载提供差异化服务。双方将围绕推理软件及机架级系统开展联合工程合作。初期部署方案将采用英伟达GB300 NVL72机架处理提示词（Prompt）处理阶段，并搭配Cerebras CS-3系统实现高速Token生成，由英伟达Dynamo软件协调两个阶段的计算任务。双方计划于2027年推出下一代方案，纳…",
+"published": 1796120702.0
+},
+{
+"source": "36氪",
+"title": "蔚来：第三季度营收339.5亿元，同比增长55.8%",
+"link": "https://36kr.com/newsflashes/4093512724349704?f=rss",
+"summary": "36氪获悉，蔚来发布2026年第三季度财报，财报显示，三季度总营收339.5亿元，同比增长55.8%；毛利总额58.5亿元，同比增长93.6%。三季度公司综合毛利率17.2%，同比增长3.3个百分点，整车毛利率17.2%，同比增长2.5个百分点，其他销售毛利率17.9%，同比增长10.1个百分点。前三季度总营收916.2亿元，同比增长73.4%；前三季度毛利总额166.2亿元，同比增长184.5%。",
+"published": 1796120188.0
+},
+{
+"source": "36氪",
+"title": "英伟达宣布与合作伙伴拟在美国生产最高5000亿美元先进计算基础设施",
+"link": "https://36kr.com/newsflashes/4093510420988424?f=rss",
+"summary": "12月1日，英伟达宣布，正与供应链合作伙伴共同扩大计算系统及组件在美国的生产规模，从而创造新的制造业岗位。为了帮助更多美国人做好建设与运营计算基础设施的职业准备，英伟达还宣布将与行业及高校合作伙伴共同推出新的培训计划。英伟达表示，预计到2026年，美国数据中心的投资将支撑超过30万个美国制造业就业岗位。作为这一建设计划的一部分，英伟达及其合作伙伴计划在美国生产价值高达5000亿美元的先进计算基础设施。（界面）",
+"published": 1796120048.0
+},
+{
+"source": "36氪",
+"title": "英伟达：AI基础设施建设预计2026年为美国GDP贡献4850亿美元，支持超10万个就业岗位",
+"link": "https://36kr.com/newsflashes/4093509069112065?f=rss",
+"summary": "英伟达表示，预计2026年由英伟达带动的AI需求将为美国国内生产总值（GDP）贡献4850亿美元，英伟达芯片支持的AI基础设施将支撑超过10万个就业岗位。相关岗位包括电工、管道工、暖通空调技术人员、建筑工人及供应链从业人员。（财联社）",
+"published": 1796119965.0
+},
+{
+"source": "36氪",
+"title": "雪祺电气：拟3000万元—5000万元回购公司股份",
+"link": "https://36kr.com/newsflashes/4093506006614528?f=rss",
+"summary": "36氪获悉，雪祺电气公告，拟3000万元—5000万元回购公司股份，用于股权激励或员工持股计划，回购股份的价格不超过15.5元/股。",
+"published": 1796119778.0
+},
+{
+"source": "The Verge",
+"title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+"link": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+"summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, an…",
+"published": 1796119200.0
+},
+{
+"source": "36氪",
+"title": "联想AI主机产品负责人孙科：联想AI主机P7：本地千亿大模型，专业AI生产力中心",
+"link": "https://36kr.com/p/4093490403967746?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796118958.0
+},
+{
+"source": "36氪",
+"title": "具身智能的下一程 从“看得见”到“用得上” | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4093381477106441?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796117215.0
+},
+{
+"source": "爱范儿",
+"title": "后 AI 时代，创造力即生产力",
+"link": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796116134.0
+},
+{
+"source": "少数派",
+"title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+"link": "https://sspai.com/post/119862",
+"summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+"published": 1796116125.0
+},
+{
+"source": "Solidot",
+"title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+"link": "https://www.solidot.org/story?sid=86038",
+"summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较…",
+"published": 1796115506.0
+},
+{
+"source": "TechCrunch",
+"title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+"link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+"summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+"published": 1796113800.0
+},
+{
+"source": "TechCrunch",
+"title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+"link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+"summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+"published": 1796112000.0
+},
+{
+"source": "Solidot",
+"title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
+"link": "https://www.solidot.org/story?sid=86037",
+"summary": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发者会递交大量 Demo。Valve 表示正投入更多时间进行改进，但这些措施无法在 2 月前准备就绪。Valve 还将增聘人员应对激增的审核。Valve 没有在公…",
+"published": 1796111003.0
+},
+{
+"source": "少数派",
+"title": "往返日本数次，这是我的东京购物地图",
+"link": "https://sspai.com/post/119848",
+"summary": "Hello Tokyo，下次我再带着空行李与你相见。查看全文",
+"published": 1796108400.0
+},
+{
+"source": "TechCrunch",
+"title": "Eight Sleep offers free replacements after update disables some of its older devices",
+"link": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+"summary": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+"published": 1796108080.0
+},
+{
+"source": "Solidot",
+"title": "洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品",
+"link": "https://www.solidot.org/story?sid=86036",
+"summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Ke…",
+"published": 1796107891.0
+},
+{
+"source": "Solidot",
+"title": "火星陨石中发现石榴石",
+"link": "https://www.solidot.org/story?sid=86035",
+"summary": "在藏于加拿大皇家安大略博物馆的一颗火星陨石内部，科学家意外挖出了一座微观尺度的地质宝库。研究团队在分析编号为 NWA 8171 的火星陨石时，于一块比罂粟籽还要微小的岩石碎片中，首度发现了几颗极为罕见的石榴石晶粒。这不仅是人类历史上第一次在火星样本中确认石榴石的存在，更为这颗红色行星的古老地质史抛出了一连串耐人寻味的谜团。这项发现之所以让行星科学界振奋不已，是因为在地球上，石榴石是极为经典的变质岩矿物，通常需要经历剧烈的高温、高压或热流体作用才能孕育而生，而科学家过去从未在火…",
+"published": 1796105119.0
+},
+{
+"source": "TechCrunch",
+"title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+"link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+"summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+"published": 1796104800.0
+},
+{
+"source": "The Verge",
+"title": "The best last-minute deals to grab for Cyber Monday",
+"link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+"summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our gui…",
+"published": 1796104800.0
+},
+{
+"source": "Solidot",
+"title": "TikTok 上的反疫苗阴谋论",
+"link": "https://www.solidot.org/story?sid=86034",
+"summary": "西班牙研究人员分析了 TikTok 上的西班牙语反疫苗阴谋论。将疫苗视为生物武器、声称精英阶层企图借此控制人口，或是宣扬制药行业为牟取暴利而隐瞒真相——这些都是研究团队在分析 TikTok 反疫苗视频时发现的典型阴谋论。研究人员指出，分析西方富裕社会中的反疫苗现象，不仅有助于剖析社会极化与反科学话语，还能帮助理解诸如“地平说”等奇特的社会思潮。与政治或经济等允许存在多元观点的议题不同，科学以实证为依据；WHO 的数据表明，过去 50 年间疫苗已挽救了超过 1.46 亿名儿童的…",
+"published": 1796103959.0
+},
+{
+"source": "爱范儿",
+"title": "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」",
+"link": "https://www.ifanr.com/1696879?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "榨取机器人的剩余价值。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796099795.0
+},
+{
+"source": "爱范儿",
+"title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
+"link": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "好的系统基建，本来就该让开发者忘记基建的存在#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796097905.0
+},
+{
+"source": "爱范儿",
+"title": "突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时",
+"link": "https://www.ifanr.com/1696846?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "密码学不存在了？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796095359.0
+},
+{
+"source": "The Verge",
+"title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+"link": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+"summary": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Sp…",
+"published": 1796094776.0
+},
+{
+"source": "爱范儿",
+"title": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
+"link": "https://www.ifanr.com/1696839?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "具身智能最终还是要落在应用端，那就需要开发者。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796094614.0
+},
+{
+"source": "少数派",
+"title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
+"link": "https://sspai.com/post/119006",
+"summary": "你可能没见过的联想掌上电脑。查看全文",
+"published": 1796093925.0
+},
+{
+"source": "The Verge",
+"title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
+"link": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+"summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, wh…",
+"published": 1796093213.0
+},
+{
+"source": "The Verge",
+"title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+"link": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+"summary": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts …",
+"published": 1796086800.0
+},
+{
+"source": "The Verge",
+"title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+"link": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+"summary": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. The 44mm variant, meanwhile, is…",
+"published": 1796085870.0
+},
+{
+"source": "少数派",
+"title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+"link": "https://sspai.com/post/119840",
+"summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
+"published": 1796084488.0
+},
+{
+"source": "爱范儿",
+"title": "早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价",
+"link": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· Google 承认误封开发者账号，将扩大短信自助解封范围 · Cursor 桌面版更名为 Grok Build · 奕境汽车与宇树签约，机器人将进店做导购#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796083354.0
+},
+{
+"source": "The Verge",
+"title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+"link": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+"summary": "Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.49 at Best Buy, a nice discount from its usual price…",
+"published": 1796083200.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform",
+"link": "https://siliconangle.com/2026/12/01/dell-adds-nvidia-gpu-acceleration-and-agent-access-controls-to-its-ai-data-platform/",
+"summary": "Dell Technologies Inc. today announced a set of new capabilities for the Dell AI Data Platform, including graphics processing unit acceleration for its data engines and a reference architecture for governing how artificial intelligence agen…",
+"published": 1796119205.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals",
+"link": "https://siliconangle.com/2026/12/01/interhuman-launches-inter-2-deep-an-ai-model-that-explains-how-it-reads-social-signals/",
+"summary": "Danish social intelligence startup Interhuman AI ApS today launched Inter-2 Deep, a new audiovisual artificial intelligence model that it says can identify social signals such as hesitation, confidence and engagement. What sets the model ap…",
+"published": 1796115602.0
+},
+{
+"source": "SiliconANGLE",
+"title": "After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents",
+"link": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
+"summary": "Swiss artificial intelligence startup Visium SA has spent the best part of eight years showing select customers how AI can transform laboratory work. Now, after raising outside funding for the first time, it’s planning to show what it can d…",
+"published": 1796108448.0
+},
+{
+"source": "SiliconANGLE",
+"title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+"link": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+"summary": "Artificial intelligence agents come a long way in a short space of time, but Amazon Web Services Inc. believes there’s still room for improvement. Not only should they be able to generate more code, faster, but they should also make sure th…",
+"published": 1796095824.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Backups aren’t enough: Dreeze makes the case for application recovery in the cloud",
+"link": "https://siliconangle.com/2026/11/30/application-recovery-dreeze-says-backups-alone-fall-short-awsreinvent/",
+"summary": "Application recovery is becoming the weak link in cloud cyber resilience. Restoring data alone no longer brings the business back online when an app also depends on networks, identities, secrets and third-party services. That gap is the mar…",
+"published": 1796089662.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Satellite developer Kepler raises $430M in funding",
+"link": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+"summary": "Kepler Communications Inc. today announced that it has closed a $430 million funding round led by Georgian. The investment firm was joined by the Canada Infrastructure Bank, General Catalyst Managing Director Deep Nishar and several others.…",
+"published": 1796089343.0
+},
+{
+"source": "SiliconANGLE",
+"title": "IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production",
+"link": "https://siliconangle.com/2026/11/30/watsonx-orchestrate-ibm-s-four-pillar-ai-operating-model-awsreinvent/",
+"summary": "Enterprise AI has moved past the model race. The harder problem is running agents, legacy applications and live data as one system. Orchestration layers such as watsonx Orchestrate from International Business Machines Corp. are taking on th…",
+"published": 1796087172.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Satelyx closes Headline Asia-led round to bring a Raspberry Pi-style model to space",
+"link": "https://siliconangle.com/2026/11/30/satelyx-closes-headline-asia-led-round-to-bring-a-raspberry-pi-style-model-to-space/",
+"summary": "Space infrastructure startup Satelyx Holdings Ltd. today announced that it has closed a strategic investment round of an undisclosed amount led by Headline Asia to support its plan to bring a Raspberry Pi-style developer model to space. Bas…",
+"published": 1796083228.0
+}
+]
+}
+}

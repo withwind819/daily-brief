@@ -1,8 +1,127 @@
 {
 "date": "2026-11-30",
-"total": 31,
+"total": 105,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+"link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+"summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand c…",
+"published": 1796068835.0
+},
+{
+"source": "HN AI 热门",
+"title": "CrowdGPT – A Collaboratively Trained AI",
+"link": "https://www.crowdgpt.net/",
+"summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 477 # Comments: 187",
+"published": 1796068081.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+"link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+"summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather for…",
+"published": 1796067488.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+"link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+"summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. Th…",
+"published": 1796065831.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "AI has helped crack the No. 1 problem in math. What now?",
+"link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+"summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the Uni…",
+"published": 1796062747.0
+},
+{
+"source": "HN AI 热门",
+"title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+"link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+"summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 227 # Comments: 185",
+"published": 1796062305.0
+},
+{
+"source": "InfoQ 中国",
+"title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
+"link": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796062211.0
+},
+{
+"source": "InfoQ 中国",
+"title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
+"link": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796060716.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Here’s what you need to know about AI’s potential threat to encryption",
+"link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+"summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a math…",
+"published": 1796056830.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+"link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+"summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the governm…",
+"published": 1796050518.0
+},
+{
+"source": "量子位",
+"title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+"link": "https://www.qbitai.com/2026/11/513962.html",
+"summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
+"published": 1796049813.0
+},
+{
+"source": "The Decoder",
+"title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+"link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+"summary": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. I…",
+"published": 1796048594.0
+},
+{
+"source": "The Decoder",
+"title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+"link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+"summary": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder.",
+"published": 1796047033.0
+},
+{
+"source": "The Decoder",
+"title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+"link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+"summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The D…",
+"published": 1796046995.0
+},
+{
+"source": "HN AI 热门",
+"title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+"link": "https://weights-as-code.pages.dev/",
+"summary": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 513 # Comments: 173",
+"published": 1796043619.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Greater Zurich: A frontier lab for physical AI",
+"link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+"summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot c…",
+"published": 1796043600.0
+},
+{
+"source": "HN AI 热门",
+"title": "AI is now smarter than me",
+"link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+"summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 246 # Comments: 246",
+"published": 1796043400.0
+},
 {
 "source": "InfoQ 中国",
 "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
@@ -32,14 +151,287 @@
 "published": 1796032800.0
 },
 {
+"source": "MIT科技评论 AI",
+"title": "AI learns from us. How can we learn from AI?",
+"link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+"summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and th…",
+"published": 1796032800.0
+},
+{
 "source": "InfoQ 中国",
 "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
 "link": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796032422.0
+},
+{
+"source": "量子位",
+"title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+"link": "https://www.qbitai.com/2026/11/513919.html",
+"summary": "",
+"published": 1796028761.0
+},
+{
+"source": "量子位",
+"title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+"link": "https://www.qbitai.com/2026/11/513915.html",
+"summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+"published": 1796027877.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Netomi unlocks the agentic web for the enterprise",
+"link": "https://openai.com/business/customer-stories/netomi-2026",
+"summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+"published": 1796025600.0
+},
+{
+"source": "OpenAI 博客",
+"title": "People must remain in control of the future",
+"link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+"summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+"published": 1795996800.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+"link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+"summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+"published": 1795996800.0
 }
 ],
 "科技": [
+{
+"source": "TechCrunch",
+"title": "Allstate’s tech outage enters second week as some systems come back online",
+"link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+"summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+"published": 1796081245.0
+},
+{
+"source": "TechCrunch",
+"title": "Nine European gadgets worth gifting this holiday season",
+"link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+"summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+"published": 1796078440.0
+},
+{
+"source": "爱范儿",
+"title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
+"link": "https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "「我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它。」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796076960.0
+},
+{
+"source": "TechCrunch",
+"title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+"link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+"summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+"published": 1796073460.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+"link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+"summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+"published": 1796072395.0
+},
+{
+"source": "TechCrunch",
+"title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+"link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+"summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+"published": 1796069368.0
+},
+{
+"source": "TechCrunch",
+"title": "Automattic’s troubles continue with more layoffs, sources say",
+"link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+"summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+"published": 1796066097.0
+},
+{
+"source": "TechCrunch",
+"title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+"link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+"summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+"published": 1796059704.0
+},
+{
+"source": "TechCrunch",
+"title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+"link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+"summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+"published": 1796058000.0
+},
+{
+"source": "TechCrunch",
+"title": "Google backtracks on controversial AI training policy",
+"link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+"summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+"published": 1796057081.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia tightens chip controls with new hires and tracking requirements",
+"link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+"summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+"published": 1796055345.0
+},
+{
+"source": "TechCrunch",
+"title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+"link": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+"summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+"published": 1796054758.0
+},
+{
+"source": "TechCrunch",
+"title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+"link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+"summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+"published": 1796054385.0
+},
+{
+"source": "TechCrunch",
+"title": "Most adults would rather quit social media than comply with digital ID age checks",
+"link": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+"summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age-checking rules.",
+"published": 1796054266.0
+},
+{
+"source": "TechCrunch",
+"title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+"link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+"summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+"published": 1796053519.0
+},
+{
+"source": "TechCrunch",
+"title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+"link": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+"summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+"published": 1796052600.0
+},
+{
+"source": "Solidot",
+"title": "Signal 将阻止 AI 助手通过屏幕读取消息",
+"link": "https://www.solidot.org/story?sid=86033",
+"summary": "越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 AI 助手读取屏幕内容。在 Android 上，Signal 采取的应对措施是当 AI 助手首次尝试读取 Signal 屏幕内容时，自动开启屏幕安全（Scree…",
+"published": 1796052313.0
+},
+{
+"source": "TechCrunch",
+"title": "Apple strikes deals with news publishers to make Siri AI more useful",
+"link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+"summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+"published": 1796051153.0
+},
+{
+"source": "Solidot",
+"title": "罕见基因突变对身高影响最多高达 17 厘米",
+"link": "https://www.solidot.org/story?sid=86032",
+"summary": "美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。为系统探究罕见突变对身高的作用，研究团队收集了 140 万成年人的测序数据与身高信息，重点分析了 DNA 的蛋白质编码区，并通过一系列测试，找出身高与常见及罕见基因突变之间的…",
+"published": 1796049602.0
+},
+{
+"source": "Solidot",
+"title": "加纳金融系统在遭网络攻击后限制取款",
+"link": "https://www.solidot.org/story?sid=86031",
+"summary": "在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。央行以及网络安全部门表示正在评估局势，致力于恢复各项服务。银行已被要求延长营业时间，以缓解金融机构所面临的压力。受网络攻击影响，数字支付服务中断数日，很多客户无法访问其账户。央行表示，客户资金未遭到篡改，各银行正在密切监控所有交易。",
+"published": 1796049201.0
+},
+{
+"source": "爱范儿",
+"title": "L3 级架构，是长期主义的起点",
+"link": "https://www.ifanr.com/1696749?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "好的智能汽车，不该只在发布会上「聪明」。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796040486.0
+},
+{
+"source": "Solidot",
+"title": "新百伦日本逾 370 万客户信息泄露",
+"link": "https://www.solidot.org/story?sid=86030",
+"summary": "新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。泄露的数据包括客户号码、性别、出生日期、所购商品名称以及哈希处理过的电邮地址。新百伦称哈希数据无法解密，但未披露使用的哈希算法。它将直接通过电子邮件联系受影响的客户，并提醒客户：公司绝不会通过电话、电子邮件、短信等通讯方式索要银行账户信息、信用卡信息、PIN 码、验证码、密码或此类敏感信息。它建议客户警惕冒充新百伦的钓鱼邮件。KAR…",
+"published": 1796037249.0
+},
+{
+"source": "Solidot",
+"title": "韩国交易所上市信息公示系统被入侵",
+"link": "https://www.solidot.org/story?sid=86029",
+"summary": "韩国交易所发布公告称，交易所上市信息公示系统本月 27 日前后被植入恶意代码，导致该所登记保存的部分个人信息泄露。此次泄露的信息包括姓名、公司电话号码，共涉及 138 人。韩国交易所得知情况后，立即切断相关访问途径，并对系统漏洞进行检查，同时通过电子邮件等方式逐一通知受害人员。上市信息公示系统是上市公司录入并提交重大经营事项（如财报、增资、并购等）的专用渠道，这些信息在正式向市场公开前会先经由此系统处理。该系统存储着上市公司信息披露负责人的账户信息。此次被植入恶意代码被视为交…",
+"published": 1796036304.0
+},
+{
+"source": "少数派",
+"title": "派评 | 近期值得关注的 App",
+"link": "https://sspai.com/post/119811",
+"summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+"published": 1796032060.0
+},
+{
+"source": "少数派",
+"title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+"link": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+"summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+"published": 1796031026.0
+},
+{
+"source": "Solidot",
+"title": "微软将弃用其 Telnet 应用",
+"link": "https://www.solidot.org/story?sid=86028",
+"summary": "微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。传统 Telnet 会话所传输的数据并未加密，账号和密码等敏感数据容易会被窃听，因此很多服务器都会屏蔽 Telnet 服务。Telnet 已被 PowerShell 和 PuTTY 等工具所取代。微软 Windows 从 Vista 起不再默认安装 Telnet 客户端，而是作为一种可选组件提供给用户。微软未说明何时将 Telnet 客户…",
+"published": 1796028309.0
+},
+{
+"source": "爱范儿",
+"title": "Claude 连生图模型都没有，为什么能做出史上最牛 PPT",
+"link": "https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "vibe coding 的终点，是代码生成一切#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796027660.0
+},
+{
+"source": "Solidot",
+"title": "RuneScape 用户密码泄露",
+"link": "https://www.solidot.org/story?sid=86027",
+"summary": "网游《RuneScape》开发商 Jagex 披露其系统遭到未经授权的访问，玩家的电邮、哈希密码和身份验证令牌泄露。Jagex 未披露有多少玩家受到影响。《RuneScape》系列游戏有逾 3 亿玩家账号。Jagex 称玩家游戏数据和支付信息等敏感信息未泄露。在发现遭到入侵之后，Jagex 短暂关闭了游戏服务器，重置了所有账户的登录身份验证令牌。它建议玩家修改密码（复用密码的账号一并修改），重新设置多因素身份验证，警惕发送至其注册邮箱的可疑邮件。",
+"published": 1796026067.0
+},
+{
+"source": "Solidot",
+"title": "全世界 20 年内净减少 1.77 亿公顷天然林",
+"link": "https://www.solidot.org/story?sid=86026",
+"summary": "天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温带主要是天然林被人工林所取代。森林砍伐和森林退化导致地上生物量分别亏损 170 亿吨和 50 亿吨。",
+"published": 1796023371.0
+},
+{
+"source": "少数派",
+"title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+"link": "https://sspai.com/post/119669",
+"summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+"published": 1796021872.0
+},
+{
+"source": "Solidot",
+"title": "B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队",
+"link": "https://www.solidot.org/story?sid=86025",
+"summary": "B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GCC）会导致技嘉英伟达显卡的游戏性能下降。网友团队发现卡顿问题与 GCC 软件实现的 RGB 灯效同步发生。问题是在英伟达驱动 Nvidia Game Ready Driver 595.71 释出后出现的，该版本驱动修复了游戏《The Ascent》中的一个问题，但也干扰了 GCC 控制 RGB 灯效的 GPU MCU 通信管线。网友团队利用 AI 工具对 GCC 应用进行了逆向工程，开…",
+"published": 1796021460.0
+},
+{
+"source": "爱范儿",
+"title": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」",
+"link": "https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "AI 创作的下个阶段，不只是要更快的生成#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796019924.0
+},
+{
+"source": "Solidot",
+"title": "Google 因违规暂停比利时的数据中心项目建设",
+"link": "https://www.solidot.org/story?sid=86024",
+"summary": "Google 暂停了比利时 Farciennes 的数据中心项目建设，当地政府称该项目属于违规建设。当地政府发言人 Nicolas Yernaux 称，Google 未取得相应的规划许可，属于严重违规。Google 在一份声明中表示：“我们在比利时开展业务超过 15 年，始终致力于遵守当地法律。”据当地媒体报道，Google 试图将其拟建的冷却系统从风冷改为从附近的 Sambre 河取水的冷却方式。地区官员拒绝了这一申请，但施工仍在继续，引起了当地居民和环保组织的担忧。比利时…",
+"published": 1796018225.0
+},
 {
 "source": "36氪",
 "title": "半日主力资金加仓电子板块，抛售有色金属板块",
@@ -81,6 +473,13 @@
 "link": "https://36kr.com/newsflashes/4091684793744004?f=rss",
 "summary": "黑石据称接近以10亿美元将Shyahsin出售给CPE。（财联社）",
 "published": 1796008620.0
+},
+{
+"source": "少数派",
+"title": "思维导图：要自己「画」，不要「读」别人的",
+"link": "https://sspai.com/post/119533",
+"summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+"published": 1796008416.0
 },
 {
 "source": "36氪",
@@ -217,6 +616,125 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "AI-optimized processor startup Nuvacore to raise $200M+ in funding",
+"link": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
+"summary": "Nuvacore Inc., a startup that develops central processing units for data centers, is finalizing a funding round set to be worth more than $200 million. Coatue is leading the Series A investment. Nuvacore stated today that Arm Holdings plc i…",
+"published": 1796082770.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Demo isn’t production: Why Elastic is moving to the center of the AI agent stack",
+"link": "https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/",
+"summary": "Enterprises moving AI agents into production are discovering the model is rarely the bottleneck. The harder problem is accessing and managing enterprise data, which is pushing search technology such as Elasticsearch to the center of the AI …",
+"published": 1796081403.0
+},
+{
+"source": "SiliconANGLE",
+"title": "From copilots to autonomous agents: HPE and Deliverance AI build in governance",
+"link": "https://siliconangle.com/2026/11/30/hpe-deliveranceai-autonomous-agents-hpeaimomentum/",
+"summary": "The tide is shifting from artificial intelligence assistants to governed AI agents capable of taking autonomous action. Hewlett Packard Enterprise Co.’s Agentic Knowledge Solution, supported by Deliverance AI Ltd., takes a significant step …",
+"published": 1796080618.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts",
+"link": "https://siliconangle.com/2026/11/30/cisco-launches-splunk-secops-on-aws-with-ai-agents-that-work-alongside-human-analysts/",
+"summary": "Networking and security giant Cisco Systems Inc. today announced Splunk SecOps on AWS, a security operations offering developed with Amazon Web Services Inc. that puts artificial intelligence agents to work alongside human analysts. The new…",
+"published": 1796077249.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts",
+"link": "https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/",
+"summary": "Anthropic PBC Chief Executive Dario Amodei today published a set of suggestions on how policymakers can address artificial intelligence risks. He outlined the recommendations in a lengthy essay that also covered the company’s internal safet…",
+"published": 1796074091.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents",
+"link": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
+"summary": "This week, the 2026 edition of Amazon Web Services Inc.’s re:Invent is taking place in Las Vegas, where, in Amazon.com Inc.’s own words, artificial intelligence agents are “at the center of everything.” The conversation around AI has change…",
+"published": 1796071388.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Amazon Connect Customer aims to fix complex problems now, rather than putting customers on hold",
+"link": "https://siliconangle.com/2026/11/30/with-new-updates-amazon-connect-customer-aims-to-fix-complex-problems-now-rather-than-putting-customers-on-hold/",
+"summary": "If there’s one thing that everyone agrees they hate, it’s the prospect of having to call a customer service hotline, explain their problem, only to be put on hold and eventually told that someone will get back to them, leaving them to wait …",
+"published": 1796058010.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS and Salesforce bring trusted business data and AI agents together",
+"link": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
+"summary": "Salesforce Inc. and Amazon Web Services Inc. today announced a new Salesforce plugin in beta mode for AWS Quick, the company’s agentic AI workspace, that will connect business context across disconnected applications, data and communication…",
+"published": 1796058003.0
+},
+{
+"source": "SiliconANGLE",
+"title": "What to expect during AWS re:Invent: Join theCUBE Dec. 1–4",
+"link": "https://siliconangle.com/2026/11/30/what-to-expect-during-aws-reinvent-join-thecube-awsreinvent/",
+"summary": "Production AI puts demands on enterprise systems that prototypes rarely expose. Putting an agent to work across an enterprise raises a different set of questions. Amazon Web Services Inc. has made it easier for enterprises to find and catal…",
+"published": 1796055055.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS introduces AI-native office suite and Kiro integration for Quick",
+"link": "https://siliconangle.com/2026/11/30/aws-introduces-ai-native-office-suite-and-kiro-integration-for-quick/",
+"summary": "Amazon Web Services Inc. today introduced an artificial intelligence-native office suite and productivity updates for AWS Quick, the company’s AI assistant, allowing workers and agents to collaborate directly inside documents, spreadsheets …",
+"published": 1796054702.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Rival Security raises $10M to charge customers only when its agents succeed",
+"link": "https://siliconangle.com/2026/11/30/rival-security-is-a-10m-security-startup-that-only-charges-customers-when-its-agents-succeed/",
+"summary": "The return on investment for cybersecurity tools is ambiguous at best. Companies buy the software they think offers the most protection, install it and then just wait and hope they never suffer a breach. But a startup called Rival Security …",
+"published": 1796050822.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Scanner launches anomaly detection of threats across log analysis at scale",
+"link": "https://siliconangle.com/2026/11/30/scanner-launches-anomaly-detection-of-threats-across-log-analysis-at-scale/",
+"summary": "San Francisco-based startup Scanner Inc., a security data platform that enables fast log analysis, today announced the launch of Anomaly Detection, an artificial intelligence-based threat detection tool for the enterprise. Across the indust…",
+"published": 1796047251.0
+},
+{
+"source": "SiliconANGLE",
+"title": "HPE modernizes Nonstop systems and adds real-time analytics",
+"link": "https://siliconangle.com/2026/11/30/hpe-modernizes-nonstop-systems-and-adds-real-time-analytics/",
+"summary": "Hewlett Packard Enterprise Co. today introduced three new models of its Nonstop fault-tolerant computing platform, featuring updates to hardware, networking and storage infrastructure in the decades-old product line while maintaining compat…",
+"published": 1796047213.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Commvault adds ransomware detection and AI agent access to Clumio CloudRecover for AWS",
+"link": "https://siliconangle.com/2026/11/30/commvault-adds-ransomware-detection-and-ai-agent-access-to-clumio-cloudrecover-for-aws/",
+"summary": "Data protection provider Commvault Systems Inc. today unveiled new capabilities for Clumio CloudRecover, its fully managed, cloud-native recovery service for Amazon Web Services Inc. environments, at the AWS re:Invent conference in Las Vega…",
+"published": 1796045422.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
+"link": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
+"summary": "Open-weight artificial intelligence model developer Reflection AI Inc. today released an open-source safety benchmark and two new safeguards for its Beam model. Iris Cyber Probe watches for cyber misuse of AI agents while the model runs, an…",
+"published": 1796040029.0
+},
+{
+"source": "Crunchbase",
+"title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+"link": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+"summary": "When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over…",
+"published": 1796040005.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Riverlane joins the quantum unicorn club with $140M in funding at a $1.2B valuation",
+"link": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/",
+"summary": "Quantum computers are one of the few technologies with the potential to match the impact of artificial intelligence on the global economy, but they also remain notoriously fragile and prone to catastrophic errors that render them next to us…",
+"published": 1796029216.0
+},
 {
 "source": "SiliconANGLE",
 "title": "Cryptography researchers form new group amid rising speculation about AI’s ability to break encryption",

@@ -1,8 +1,36 @@
 {
 "date": "2026-12-01",
-"total": 94,
+"total": 138,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+"link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+"summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding …",
+"published": 1796159575.0
+},
+{
+"source": "The Decoder",
+"title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+"link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+"summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for gener…",
+"published": 1796157360.0
+},
+{
+"source": "The Decoder",
+"title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+"link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+"summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and Frontier…",
+"published": 1796157281.0
+},
+{
+"source": "The Decoder",
+"title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+"link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+"summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and…",
+"published": 1796155040.0
+},
 {
 "source": "InfoQ 中国",
 "title": "AI 产品上线后，第一批用户从哪里来？",
@@ -18,6 +46,20 @@
 "published": 1796144105.0
 },
 {
+"source": "OpenAI 博客",
+"title": "OpenAI and AWS expand partnership at re:Invent",
+"link": "https://openai.com/index/openai-aws-reinvent-2026",
+"summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+"published": 1796142600.0
+},
+{
+"source": "HN AI 热门",
+"title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+"link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+"summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 447 # Comments: 199",
+"published": 1796142479.0
+},
+{
 "source": "InfoQ 中国",
 "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
 "link": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
@@ -25,11 +67,25 @@
 "published": 1796138952.0
 },
 {
+"source": "量子位",
+"title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+"link": "https://www.qbitai.com/2026/12/514312.html",
+"summary": "“造车不是主要瓶颈了”",
+"published": 1796137399.0
+},
+{
 "source": "InfoQ 中国",
 "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
 "link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796137337.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Building the next cognitive network",
+"link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+"summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. B…",
+"published": 1796137200.0
 },
 {
 "source": "InfoQ 中国",
@@ -60,6 +116,13 @@
 "published": 1796132708.0
 },
 {
+"source": "量子位",
+"title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+"link": "https://www.qbitai.com/2026/12/514272.html",
+"summary": "技术红利正在向建模之外的制作链条扩散。",
+"published": 1796131988.0
+},
+{
 "source": "InfoQ 中国",
 "title": "模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑",
 "link": "https://www.infoq.cn/article/y4HX42UICFaJpPV1rkhE?utm_source=rss&utm_medium=article",
@@ -67,10 +130,31 @@
 "published": 1796130000.0
 },
 {
+"source": "MIT科技评论 AI",
+"title": "Securing the enterprise with AI detection and response",
+"link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+"summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look …",
+"published": 1796130000.0
+},
+{
+"source": "HN AI 热门",
+"title": "Squashfs: Fix a lot of AI issues and AI style issues",
+"link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+"summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 229 # Comments: 190",
+"published": 1796127180.0
+},
+{
 "source": "InfoQ 中国",
 "title": "支持 200 多项服务，CloudFormation 测试通过率却不到五分之一：AWS Emulator 能替代 LocalStack 吗？",
 "link": "https://www.infoq.cn/article/IN2duNcU6q4e1E8pRv8Q?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
+"published": 1796126400.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Raising the stakes for enterprise networks with AI modernization",
+"link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+"summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI a…",
 "published": 1796126400.0
 },
 {
@@ -93,6 +177,13 @@
 "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
 "summary": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chie…",
 "published": 1796121431.0
+},
+{
+"source": "量子位",
+"title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+"link": "https://www.qbitai.com/2026/12/514239.html",
+"summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+"published": 1796121008.0
 },
 {
 "source": "MIT科技评论 AI",
@@ -201,6 +292,111 @@
 }
 ],
 "科技": [
+{
+"source": "爱范儿",
+"title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+"link": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨 · 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高 · 小米 18 Fold 涨价 1000 元，起售价调至 11999 元#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796169115.0
+},
+{
+"source": "TechCrunch",
+"title": "The unfolding Jensen Huang scandal: a timeline",
+"link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+"summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+"published": 1796168758.0
+},
+{
+"source": "TechCrunch",
+"title": "You can now use Claude by talking to your Apple Watch",
+"link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+"summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+"published": 1796167516.0
+},
+{
+"source": "TechCrunch",
+"title": "Tariffs and taxes push battery prices up, but maybe not for long",
+"link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+"summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+"published": 1796166000.0
+},
+{
+"source": "TechCrunch",
+"title": "SpaceX is planning to launch $19 billion of chips into space every year",
+"link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+"summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+"published": 1796160672.0
+},
+{
+"source": "TechCrunch",
+"title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+"link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+"summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+"published": 1796160089.0
+},
+{
+"source": "TechCrunch",
+"title": "There’s a lot of open-source robotics data all of a sudden",
+"link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+"summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+"published": 1796158204.0
+},
+{
+"source": "TechCrunch",
+"title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+"link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+"summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+"published": 1796156183.0
+},
+{
+"source": "TechCrunch",
+"title": "Meta’s Muse Charm is officially on sale",
+"link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+"summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+"published": 1796155878.0
+},
+{
+"source": "Solidot",
+"title": "室内环境富含微塑料和纳米塑料",
+"link": "https://www.solidot.org/story?sid=86045",
+"summary": "一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识到，他们在自家中所接触到的塑料颗粒含量如此之高。既是塑料瓶常见成分，也广泛应用于纺织纤维的 PET（聚对苯二甲酸乙二醇酯）存在于 99.5% 的灰尘样本中，占所…",
+"published": 1796136344.0
+},
+{
+"source": "Solidot",
+"title": "猛禽能猎杀重达 20 公斤的成年狒狒",
+"link": "https://www.solidot.org/story?sid=86044",
+"summary": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。…",
+"published": 1796134632.0
+},
+{
+"source": "Solidot",
+"title": "Google 宣布扩大短信验证以解锁被封禁的账号",
+"link": "https://www.solidot.org/story?sid=86043",
+"summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为…",
+"published": 1796130607.0
+},
+{
+"source": "Solidot",
+"title": "中餐进入非遗名单",
+"link": "https://www.solidot.org/story?sid=86042",
+"summary": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭…",
+"published": 1796129503.0
+},
+{
+"source": "Solidot",
+"title": "牛津的 2026 年年度单词是 slopaganda",
+"link": "https://www.solidot.org/story?sid=86041",
+"summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含…",
+"published": 1796129347.0
+},
+{
+"source": "爱范儿",
+"title": "影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机",
+"link": "https://www.ifanr.com/1696169?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "运动是生活的一部分，而生活远比运动辽阔。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796126414.0
+},
 {
 "source": "36氪",
 "title": "双杰电气：国家电网恢复公司投标资格",
@@ -419,6 +615,13 @@
 "published": 1796119200.0
 },
 {
+"source": "Solidot",
+"title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+"link": "https://www.solidot.org/story?sid=86040",
+"summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 …",
+"published": 1796119106.0
+},
+{
 "source": "36氪",
 "title": "联想AI主机产品负责人孙科：联想AI主机P7：本地千亿大模型，专业AI生产力中心",
 "link": "https://36kr.com/p/4093490403967746?f=rss",
@@ -609,6 +812,111 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "The AI fragmentation tax: why disconnected infrastructure is costing enterprises",
+"link": "https://siliconangle.com/2026/12/01/ai-fragmentation-tax-disconnected-infrastructure-awsreinvent/",
+"summary": "The AI fragmentation tax is emerging as an obstacle to moving AI applications into production, as enterprises grapple with the complexity of connecting models, hardware and agents across disparate tools. The shift from cloud-native to AI-na…",
+"published": 1796169265.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS debuts new Amazon Bedrock tools for reducing inference costs",
+"link": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
+"summary": "Amazon Web Services Inc. today debuted a pair of tools designed to help customers reduce their inference expenses. The technologies made their debut at the cloud giant’s annual AWS re:Invent event in Las Vegas. The Amazon.com Inc. unit also…",
+"published": 1796168980.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Momentum in agentic AI powers Box to a comfortable earnings and revenue beat",
+"link": "https://siliconangle.com/2026/12/01/momentum-in-agentic-ai-powers-box-to-a-comfortable-earnings-and-revenue-beat/",
+"summary": "Cloud content company Box Inc. topped the market’s estimates on both earnings and revenue in its third-quarter financial results today and offered bullish guidance going forward. Investors reacted positively to the report, and its stock mov…",
+"published": 1796168341.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+"link": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+"summary": "Cloud data platform startup Eon.io Inc. today revealed it has raised $250 million on a $7 billion valuation to fund product development, expansion into new markets and acquisitions. Founded in 2024, Eon offers software that is designed to t…",
+"published": 1796167370.0
+},
+{
+"source": "SiliconANGLE",
+"title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+"link": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+"summary": "Robotic construction startup TerraFirma Inc. today announced that it has raised $290 million in new funding on a $2.9 billion valuation, less than five months after its last raise. The funding is intended to help the Austin-based company ex…",
+"published": 1796165662.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Okta shares fall as soft fourth-quarter profit forecast overshadows third-quarter beat",
+"link": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
+"summary": "Shares of identity security company Okta Inc. fell more than 8% in late trading today as a softer-than-expected fourth-quarter profit forecast overshadowed a third-quarter earnings beat and a higher full-year outlook. For the quarter that e…",
+"published": 1796163982.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+"link": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+"summary": "The world’s largest cloud computing provider has declared it has a new customer – artificial intelligence agents – and it’s building architecture around this emerging group of super users. This was the central theme at AWS re:Invent in Las …",
+"published": 1796163780.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Nvidia previews new Nemotron reasoning, decision models",
+"link": "https://siliconangle.com/2026/12/01/nvidia-previews-new-nemotron-reasoning-decision-models/",
+"summary": "Nvidia Corp. plans to open-source a set of artificial intelligence models optimized for knowledge work and cost-sensitive tasks. The chip giant previewed the algorithms today at its GTC DC event in Washington, D.C. Nvidia’s new flagship ope…",
+"published": 1796160309.0
+},
+{
+"source": "SiliconANGLE",
+"title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+"link": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+"summary": "Nvidia Corp. came to Washington for GTC DC this week with a theme that was a little different for a company that rose to prominence on its chips. GTC DC highlighted that silicon is no longer what holds artificial intelligence back. The limi…",
+"published": 1796158990.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Why AI agents mark a platform shift for AWS and the cloud",
+"link": "https://siliconangle.com/2026/12/01/anthropic-ai-agents-aws-bets-next-platform-shift-awsreinvent-awsreinventai-agents-new-customers-cloud-platform-shift-awsreinvent/",
+"summary": "Amazon Web Services Inc. heads into re:Invent under pressure to flex in artificial intelligence, with OpenAI Group PBC and Anthropic PBC both deepening ties to its cloud. Behind the partnership headlines sits a bigger question: whether AI a…",
+"published": 1796154291.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Why Grok Bot and other AI assistants need a new kind of antivirus",
+"link": "https://siliconangle.com/2026/12/01/grok-bot-security-gen-digital-eyes-antivirus-ai-assistants-awsreinvent/",
+"summary": "Personal AI assistants such as Grok Bot are moving onto consumers’ phones and into their browsers, and they carry a new class of security risk with them. Antivirus software built for the last era of computing was never designed to police ag…",
+"published": 1796153133.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Archera brings insurance-backed cloud commitments to AI startups",
+"link": "https://siliconangle.com/2026/12/01/savings-plans-get-insurance-backing-ai-startups-awsreinvent/",
+"summary": "Cloud providers designed savings plans and reserved capacity for a world where infrastructure held still for three years. Artificial intelligence has upended that assumption, forcing cloud cost managers to choose between deep discounts and …",
+"published": 1796149948.0
+},
+{
+"source": "SiliconANGLE",
+"title": "New Relic unveils cloud SAP observability plus AWS integrations for incident response and AI coding",
+"link": "https://siliconangle.com/2026/12/01/new-relic-unveils-cloud-sap-observability-plus-aws-integrations-for-incident-response-and-ai-coding/",
+"summary": "Observability platform company New Relic Inc. today launched a new cloud edition of its observability service for SAP SE systems at Amazon Web Services Inc.’s re:Invent conference in Las Vegas. The new edition, called New Relic Observabilit…",
+"published": 1796149801.0
+},
+{
+"source": "TechCrunch VC",
+"title": "Khosla Ventures files to raise more than $6B across three new funds",
+"link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+"summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+"published": 1796134850.0
+},
+{
+"source": "Crunchbase",
+"title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+"link": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+"summary": "Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker’s turn on Wall Street? OpenAI has already submitted a confidential draft registration statement for an initial public offering, and its president, Greg Bro…",
+"published": 1796126443.0
+},
 {
 "source": "SiliconANGLE",
 "title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform",

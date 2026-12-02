@@ -1,0 +1,922 @@
+{
+"date": "2026-12-02",
+"total": 130,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+"link": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796252600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Quick BI 数据分析智能体的可靠工程实践",
+"link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796240857.0
+},
+{
+"source": "InfoQ 中国",
+"title": "云计算的客户，正在从人变成 Agent",
+"link": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796240397.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+"link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796239658.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+"link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796233688.0
+},
+{
+"source": "InfoQ 中国",
+"title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+"link": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796231071.0
+},
+{
+"source": "InfoQ 中国",
+"title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+"link": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796228565.0
+},
+{
+"source": "HN AI 热门",
+"title": "AI 'Prepping' for the Medium Term",
+"link": "https://anil.recoil.org/notes/ai-prepping",
+"summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 86 # Comments: 79",
+"published": 1796227473.0
+},
+{
+"source": "InfoQ 中国",
+"title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+"link": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796226552.0
+},
+{
+"source": "InfoQ 中国",
+"title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+"link": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796226225.0
+},
+{
+"source": "The Decoder",
+"title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+"link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+"summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the A…",
+"published": 1796223709.0
+},
+{
+"source": "HN AI 热门",
+"title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+"link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+"summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 149 # Comments: 124",
+"published": 1796222885.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+"link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+"summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment f…",
+"published": 1796222602.0
+},
+{
+"source": "HN AI 热门",
+"title": "Objections to \"AI\"",
+"link": "https://eugenrochko.com/robots",
+"summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 399 # Comments: 556",
+"published": 1796222079.0
+},
+{
+"source": "InfoQ 中国",
+"title": "语音大模型调用量增长背后，企业的语音需求变了",
+"link": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796220193.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Discord 采用 Zed 的 GPU 加速渲染框架，使用 Rust 重写桌面与移动端客户端",
+"link": "https://www.infoq.cn/article/9uzbbB9UVpvkRs5wgKXc?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796220000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "LinkedIn 借助 Apache Celeborn 将 Spark 每日 Shuffle 拉取失败量从 750 降至 20",
+"link": "https://www.infoq.cn/article/8UYHRlc2NzqMbquWJxcU?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796216400.0
+},
+{
+"source": "The Decoder",
+"title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+"link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+"summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell sta…",
+"published": 1796216344.0
+},
+{
+"source": "The Decoder",
+"title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+"link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+"summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone a…",
+"published": 1796215418.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+"link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+"summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred e…",
+"published": 1796215362.0
+},
+{
+"source": "The Decoder",
+"title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+"link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+"summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Am…",
+"published": 1796215260.0
+},
+{
+"source": "InfoQ 中国",
+"title": "微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR",
+"link": "https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796212800.0
+},
+{
+"source": "HN AI 热门",
+"title": "The Bitter Lesson Ate Your AI Factory",
+"link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+"summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 288 # Comments: 238",
+"published": 1796212333.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
+"link": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796209200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！",
+"link": "https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796207961.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI Native 落地的天坑地缝：不是模型不够强，是组织装不下概率",
+"link": "https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796207926.0
+},
+{
+"source": "InfoQ 中国",
+"title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
+"link": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796207324.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 越来越强，为什么你的 AI 项目还在推倒重来？",
+"link": "https://www.infoq.cn/article/j8ERUAmIZqBHeOeNHymi?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796206773.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京",
+"link": "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796205600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "LLM 可靠性分层机制实测：准确率、有效产出率与验证机制的局限",
+"link": "https://www.infoq.cn/article/QvSJ0tyVuUJ8bK4ZxkO2?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796205600.0
+},
+{
+"source": "量子位",
+"title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+"link": "https://www.qbitai.com/2026/12/514404.html",
+"summary": "万亿参数，2200 Token/s",
+"published": 1796192530.0
+},
+{
+"source": "量子位",
+"title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+"link": "https://www.qbitai.com/2026/12/514400.html",
+"summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+"published": 1796191484.0
+},
+{
+"source": "量子位",
+"title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+"link": "https://www.qbitai.com/2026/12/514391.html",
+"summary": "12月9日，锁定MEET2027智能未来大会",
+"published": 1796181428.0
+},
+{
+"source": "量子位",
+"title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+"link": "https://www.qbitai.com/2026/12/514369.html",
+"summary": "李斌：蔚来在国内还有翻倍空间",
+"published": 1796177447.0
+},
+{
+"source": "HN AI 热门",
+"title": "Code-driven AI illustrations are more useful than images from image models",
+"link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+"summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 415 # Comments: 187",
+"published": 1796176571.0
+},
+{
+"source": "量子位",
+"title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+"link": "https://www.qbitai.com/2026/12/514331.html",
+"summary": "明年要把72颗Rubin送进太空",
+"published": 1796169916.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Bringing dots to more people in ChatGPT",
+"link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+"summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+"published": 1796169600.0
+}
+],
+"科技": [
+{
+"source": "The Verge",
+"title": "Twitch’s CEO is stepping down",
+"link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+"summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, His Clancy says he'll remain CEO until a new one takes over and will also stick around to support the…",
+"published": 1796233641.0
+},
+{
+"source": "The Verge",
+"title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+"link": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+"summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, no…",
+"published": 1796233347.0
+},
+{
+"source": "TechCrunch",
+"title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+"link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+"summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+"published": 1796230920.0
+},
+{
+"source": "TechCrunch",
+"title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+"link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+"summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+"published": 1796230802.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+"link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+"summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+"published": 1796230523.0
+},
+{
+"source": "Solidot",
+"title": "玩家在 Steam 上减少原价购买游戏",
+"link": "https://www.solidot.org/story?sid=86058",
+"summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购买游戏的 31% 用户中，其中 57% …",
+"published": 1796230178.0
+},
+{
+"source": "TechCrunch",
+"title": "Instagram cracks down on undisclosed realistic AI-generated content",
+"link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+"summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+"published": 1796227200.0
+},
+{
+"source": "The Verge",
+"title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+"link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+"summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photoreali…",
+"published": 1796227200.0
+},
+{
+"source": "The Verge",
+"title": "The latest iPads deals have erased their price increases",
+"link": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+"summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new eight-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve see…",
+"published": 1796226928.0
+},
+{
+"source": "The Verge",
+"title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+"link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+"summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify i…",
+"published": 1796226016.0
+},
+{
+"source": "The Verge",
+"title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+"link": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+"summary": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton compatibility later. Epic says that any Linu…",
+"published": 1796225928.0
+},
+{
+"source": "The Verge",
+"title": "The tech that defined 2026, according to Verge Staff",
+"link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+"summary": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving ca…",
+"published": 1796225400.0
+},
+{
+"source": "Solidot",
+"title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
+"link": "https://www.solidot.org/story?sid=86057",
+"summary": "根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下，如此强度的厄尔尼诺事件被认为是两千年一遇。但目前的气候下它正变成约 300 年一遇的事件，且随着地球持续暖化，其发生的可能性也在持续增加。",
+"published": 1796224860.0
+},
+{
+"source": "Solidot",
+"title": "教师在帮助学生解难题上优于 AI",
+"link": "https://www.solidot.org/story?sid=86056",
+"summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出答案，而是引导学生自行思考解决问题。结果…",
+"published": 1796223503.0
+},
+{
+"source": "TechCrunch",
+"title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+"link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+"summary": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+"published": 1796223026.0
+},
+{
+"source": "TechCrunch",
+"title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+"link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+"summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+"published": 1796222100.0
+},
+{
+"source": "The Verge",
+"title": "OpenAI just dropped the cost of Dots by $80 a month",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+"summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per…",
+"published": 1796221800.0
+},
+{
+"source": "TechCrunch",
+"title": "AWS is making Anthropic Claude available on-premises for the first time",
+"link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+"summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+"published": 1796220000.0
+},
+{
+"source": "The Verge",
+"title": "The Kindle Scribe will clean up your handwriting with a new update",
+"link": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+"summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and ne…",
+"published": 1796220000.0
+},
+{
+"source": "Solidot",
+"title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+"link": "https://www.solidot.org/story?sid=86055",
+"summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
+"published": 1796216909.0
+},
+{
+"source": "TechCrunch",
+"title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+"link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+"summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+"published": 1796216510.0
+},
+{
+"source": "TechCrunch",
+"title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+"link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+"summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+"published": 1796216400.0
+},
+{
+"source": "TechCrunch",
+"title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+"link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+"summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+"published": 1796216400.0
+},
+{
+"source": "TechCrunch",
+"title": "Motional goes driverless in Las Vegas",
+"link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+"summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+"published": 1796216400.0
+},
+{
+"source": "The Verge",
+"title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+"link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+"summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's s…",
+"published": 1796216400.0
+},
+{
+"source": "36氪",
+"title": "深圳华强：公司AI算力综合服务业务仍处发展初期阶段",
+"link": "https://36kr.com/newsflashes/4095083650728706?f=rss",
+"summary": "36氪获悉，深圳华强公告，公司AI算力综合服务包括华为计算部件（含昇腾和鲲鹏）总经销业务。因国产AI算力芯片及其生态建设整体尚处发展初期，公司AI算力综合服务业务也仍处于发展初期阶段，2026年上半年前述业务实现的收入占公司收入总额的比例不到0.4%。",
+"published": 1796216070.0
+},
+{
+"source": "36氪",
+"title": "热门中概股美股盘前涨跌互现，小鹏集团跌超4%",
+"link": "https://36kr.com/newsflashes/4095081103245830?f=rss",
+"summary": "36氪获悉，热门中概股美股盘前涨跌互现，截至发稿，小鹏集团跌超4%，理想汽车跌超2%，蔚来、京东跌超1%；爱奇艺涨超2%，百度、网易、知乎涨超1%。",
+"published": 1796215914.0
+},
+{
+"source": "36氪",
+"title": "美股大型科技股盘前涨跌不一，英伟达跌超1%",
+"link": "https://36kr.com/newsflashes/4095079119503876?f=rss",
+"summary": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，闪迪跌超5%，英特尔跌超3%，SK海力士、英伟达跌超1%，特斯拉跌0.89%，谷歌跌0.49%；苹果涨0.72%，奈飞涨0.43%，Meta涨0.42%，微软涨0.37%，亚马逊涨0.15%。",
+"published": 1796215793.0
+},
+{
+"source": "Solidot",
+"title": "13% 的肺癌患者从未吸过烟",
+"link": "https://www.solidot.org/story?sid=86054",
+"summary": "对美国 2023 年新确诊的 18 岁及以上肺癌成年患者的分析显示，13% 的患者从未吸过烟。2023 年有 106,029 名患者新确诊肺癌，平均年龄 69.1 岁，女性 54,514 人，男性 51,515 人，西裔 4,583 人，非西的亚裔 3,964 人，非西黑人 12,191 人，非西白人 83,284 人，从未吸烟者有 14,146 人（占 13.3%），既往吸烟者有 51,386 人，当前吸烟者 40,497 人。从未吸烟的女性患者有 9,589 人，远多于男…",
+"published": 1796215666.0
+},
+{
+"source": "36氪",
+"title": "鸿海精密部分集团信息系统遭网络攻击，黑客组织声称窃取55GB敏感数据",
+"link": "https://36kr.com/newsflashes/4095075737256713?f=rss",
+"summary": "鸿海精密12月2日发布公告称，集团部分信息系统当天遭到网络攻击。暗网组织White Armor声称已获取55GB敏感数据。公司表示，网络安全团队已按照既定应急流程采取措施，隔离受影响服务器并修补相关安全漏洞，目前公司运营正常，事件未对财务状况及业务造成重大影响。公司将继续开展全面检查并加强安全防护。（界面）",
+"published": 1796215587.0
+},
+{
+"source": "36氪",
+"title": "威士顿：实际控制人茆宇忠被采取留置措施",
+"link": "https://36kr.com/newsflashes/4095068329788168?f=rss",
+"summary": "36氪获悉，威士顿公告，公司于2026年12月2日收到有关监察机关通知，实际控制人茆宇忠被采取留置措施。截至目前公司尚未知悉调查进展和结论。截至本公告披露日，公司控制权未发生变化。董事会依法履行相关职责规范运作，公司实际控制人不在公司任职，不参与公司日常经营管理，日常经营管理由公司高管团队负责，公司及子公司生产经营管理情况正常，该事项不会对公司生产经营管理产生重大影响。",
+"published": 1796215135.0
+},
+{
+"source": "36氪",
+"title": "肯尼亚启动商业原油生产，首批原油将运往蒙巴萨",
+"link": "https://36kr.com/newsflashes/4095065564135942?f=rss",
+"summary": "肯尼亚12月2日举行商业原油生产启动仪式。肯尼亚总统威廉·鲁托当天在西北部图尔卡纳县出席启动仪式，并为首批原油运输车队发车，标志着肯尼亚石油资源开发迈入商业化生产阶段。（央视新闻）",
+"published": 1796214966.0
+},
+{
+"source": "36氪",
+"title": "我国成功发射迪迩六号、迪迩十一号空间试验器组合体",
+"link": "https://36kr.com/newsflashes/4095061513945864?f=rss",
+"summary": "北京时间2026年12月2日19时56分，我国在酒泉卫星发射中心使用快舟十一号遥十运载火箭，成功将迪迩六号、迪迩十一号空间试验器组合体发射升空，组合体顺利进入预定轨道，发射任务取得圆满成功。此次任务是快舟十一号运载火箭的第8次飞行。（央视新闻）",
+"published": 1796214719.0
+},
+{
+"source": "36氪",
+"title": "乘联分会：2026年11月全国乘用车厂商新能源批发预估185万辆，同比增长8%",
+"link": "https://36kr.com/newsflashes/4095056062333446?f=rss",
+"summary": "36氪获悉，据乘联分会，根据月度初步乘联数据综合：2026年11月全国乘用车厂商新能源批发预估185万辆，同比增长8%，环比增长4%。",
+"published": 1796214386.0
+},
+{
+"source": "36氪",
+"title": "ST百利：签订3.51亿元工程总承包（EPC）合同",
+"link": "https://36kr.com/newsflashes/4095054189953544?f=rss",
+"summary": "36氪获悉，ST百利公告，公司拟与广东派勒智能纳米科技股份有限公司签订《广东派勒智能纳米科技股份有限公司高端数控装备智能制造中心建设项目EPC（设计、采购、施工）总承包合同》。公司作为承包人，承担项目界区范围内的工程设计、设备材料采购、施工、试车调试及项目交工等工作，合同金额（含税）3.51亿元，占公司2025年度营业收入的47.31%。",
+"published": 1796214272.0
+},
+{
+"source": "36氪",
+"title": "韩国将推出基于本国AI模型的公共服务",
+"link": "https://36kr.com/newsflashes/4095050277159687?f=rss",
+"summary": "韩国科学技术信息通信部2日说，韩国本月15日将推出基于本国人工智能（AI）模型打造的免费公共服务。据韩联社报道，这个名为“全民AI”的项目由韩国政府主导，由SK电信公司、韩国电信公司和多音通讯公司三大通信运营商研发。目前，技术人员还在进行调试，为服务最终上线作准备。（新华社）",
+"published": 1796214033.0
+},
+{
+"source": "36氪",
+"title": "梅西百货上调全年可比销售额增长预期，三季度净销售额同比下降0.3%",
+"link": "https://36kr.com/newsflashes/4095039761122050?f=rss",
+"summary": "梅西百货公布2026年第三季度业绩。公司第三季度净销售额为47亿美元，同比下降0.3%；可比销售额增长1.0%，连续第六个季度实现可比销售额增长。按业务划分，梅西百货主品牌可比销售额持平，Bloomingdale’s可比销售额增长5.8%，Bluemercury增长2.1%。盈利方面，公司第三季度GAAP每股收益为0.06美元，调整后每股亏损0.06美元。公司上调2026财年可比销售额增长预期至1.2%—1.6%，此前预期为增长1.0%—1.5%；调整后EBITDA占营收比例…",
+"published": 1796213391.0
+},
+{
+"source": "36氪",
+"title": "汇金科技：控股股东及其一致行动人终止转让公司6%股份",
+"link": "https://36kr.com/newsflashes/4095033740411651?f=rss",
+"summary": "36氪获悉，汇金科技公告，此前，公司控股股东、实控人陈喆及其一致行动人珠海瑞信投资管理有限公司拟将所持公司6%股份转让给中科富创（贵州）智能技术有限公司。协议履行期间，中科富创无法按照原协议约定时限足额支付股份转让价款，双方12月2日签署《股份转让协议之解除协议》。",
+"published": 1796213024.0
+},
+{
+"source": "36氪",
+"title": "日妆巨头花王中国区换帅",
+"link": "https://36kr.com/newsflashes/4095027506758145?f=rss",
+"summary": "日本美妆日化巨头花王集团公布了一系列人事变动，其中包括中国区“一把手”的更迭。12月1日，花王株式会社发布的公告显示，自2027年1月1日起，长谷川尚一将出任全球消费品事业部亚太区域统括，同时担任花王（中国）投资有限公司董事长总经理、上海花王有限公司董事长总经理、花王（上海）产品服务有限公司董事长、佳丽宝化妆品（中国）有限公司董事长等职位。 长谷川尚一目前担任的职位是花王全球消费者业务板块东盟区域统括、印尼花王社长。（新浪财经）",
+"published": 1796212643.0
+},
+{
+"source": "36氪",
+"title": "乐心股份：拟4750万元参设合伙企业，拓展新兴领域投资布局",
+"link": "https://36kr.com/newsflashes/4095025633427975?f=rss",
+"summary": "36氪获悉，乐心股份公告，为进一步拓展新兴领域投资布局，公司拟与浙江上哲至成私募基金管理有限公司共同出资成立乐哲泰逢股权投资合伙企业（有限合伙）。全体合伙人对合伙企业的认缴出资总额拟为5000万元，其中乐心股份拟出资4750万元。该合伙企业重点投资高精尖领域和硬科技前沿领域初创型、成长型实体企业。",
+"published": 1796212529.0
+},
+{
+"source": "36氪",
+"title": "亚马逊预计2027年推出第四代自研AI训练芯片，算力达现款10倍",
+"link": "https://36kr.com/newsflashes/4095018138452743?f=rss",
+"summary": "亚马逊在美国拉斯维加斯举行的年度大会上发布开放权重AI模型Ergo及AI推理芯片Trainium3SR，并预计下一代AI训练芯片Trainium4于2027年下半年推出，其算力将达到Trainium3的10倍。（财联社）",
+"published": 1796212071.0
+},
+{
+"source": "36氪",
+"title": "股价“三连板”，黑芝麻回应市场关切：第四季度是传统旺季，根据渠道适配不同产品",
+"link": "https://36kr.com/newsflashes/4095016934163205?f=rss",
+"summary": "12月2日，黑芝麻股价再度涨停，实现“三连板”。对于股价连续涨停，黑芝麻方面回应，公司生产经营一切正常。按照公司业务情况，第四季度是传统销售旺季，公司按照订单进行正常生产。具体情况以公司公告为准。对于市场关注的电商销售渠道，黑芝麻方面表示，公司今年把电商渠道作为重要的销售渠道进行布局，公司有多个直播间，有很多品类进行出售。公司根据电商渠道的业态，适配更合适的渠道产品，方便整个渠道的管理。从三季报看，电商渠道前三季度也取得了较好的增长。（中证报）",
+"published": 1796211998.0
+},
+{
+"source": "36氪",
+"title": "北京：推动固态电池等新型电池技术研发，推进示范应用",
+"link": "https://36kr.com/newsflashes/4095010871247623?f=rss",
+"summary": "36氪获悉，据北京经信，《北京市绿色低碳产业发展实施方案（2026—2030年）》印发。其中提到，推动固态电池、钠离子电池、液流电池等新型电池技术研发，开展超级电容、飞轮储能等多元技术路线的技术验证和示范应用。建设储能高端制造基地，重点发展储能系统集成、关键材料及核心装备，加快推进钠离子电池、固态电池、飞轮储能、压缩空气储能关键零部件制造能力落地。开展高安全性新型储能技术多元场景示范应用。",
+"published": 1796211628.0
+},
+{
+"source": "36氪",
+"title": "华硕电脑游戏本产品总监陈炼煜：智能体电脑“五维”算力品质助力OPC高效创新 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4095000813502977?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796211204.0
+},
+{
+"source": "36氪",
+"title": "绝味食品：拟2.21亿元购买两公司股权，间接控股廖记食品",
+"link": "https://36kr.com/newsflashes/4094999612916485?f=rss",
+"summary": "36氪获悉，绝味食品公告，公司拟购买四川廖记投资有限公司（简称“廖记投资”）39.3%股权、四川省高信投资管理有限公司（简称“高信投资”）39.3%股权，交易金额共计2.21亿元。廖记投资、高信投资均为投资平台，无主营业务收入，核心资产为所持长期股权投资即廖记食品股权。此次交易完成后，绝味食品将持有廖记投资51.04%股权、高信投资51.06%股权，进而获得廖记食品控制权。",
+"published": 1796210941.0
+},
+{
+"source": "36氪",
+"title": "AMD与HPE扩大合作，推进人工智能基础设施规模化部署",
+"link": "https://36kr.com/newsflashes/4094995699827463?f=rss",
+"summary": "AMD与慧与（HPE）宣布扩大合作，帮助云服务提供商和企业规模化部署人工智能基础设施，并升级企业关键应用。HPE将成为首批出货AMD Helios机架级人工智能解决方案的OEM厂商之一，双方还将合作开发面向智能体人工智能工作负载的AMD Helion AI机架。双方同时扩展HPE ProLiant Gen13服务器产品线，推出四款搭载第六代AMD EPYC处理器的新服务器，面向企业计算、虚拟化、混合云及数据分析等应用。此外，AMD MEXT Predictive Memory…",
+"published": 1796210702.0
+},
+{
+"source": "36氪",
+"title": "AMD预计2030年服务器CPU市场规模达2200亿美元，Agentic AI推动需求增长",
+"link": "https://36kr.com/newsflashes/4094991098151427?f=rss",
+"summary": "AMD表示，预计2030年服务器CPU整体可寻址市场规模（TAM）将达到2200亿美元。Agentic AI正在推动服务器CPU需求增长，应用场景包括AI集群调度节点、智能体隔离运行环境及底层基础设施。公司认为，Agentic AI的普及速度和应用范围均超过此前预期。（财联社）",
+"published": 1796210421.0
+},
+{
+"source": "36氪",
+"title": "FDE工程师杜海峰：OPC FDE实战篇，如何迈出技术第一步 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4094957528630018?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796208433.0
+},
+{
+"source": "Solidot",
+"title": "2026 年美国人口预计历史上首次减少",
+"link": "https://www.solidot.org/story?sid=86053",
+"summary": "美国在 2026 年很可能出现史上首次人口萎缩。受特朗普移民政策的影响，人口转折点将比以前预测的提前数十年到来。2023 年美国人口普查局曾预测，美国人口要到 2081 年才会开始萎缩。根据美国企业研究所和布鲁金斯学会对人口流动的最新分析，2026 年美国预计将净减少 61.5 万名移民。即便出生人数仍多于死亡人数，到今年年底美国总人口数仍将出现下降——这是自 1790 年开始统计人口以来的首次。过去两百多年——历经南北战争和大萧条——美国总人口每年都在增长，即便是在 191…",
+"published": 1796207845.0
+},
+{
+"source": "36氪",
+"title": "00后连续创业者张宇：从个人最优到共同发生 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4094936341512704?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796207364.0
+},
+{
+"source": "36氪",
+"title": "AI测评长沙城市主理人周小驰：OPC 如何少走弯路？ | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4094926379139846?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796206597.0
+},
+{
+"source": "36氪",
+"title": "AI营销集成平台实践者李晓燕：AI 出海这门生意，是怎么样放大的 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4094923579015939?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796206313.0
+},
+{
+"source": "36氪",
+"title": "AI如何重写下一套商业增长逻辑？近100位资深从业者共话 | 灵眸大赏2026“智生”全景议程揭秘",
+"link": "https://36kr.com/p/4094923018453506?f=rss",
+"summary": "2026年12月4日，第十一届灵眸大赏Morketing Summit将在上海举办。本届大会以「智生」为主题，汇聚全球品牌、平台与营销行业的实践者，围绕AI带来的商业变化，探讨品牌建设、内容创新与全球增长的新路径。作为连续举办十年的顶级行业盛会，灵眸大赏将再次成为营销人与品牌决策者共同瞩目的焦点，以真实案例与实践经验，共同寻找下一阶段的增长答案。 2026年，可口可乐全球营销及客户商业负责人Manolo Arroyo抛出一句让营销圈震动的话：“随着年龄和经验增长，我不再相信‘…",
+"published": 1796206303.0
+},
+{
+"source": "爱范儿",
+"title": "以前修图靠手艺，现在还能靠小艺？",
+"link": "https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "带上 AI 摄影搭子小艺，开启一天广州街拍。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796205996.0
+},
+{
+"source": "爱范儿",
+"title": "密码学要完了，你的密码也要完了｜附防范指南",
+"link": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "对我们来说，改掉简单密码才是正经事#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796205147.0
+},
+{
+"source": "爱范儿",
+"title": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志",
+"link": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "是智能怀表，还是电子宠物？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796204643.0
+},
+{
+"source": "Solidot",
+"title": "11 月成为有记录以来首个升温突破 2℃ 的月份",
+"link": "https://www.solidot.org/story?sid=86052",
+"summary": "欧盟哥白尼气候变化服务中心（C3S）的数据显示，11 月 1 日至 29 日全球平均地表气温比工业化前水平高 2.05℃，使该月成为首个全球平均气温较工业化前水平高出 2℃ 的月份。11 月连续 11 天气温都比工业化前水平高 2℃，其中 11 月 28 日创下比工业化前水平高 2.3℃ 的新温度异常纪录。有记录以来最热的 3 个 11 月都发生在过去 3 年，其中 2023 年 11 月是此前有记录以来最热的 11 月，当月全球平均气温比工业化前水平高 1.74℃，而今年 …",
+"published": 1796204102.0
+},
+{
+"source": "少数派",
+"title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+"link": "https://sspai.com/post/119918",
+"summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
+"published": 1796203860.0
+},
+{
+"source": "36氪",
+"title": "尼尔森IQ中国区首席客户官 骆琦：逆风中的确定性：消费电子增长机会的重构与再分配 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4094869730214665?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796203027.0
+},
+{
+"source": "爱范儿",
+"title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+"link": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "旗舰模型也要卷能效比#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796202078.0
+},
+{
+"source": "36氪",
+"title": "千行百业，没有同一个AI | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4094747167146753?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796201167.0
+},
+{
+"source": "Solidot",
+"title": "Steam 用户中使用 Linux 比例达到 4.18%",
+"link": "https://www.solidot.org/story?sid=86051",
+"summary": "Valve 公布的 2026 年 11 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.18%，比前一个月增长 0.23%。Windows 操作系统的份额略微降至 93.57%，OSX 占 2.25%。英语仍然是最流行的语言，英语用户占 39.50%，其次是简体中文用户占 21.90%，俄语用户占 10.22%。Steam 玩家所用 PC 最流行配置是 16GB 内存，8 核 CPU，以及英伟达 GeForce RTX 5070 显卡和 …",
+"published": 1796201100.0
+},
+{
+"source": "36氪",
+"title": "36氪x高山新域 具身智能产业联盟发布仪式+联盟圆桌“关键问题” | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4093440076268034?f=rss",
+"summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一…",
+"published": 1796200064.0
+},
+{
+"source": "36氪",
+"title": "敢问敢答（OPC&主理人&客户）-抽盲盒 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4094745212683015?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796196579.0
+},
+{
+"source": "Solidot",
+"title": "亚马逊发布其首个开放权重模型 Ergo",
+"link": "https://www.solidot.org/story?sid=86048",
+"summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 200…",
+"published": 1796195590.0
+},
+{
+"source": "TechCrunch",
+"title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+"link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+"summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+"published": 1796194800.0
+},
+{
+"source": "少数派",
+"title": "入门到精通：从今天开始成为感冒专家",
+"link": "https://sspai.com/post/84574",
+"summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
+"published": 1796194500.0
+},
+{
+"source": "Solidot",
+"title": "沃伦·巴菲特去世，享年 96 岁",
+"link": "https://www.solidot.org/story?sid=86047",
+"summary": "伯克希尔·哈撒韦宣布其最大股东和前 CEO 沃伦·巴菲特（Warren Buffett）于 12 月 1 日去世，享年 96 岁。有奥马哈先知（Oracle of Omaha）之称的巴菲特凭借严谨的长期价值投资理念，积累了逾 1600 亿美元的个人财富。他留下的一句广为人知的投资信念是：“我们最喜欢的持有期限是永远。”尽管拥有巨额财富，巴菲特始终保持着简朴生活方式。2010 年他与比尔盖茨共同发起了捐赠誓言（The Giving Pledge），鼓励亿万富翁们捐出自己的财富用…",
+"published": 1796193527.0
+},
+{
+"source": "Solidot",
+"title": "Michael Caine 爵士去世，享年 93 岁",
+"link": "https://www.solidot.org/story?sid=86046",
+"summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获…",
+"published": 1796190510.0
+},
+{
+"source": "爱范儿",
+"title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
+"link": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796184748.0
+},
+{
+"source": "少数派",
+"title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+"link": "https://sspai.com/post/119867",
+"summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
+"published": 1796182625.0
+},
+{
+"source": "爱范儿",
+"title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+"link": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "究竟会是美好重现还是东施效颦？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796178099.0
+},
+{
+"source": "爱范儿",
+"title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+"link": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "再见，股神#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796176237.0
+},
+{
+"source": "少数派",
+"title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+"link": "https://sspai.com/post/119902",
+"summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
+"published": 1796172976.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "AI agents in regulated industries revive the cloud trust debate",
+"link": "https://siliconangle.com/2026/12/02/ai-agents-regulated-industries-trust-awsreinvent/",
+"summary": "For years, Amazon Web Services Inc. has worked to convince banks, telecom carriers and government agencies to move workloads they believed would never leave the data center. Artificial intelligence is reopening that debate, as AI agents in …",
+"published": 1796232847.0
+},
+{
+"source": "SiliconANGLE",
+"title": "IBM sees a bigger prize in the enterprise AI race",
+"link": "https://siliconangle.com/2026/12/02/ibm-cfo-jim-kavanaugh-rationing-ai-investment-undermine-enterprise-value-ibmtransformationedgeseries/",
+"summary": "Limiting AI spending may seem financially prudent, but it could keep companies from realizing the technology’s greatest returns. As enterprises rethink their AI operating model, finance leaders must identify investments that create measurab…",
+"published": 1796232601.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Starburst targets AI agent query bottlenecks with vectorized execution engine",
+"link": "https://siliconangle.com/2026/12/02/starburst-targets-ai-agent-query-bottlenecks-with-vectorized-execution-engine/",
+"summary": "Starburst Data Inc. today introduced a redesigned query engine that it says can run Apache Iceberg queries up to three times faster than open-source Trino, on which it is based, while using half the CPU time. Starburst said Starburst Nitro …",
+"published": 1796231887.0
+},
+{
+"source": "SiliconANGLE",
+"title": "RealSenseID launches with $19M to develop intelligent facial authentication access solutions",
+"link": "https://siliconangle.com/2026/12/02/realsenseid-launches-with-19m-to-develop-intelligent-facial-authentication-access-solutions/",
+"summary": "RealSenseID Inc., an intelligent vision artificial intelligence biometric access solutions company, launched today following its spinoff from RealSense Inc. with up to $19 million in funding to support product development and expand commerc…",
+"published": 1796230818.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Ora launches with $75M to build the internet for AI agents",
+"link": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+"summary": "Ora, a company working to make the existing web work for artificial intelligence agents, launched today with $75 million in funding across a seed round led by Sequoia and Index Ventures and a Series A round led by Bessemer Venture Partners.…",
+"published": 1796230238.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS adapts its Aurora database to the demands of AI agents",
+"link": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/",
+"summary": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, from accelerating software development to …",
+"published": 1796229024.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Proof beats promises: Five takeaways from Matt Garman’s AWS re:Invent keynote",
+"link": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+"summary": "There was no shortage of product news in Amazon Web Services Inc. Chief Executive Matt Garman’s re:Invent keynote Tuesday, but the thread that tied together his two-plus hours onstage wasn’t product. It was the thesis that, in the agentic a…",
+"published": 1796226222.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
+"link": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+"summary": "Subquadratic Inc., a company developing novel generative artificial intelligence models, today announced the release of Savant, an AI model that combines a 4-million-token context window with powerful reasoning capabilities. As AI agents ta…",
+"published": 1796225436.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS and Anthropic bring frontier AI to customers’ on-premises environments",
+"link": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/",
+"summary": "Amazon Web Services Inc. and Anthropic PBC are expanding their long-running collaboration with the launch of a new offering that enables customers to run artificial intelligence models on-premises inside their own data centers through AWS A…",
+"published": 1796220040.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work",
+"link": "https://siliconangle.com/2026/12/02/exclusive-new-cisco-benchmark-tests-whether-ai-agents-can-do-real-cybersecurity-work/",
+"summary": "Cisco Systems Inc.’s artificial intelligence research and engineering group Cisco Foundation AI today launched Sec-ACE, an open benchmark for evaluating autonomous AI agents on real cybersecurity work. Sec-ACE goes after what Cisco sees as …",
+"published": 1796220038.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Novee’s Infrastructure Pentesting takes offensive AI inside internal networks",
+"link": "https://siliconangle.com/2026/12/02/novees-infrastructure-pentesting-takes-offensive-ai-inside-internal-networks/",
+"summary": "Artificial intelligence penetration testing startup Novee Cyber Security Ltd. today announced the launch of Infrastructure Pentesting, a new capability that extends its autonomous offensive AI into internal networks to allow security teams …",
+"published": 1796216404.0
+},
+{
+"source": "Crunchbase",
+"title": "Biotech Megarounds Are On The Rise, Boosted By AI",
+"link": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
+"summary": "This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025.",
+"published": 1796212859.0
+},
+{
+"source": "Crunchbase",
+"title": "If Your Startup Can’t Survive Your Week Off, You Built A Job, Not A Company",
+"link": "https://news.crunchbase.com/workplace/startup-founder-leadership-advice-how-to-take-a-december-vacation/",
+"summary": "A company that can run for a week without its founder is worth more than one that can't.",
+"published": 1796212804.0
+},
+{
+"source": "SiliconANGLE",
+"title": "HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost",
+"link": "https://siliconangle.com/2026/12/02/hpe-expands-sovereign-and-ai-cloud-infrastructure-with-emphasis-on-control-and-cost/",
+"summary": "Hewlett Packard Enterprise Co. is expanding its sovereign cloud and artificial intelligence infrastructure portfolios with new capabilities that give enterprises more control over where AI workloads run, what autonomous agents can do and ho…",
+"published": 1796202006.0
+},
+{
+"source": "SiliconANGLE",
+"title": "MongoDB beats expectations but its stock tanks on slower growth rate",
+"link": "https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/",
+"summary": "On the face of it, database company MongoDB Inc.’s latest earnings results crushed Wall Street’s expectations, with robust double-digit revenue growth and a profit-per-share that easily beat the analyst consensus estimate. However, investor…",
+"published": 1796177188.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Nvidia chief Jensen Huang denies giving sensitive information to alleged Chinese spy",
+"link": "https://siliconangle.com/2026/12/01/nvidia-chief-jensen-huang-denies-giving-sensitive-information-to-an-alleged-chinese-spy/",
+"summary": "The reinstated Nvidia Corp. Chief Executive Jensen Huang stood in front of two congressional committees today in closed-door sessions where he insisted that, though his extramarital love affairs “brought turmoil” to the company, he did not …",
+"published": 1796176379.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Nvidia introduces Kyber Galaxy computing system for AI satellites",
+"link": "https://siliconangle.com/2026/12/01/nvidia-introduces-kyber-galaxy-computing-system-for-ai-satellites/",
+"summary": "Nvidia Corp. today introduced an artificial intelligence module designed to operate in space. Kyber Galaxy, as the system is called, was unveiled at the company’s GTC conference. It’s the fruit of a collaboration with SpaceX Corp. The space…",
+"published": 1796175492.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Agentic coding puts enterprise software delivery to the test",
+"link": "https://siliconangle.com/2026/12/01/agentic-coding-puts-enterprise-software-delivery-to-the-test-awsreinvent/",
+"summary": "Agentic coding is exposing constraints in enterprise software delivery as AI accelerates code generation without a corresponding increase in the capacity to test, review and release applications. For regulated enterprises, the challenge ext…",
+"published": 1796173896.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Forget tokens: how AWS and enterprises are shifting AI ROI to real business metrics",
+"link": "https://siliconangle.com/2026/12/01/forget-tokens-aws-shifts-enterprise-ai-business-metrics-awsreinvent/",
+"summary": "The enterprise AI conversation is shifting from token counts to business metrics. Organizations that spent two years experimenting now want agents that move customer satisfaction, resolution rates and inventory turns. Amazon Web Services In…",
+"published": 1796170161.0
+}
+]
+}
+}

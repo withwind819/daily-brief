@@ -1,0 +1,1111 @@
+{
+"date": "2026-12-03",
+"total": 157,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+"link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796334464.0
+},
+{
+"source": "InfoQ 中国",
+"title": "企业 AI 的下一场硬仗，在数据层",
+"link": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796334145.0
+},
+{
+"source": "The Decoder",
+"title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+"link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+"summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges…",
+"published": 1796331149.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+"link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+"summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on audit…",
+"published": 1796327601.0
+},
+{
+"source": "The Decoder",
+"title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+"link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+"summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models …",
+"published": 1796325665.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+"link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796322855.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+"link": "https://www.infoq.cn/article/9hPjYkxhAahXSootYgil?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796318212.0
+},
+{
+"source": "InfoQ 中国",
+"title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+"link": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796317093.0
+},
+{
+"source": "InfoQ 中国",
+"title": "代理成本管理和持续优化",
+"link": "https://www.infoq.cn/article/GCmx8Ib70Hzi3EuYqMug?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796316476.0
+},
+{
+"source": "InfoQ 中国",
+"title": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+"link": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796315587.0
+},
+{
+"source": "InfoQ 中国",
+"title": "代理互操作性的开放协议第1部分：MCP上的代理间通信",
+"link": "https://www.infoq.cn/article/tXzbCJiV6t7A3Av7TWTI?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796314857.0
+},
+{
+"source": "InfoQ 中国",
+"title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+"link": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796312039.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+"link": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796309392.0
+},
+{
+"source": "InfoQ 中国",
+"title": "WorkBuddy 应用生成背后的数据层：腾讯云 PG",
+"link": "https://www.infoq.cn/article/bchowKxa8389jb948X23?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796308414.0
+},
+{
+"source": "The Decoder",
+"title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+"link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+"summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has mov…",
+"published": 1796307699.0
+},
+{
+"source": "The Decoder",
+"title": "Leading AI models are becoming increasingly difficult to monitor",
+"link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+"summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent…",
+"published": 1796307324.0
+},
+{
+"source": "The Decoder",
+"title": "Mistral AI applies language model architecture to vehicle crash physics",
+"link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+"summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those…",
+"published": 1796306408.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+"link": "https://openai.com/business/customer-stories/intuit",
+"summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+"published": 1796306400.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Rethinking governance for AI at scale",
+"link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+"summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine disp…",
+"published": 1796306400.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Building for two complementary modes of AI work",
+"link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+"summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies …",
+"published": 1796306400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Meta TLX：一款支持高级硬件功能的原生 GPU 编译器扩展",
+"link": "https://www.infoq.cn/article/EzVZrSvX1WkIVR2FTIML?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796306400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+"link": "https://www.infoq.cn/video/11xFfeyoXiirD0D3giCX?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796305366.0
+},
+{
+"source": "InfoQ 中国",
+"title": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+"link": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796302800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁 Agent 时代的数据新底座！",
+"link": "https://www.infoq.cn/article/klsMrwyNHVb5O8vcFcR3?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796302499.0
+},
+{
+"source": "OpenAI 博客",
+"title": "How we measure alignment",
+"link": "https://openai.com/index/how-we-measure-alignment",
+"summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+"published": 1796299200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "云原生可靠性建设：将可观测性作为多区域容灾切换的控制平面",
+"link": "https://www.infoq.cn/article/iDCCbcXv0k9CGS2Qcxp9?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796299200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+"link": "https://www.infoq.cn/article/QZvDW8rYZpF6NVANor05?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796296333.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚马逊云科技发布了一款完全由代理构建的免费 AWS 本地模拟器",
+"link": "https://www.infoq.cn/article/ymQ2WvvpstFWS5h0aaWg?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796295600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "使用 Amazon Bedrock AgentCore 优化代理系统提示",
+"link": "https://www.infoq.cn/article/6JfK06PfhRoV4f28gTcE?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796293034.0
+},
+{
+"source": "InfoQ 中国",
+"title": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+"link": "https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796292991.0
+},
+{
+"source": "The Decoder",
+"title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+"link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+"summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing fo…",
+"published": 1796292131.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Pillsbury is rethinking access to its collective legal knowledge",
+"link": "https://openai.com/business/customer-stories/pillsbury",
+"summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+"published": 1796284800.0
+},
+{
+"source": "量子位",
+"title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+"link": "https://www.qbitai.com/2026/12/514545.html",
+"summary": "AI数据行业的游戏规则变了",
+"published": 1796280093.0
+},
+{
+"source": "量子位",
+"title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+"link": "https://www.qbitai.com/2026/12/514540.html",
+"summary": "魏牌迈向全动力布局",
+"published": 1796277926.0
+},
+{
+"source": "量子位",
+"title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+"link": "https://www.qbitai.com/2026/12/514531.html",
+"summary": "跻身300B量级第一梯队",
+"published": 1796273977.0
+},
+{
+"source": "量子位",
+"title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+"link": "https://www.qbitai.com/2026/12/514527.html",
+"summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+"published": 1796264705.0
+}
+],
+"科技": [
+{
+"source": "The Verge",
+"title": "Nine big moments from Jensen Huang’s hearing",
+"link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+"summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Mega…",
+"published": 1796334438.0
+},
+{
+"source": "TechCrunch",
+"title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+"link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+"summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+"published": 1796334208.0
+},
+{
+"source": "The Verge",
+"title": "Congress to Jensen: Seriously?",
+"link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+"summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at t…",
+"published": 1796333816.0
+},
+{
+"source": "The Verge",
+"title": "Twitch’s new CEO says gaming prepared him to become an executive",
+"link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+"summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019…",
+"published": 1796333590.0
+},
+{
+"source": "The Verge",
+"title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+"link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+"summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit pr…",
+"published": 1796333287.0
+},
+{
+"source": "The Verge",
+"title": "OpenAI slapped with a human rights complaint over its climate pollution",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+"summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that Op…",
+"published": 1796329366.0
+},
+{
+"source": "The Verge",
+"title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+"link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+"summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportun…",
+"published": 1796328803.0
+},
+{
+"source": "TechCrunch",
+"title": "The most important indicator in AI hasn’t turned red yet",
+"link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+"summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+"published": 1796327995.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+"link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+"summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+"published": 1796327531.0
+},
+{
+"source": "TechCrunch",
+"title": "YouTube TV’s base plan price is increasing by $7",
+"link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+"summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+"published": 1796325041.0
+},
+{
+"source": "TechCrunch",
+"title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+"link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+"summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+"published": 1796324561.0
+},
+{
+"source": "The Verge",
+"title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+"link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+"summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enou…",
+"published": 1796323362.0
+},
+{
+"source": "TechCrunch",
+"title": "Google’s newest app is a collaborative game builder, Pillowfort",
+"link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+"summary": "Pillowfort will be available users aged 18 and above at launch",
+"published": 1796320800.0
+},
+{
+"source": "The Verge",
+"title": "Google has a new game-making tool for ‘co-creation’ with AI",
+"link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+"summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publi…",
+"published": 1796320800.0
+},
+{
+"source": "The Verge",
+"title": "My AI shopping agent failed me on Black Friday",
+"link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+"summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go …",
+"published": 1796319772.0
+},
+{
+"source": "TechCrunch",
+"title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+"link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+"summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+"published": 1796319644.0
+},
+{
+"source": "TechCrunch",
+"title": "‘The board did not ask me to leave,’ Jensen Huang says",
+"link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+"summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+"published": 1796319394.0
+},
+{
+"source": "The Verge",
+"title": "LinkedIn still has a ton of AI posts",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+"summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy …",
+"published": 1796319005.0
+},
+{
+"source": "TechCrunch",
+"title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+"link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+"summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+"published": 1796318740.0
+},
+{
+"source": "TechCrunch",
+"title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+"link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+"summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+"published": 1796316008.0
+},
+{
+"source": "TechCrunch",
+"title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+"link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+"summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+"published": 1796315269.0
+},
+{
+"source": "爱范儿",
+"title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+"link": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "AI 退居幕后，好设计依然是主角。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796314311.0
+},
+{
+"source": "TechCrunch",
+"title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+"link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+"summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+"published": 1796312882.0
+},
+{
+"source": "TechCrunch",
+"title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+"link": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+"summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
+"published": 1796312694.0
+},
+{
+"source": "爱范儿",
+"title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+"link": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "MiniMax 重回牌桌！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796312608.0
+},
+{
+"source": "TechCrunch",
+"title": "Dew’s new web browser is an Arc alternative with AI agents",
+"link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+"summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+"published": 1796311062.0
+},
+{
+"source": "TechCrunch",
+"title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+"link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+"summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+"published": 1796307633.0
+},
+{
+"source": "Solidot",
+"title": "水熊虫如何在无水条件下存活 30 年",
+"link": "https://www.solidot.org/story?sid=86071",
+"summary": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如何，储存细胞的膜以及参与水反应的酶均保持…",
+"published": 1796307385.0
+},
+{
+"source": "TechCrunch",
+"title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+"link": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+"summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
+"published": 1796306940.0
+},
+{
+"source": "少数派",
+"title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+"link": "https://sspai.com/post/119984",
+"summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文",
+"published": 1796306735.0
+},
+{
+"source": "Solidot",
+"title": "DARPA 测试轨道装配和制造",
+"link": "https://www.solidot.org/story?sid=86070",
+"summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方式，要么进行多次发射；但两种方案都受到火…",
+"published": 1796306458.0
+},
+{
+"source": "TechCrunch",
+"title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+"link": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+"summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
+"published": 1796306400.0
+},
+{
+"source": "Solidot",
+"title": "美国男性的睾酮水平过去十年略有上升",
+"link": "https://www.solidot.org/story?sid=86069",
+"summary": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高 7.4%。这一结果是在排除了年龄、BMI、吸烟、饮酒、糖尿病以及其它可能影响性激素的健康因素后得出的。这一结果对近期部分科学家的警告提出了挑战——这些科学家警告人类正面临一场全球性的男性生殖健康危机。这一男性危机可能并不存在。",
+"published": 1796304353.0
+},
+{
+"source": "Solidot",
+"title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+"link": "https://www.solidot.org/story?sid=86068",
+"summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜，以及 Blue Origin 和 Sp…",
+"published": 1796303386.0
+},
+{
+"source": "TechCrunch",
+"title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant — here’s how it will build one",
+"link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+"summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+"published": 1796302800.0
+},
+{
+"source": "36氪",
+"title": "四通股份：拟收购光通信器件公司胜创光电51%股权并取得控制权",
+"link": "https://36kr.com/newsflashes/4096504292574464?f=rss",
+"summary": "36氪获悉，四通股份公告，公司拟以现金方式收购胜创光电51%股权并取得控制权，同时拟将亏损的卫生陶瓷、锆钛矿精炼、日用陶瓷及艺术陶瓷业务整体出售。公司股东拟将合计16.80%股份协议转让给方平辉。本次交易预计构成重大资产重组及关联交易，不构成重组上市，不会导致控股股东及实控人变更。胜创光电主营光无源器件的研发、生产和销售，主要产品包括AWG器件及MT-FA器件，同时销售光纤阵列（FA）和精密V槽等光通信系统核心基础部件。本次交易完成后，标的公司将成为上市公司控股子公司，纳入合…",
+"published": 1796302779.0
+},
+{
+"source": "36氪",
+"title": "热门中概股美股盘前集体走弱，哔哩哔哩跌超2%",
+"link": "https://36kr.com/newsflashes/4096499552077064?f=rss",
+"summary": "36氪获悉，热门中概股美股盘前集体走弱，截至发稿，哔哩哔哩、百度、理想汽车跌超2%，阿里巴巴、京东、拼多多、小鹏集团跌超1%，蔚来跌0.79%。",
+"published": 1796302490.0
+},
+{
+"source": "36氪",
+"title": "美股大型科技股盘前普跌，英伟达跌超4%",
+"link": "https://36kr.com/newsflashes/4096497364632582?f=rss",
+"summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英伟达跌超4%，Meta、亚马逊、微软跌超2%，特斯拉、谷歌跌超1%，苹果跌0.84%，Anthropic涨超2%。",
+"published": 1796302356.0
+},
+{
+"source": "36氪",
+"title": "美国11月企业公布裁员计划增多，但裁员规模仍低于去年同期",
+"link": "https://36kr.com/newsflashes/4096478979310849?f=rss",
+"summary": "职业转型咨询机构挑战者・格雷・克里斯马斯（Challenger，Gray&Christmas）的数据显示，美国雇主上月公布裁员超75000人，同比去年增长6%；公布裁员人数同样环比走高。不过今年1‑11月累计公布裁员达692510人，远低于2025年同期的117万人。11月公布裁员的企业中，有三分之一将原因归于经济环境，28%提到了人工智能带来的影响。（新浪财经）",
+"published": 1796301947.0
+},
+{
+"source": "36氪",
+"title": "Anthropic计划明年初在印度设前沿AI应用实验室",
+"link": "https://36kr.com/newsflashes/4096474069746688?f=rss",
+"summary": "Anthropic当地时间12月3日表示，计划明年年初在印度设立“前沿AI应用实验室”，加强公司与印度政府机构、研究机构及非营利组织的合作。（界面）",
+"published": 1796301581.0
+},
+{
+"source": "36氪",
+"title": "微亿智造：香港公开发售获2543.07倍认购，最终发售价12.07港元",
+"link": "https://36kr.com/newsflashes/4096465560716546?f=rss",
+"summary": "36氪获悉，微亿智造在港交所公告配发结果，香港公开发售获2543.07倍认购，国际发售获1.32倍认购；最终发售价12.07港元，所得款项净额3.879亿港元，H股股份将于2026年12月4日开始在香港联交所买卖。",
+"published": 1796301250.0
+},
+{
+"source": "36氪",
+"title": "漳州发展：子公司拟设合资公司投建漳州核电5、6号机组",
+"link": "https://36kr.com/newsflashes/4096460201673984?f=rss",
+"summary": "36氪获悉，漳州发展公告，公司控股子公司漳发圣城核能拟与中核漳州能源等共同出资设立合资公司，注册资本1亿元，漳发圣城核能认缴1000万元，持股10%。合资公司成立后将根据项目投资总额逐步调整注册资本，预计为78.5亿元，漳发圣城核能预计合计认缴出资7.85亿元。",
+"published": 1796300984.0
+},
+{
+"source": "36氪",
+"title": "得物亮相2026上海体博会：户外品牌营收复合年增长82%",
+"link": "https://36kr.com/newsflashes/4096473106498819?f=rss",
+"summary": "36氪获悉，近日，2026上海国际赛事文化及体育用品博览会在上海举行。会上，得物发布《2026得物户外年轻人消费解读》。据披露，得物户外用户数复合年增长65%、户外品牌营收复合年增长82%；今年以来，平台上近三成户外品牌销售额实现翻倍增长。",
+"published": 1796300876.0
+},
+{
+"source": "36氪",
+"title": "先导基电：子公司签署9.72亿元SOFC金属连接体采购订单",
+"link": "https://36kr.com/newsflashes/4096462780007683?f=rss",
+"summary": "36氪获悉，先导基电公告，公司子公司香港万导近日与重要客户签订日常经营采购订单，向其销售固体氧化物燃料电池（SOFC）金属连接体，订单总金额1.45亿美元，折合人民币约9.72亿元。订单履约期限至2027年12月31日。本次交易为公司子公司承接境外重要客户的采购订单，有助于提升公司全球供应链核心竞争力，预计将在订单履行期内对公司经营业绩有积极影响。",
+"published": 1796300659.0
+},
+{
+"source": "36氪",
+"title": "5天3板直真科技：股票交易异常波动，公司无国产GPU芯片销售收入",
+"link": "https://36kr.com/newsflashes/4096457542910980?f=rss",
+"summary": "36氪获悉，直真科技公告，公司股票于2026年12月2日、3日连续2个交易日收盘价格涨幅偏离值累计达20.19%，属于股票交易异常波动。公司关注到近期市场对国产算力芯片概念关注度较高，截至目前，公司没有销售国产GPU芯片的收入。2026年12月3日，公司股票收盘价为40.70元/股，换手率为20.73%，滚动市盈率为70.49倍，显著高于同行业平均水平。经自查，公司生产经营正常，控股股东和实际控制人不存在应披露而未披露的重大事项。",
+"published": 1796300401.0
+},
+{
+"source": "36氪",
+"title": "比特币24小时跌幅扩大至13.65%，跌破5.2万美元",
+"link": "https://36kr.com/newsflashes/4096464921937153?f=rss",
+"summary": "36氪获悉，比特币24小时跌幅扩大至13.65%，跌破5.2万美元。",
+"published": 1796300376.0
+},
+{
+"source": "36氪",
+"title": "Rapidus推迟部分尖端芯片量产时间表",
+"link": "https://36kr.com/newsflashes/4096454003229961?f=rss",
+"summary": "日本芯片制造商Rapidus公司周四表示，由于AI进步导致潜在客户寻求技术要求更高的规格，该公司已将一些尖端芯片的计划量产开始时间推迟到2028财年或更晚。（财联社）",
+"published": 1796300124.0
+},
+{
+"source": "少数派",
+"title": "新玩意 257｜少数派的编辑们最近买了啥？",
+"link": "https://sspai.com/post/119988",
+"summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+"published": 1796300040.0
+},
+{
+"source": "36氪",
+"title": "美元对冲成本升至八个月新高，市场警惕重磅数据及美联储决议引发剧烈波动",
+"link": "https://36kr.com/newsflashes/4096447575672072?f=rss",
+"summary": "12月3日，在美国一系列重要经济数据公布及美联储��周作出利率决议之前，外汇交易员纷纷加大对美元汇率波动的对冲力度，推动相关期权对冲成本升至八个月以来最高水平。尽管强劲的美国经济数据持续支撑美元上涨，但市场对美元涨势能否延续已表现出一定的谨慎情绪。（新浪财经）",
+"published": 1796299733.0
+},
+{
+"source": "36氪",
+"title": "欧洲央行管委斯图纳拉斯：12月很可能加息25个基点，明年利率路径尚不明朗",
+"link": "https://36kr.com/newsflashes/4096442173178888?f=rss",
+"summary": "12月3日，欧洲央行管委、希腊央行行长扬尼斯·斯图纳拉斯（Yannis Stournaras）表示，欧洲央行本月加息25个基点的可能性很高，但由于经济及通胀前景仍存在较大不确定性，目前难以判断2027年的利率路径。12月加息可能性很高，但不宜对明年政策作出承诺。尽管本周公布的数据显示，欧元区11月通胀率已回落至3.7%，但市场仍预计欧洲央行将在12月17日实施年内第三次加息。（新浪财经）",
+"published": 1796299462.0
+},
+{
+"source": "爱范儿",
+"title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+"link": "https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "告别屏幕公摊#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796299120.0
+},
+{
+"source": "36氪",
+"title": "天孚通信：完成董事会换届选举，选举邹支农为董事长",
+"link": "https://36kr.com/newsflashes/4096432087844101?f=rss",
+"summary": "36氪获悉，天孚通信公告，公司召开第六届董事会第一次会议，选举邹支农为董事长，聘任欧洋为总经理，王志弘、陈凯荣为副总经理，吴文太为财务总监，陈凯荣为董事会秘书，蒋莉莉为证券事务代表。",
+"published": 1796298843.0
+},
+{
+"source": "36氪",
+"title": "永鼎股份：拟15.2亿元转让苏州鼎芯20%股权，预计将增加本年度净利润约33亿元",
+"link": "https://36kr.com/newsflashes/4096417868907777?f=rss",
+"summary": "36氪获悉，永鼎股份公告，公司拟将持有的苏州鼎芯20%股权转让给剑桥科技，转让价格为15.2亿元。本次交易设有业绩对赌条款，若苏州鼎芯2027年度经审计合并营收未超过12亿元，或未能优先满足剑桥科技供货需求，剑桥科技无需支付第三笔转让价款2.2亿元。交易完成后，公司不再拥有苏州鼎芯控制权，不再将其纳入合并报表范围。预计本次股权转让将增加本年度净利润约33亿元。",
+"published": 1796298637.0
+},
+{
+"source": "36氪",
+"title": "剑桥科技：拟15.2亿元受让苏州鼎芯20%股权",
+"link": "https://36kr.com/newsflashes/4096417121715202?f=rss",
+"summary": "36氪获悉，剑桥科技公告，公司拟使用自筹资金及2026年10月完成的H股配售所募集的资金15.2亿元，受让永鼎股份所持有的苏州鼎芯20%股权。本次交易以标的公司100%股权协商定价76亿元为定价基础，设有业绩对赌条款：若苏州鼎芯2027年度经审计合并营业收入未超过12亿元，或未能按保供协议优先满足公司供货需求，公司无需支付第三笔转让价款2.2亿元。交易完成后公司将持有苏州鼎芯20.5525%股权，不纳入合并报表范围。本次交易尚需永鼎股份股东会审议通过。",
+"published": 1796298354.0
+},
+{
+"source": "36氪",
+"title": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警",
+"link": "https://36kr.com/newsflashes/4096430655784194?f=rss",
+"summary": "36氪获悉，上海市人民政府办公厅印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》。其中提到，加强知识产权高质量布局。面向上海市现代化产业体系，分类实施知识产权国际竞争力提升项目，在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警。建立健全未来产业前沿技术专利研判机制，提早布局基础、核心专利。开展专利赋能商标品牌建设，培育拥有高价值专利支撑、市场竞争力强的知名科创企业商标品牌。针对数字文创、网络文学、影视动漫、新…",
+"published": 1796298285.0
+},
+{
+"source": "36氪",
+"title": "微信推送8.0.81版本更新，正式完成iPhone Duo适配",
+"link": "https://36kr.com/newsflashes/4096427180786691?f=rss",
+"summary": "36氪获悉，12月3日晚，微信推送8.0.81版本更新，正式完成iPhone Duo适配。",
+"published": 1796298073.0
+},
+{
+"source": "36氪",
+"title": "启明星辰：公司AI安全业务仍处于早期发展阶段 相关业务产生的收入占营收比例较小",
+"link": "https://36kr.com/newsflashes/4096415294326017?f=rss",
+"summary": "36氪获悉，启明星辰发布股票交易异常波动公告，公司关注到近期市场对人工智能技术发展及其在网络安全领域的应用较为关注，相关话题引发较多讨论。公司积极布局AI安全领域，围绕“AI赋能安全”与“AI应用及智能体安全”两条主线开展产品布局和场景化落地，部分产品已在运营商、金融、能源、政务等行业形成应用案例。目前，公司的AI安全业务仍处于早期发展阶段，市场需求尚在培育和验证过程中，相关业务产生的收入占公司营业收入的比例较小，不会对公司当期经营业绩产生重大影响。",
+"published": 1796298062.0
+},
+{
+"source": "TechCrunch",
+"title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+"link": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+"summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+"published": 1796295600.0
+},
+{
+"source": "36氪",
+"title": "独家｜字节Seed首次分享大模型技术思考和路线",
+"link": "https://36kr.com/p/4096279477109254?f=rss",
+"summary": "文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏：一方面是难以持续，价值越来越低；另一方面在于，蒸馏会让团队无法获得连贯、完整的方法论和经验，很难做出创新成果。 朱文佳说，坚持自研也有风险，如果技术掉队或做不到领先，公司也可能陷入非常被动的境地，或者付…",
+"published": 1796292922.0
+},
+{
+"source": "36氪",
+"title": "平台红利见顶，出海DTC品牌如何拿回品牌主权？｜超级会氪厅嘉宾金句",
+"link": "https://36kr.com/p/4096166005146375?f=rss",
+"summary": "当平台红利见顶，独立站的价值加速凸显：客单价更高、毛利更厚，更关键的是，用户数据、品牌认知和复购关系第一次沉淀在品牌自己手里。越来越多出海企业意识到，DTC不再只是一条渠道的取舍，而是品牌主权的重新确立。行业的底层逻辑，正从“借船出海”转向“造船出海”。 2026年11月24日，36氪「深水规则」·出海系列超级会氪厅第四场落地杭州。围绕“出海DTC品牌——全球增长新范式”这一主题，赛文思SEVENS创意合伙人王柏林、乐歌股份跨境平台经理钱安东等一线出海实战操盘手，分别从DTC…",
+"published": 1796292720.0
+},
+{
+"source": "Solidot",
+"title": "中国游戏市场收入今年预计突破 3700 亿",
+"link": "https://www.solidot.org/story?sid=86067",
+"summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣…",
+"published": 1796292405.0
+},
+{
+"source": "36氪",
+"title": "圆桌对话：场景为王——具身智能落地文商旅的机遇与困境 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4096278396961281?f=rss",
+"summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于…",
+"published": 1796291529.0
+},
+{
+"source": "Solidot",
+"title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+"link": "https://www.solidot.org/story?sid=86066",
+"summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于…",
+"published": 1796290896.0
+},
+{
+"source": "爱范儿",
+"title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
+"link": "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "智能从来不是电动车的专利，也不只有一种标准答案。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796290299.0
+},
+{
+"source": "Solidot",
+"title": "科学家发现能抑制食欲的新物质",
+"link": "https://www.solidot.org/story?sid=86065",
+"summary": "肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。寻找不依赖传统通路、且副作用更少的新机制，一直是代谢研究的重要方向。发表在《细胞》（Cell）杂志上的一项研究识别出一种此前未被报道的生物活性短肽 BRP3。在小鼠实验中，BRP3 能快速、剂量依赖性地抑制摄食并减轻体重，同时不会引发条件性味觉厌恶或…",
+"published": 1796288328.0
+},
+{
+"source": "36氪",
+"title": "周大福「做空黄金」赚了13亿",
+"link": "https://36kr.com/p/4096250000261889?f=rss",
+"summary": "作者 | 谢芸子 编辑 | 张帆 跌了将近一年后，金价又涨了。 11月27日，伦敦现货黄金单日反弹近2.5%；11月30日，金价盘中再涨1.38%，一度站上3700美元/盎司。当然，把镜头拉远，国内金价一个月内仍跌去8.5%，较年初约5600美元/盎司的历史高点，仍低出三分之一。 价格的反复，直接体现在金店的柜台上。 过去几周，北京老字号金店菜百的投资金条热销，有顾客一次性买下两根100克，花了15.63万元。消费者的逻辑很好懂：金价跌了，金条便宜了，先买一些，等以后再涨价。…",
+"published": 1796287743.0
+},
+{
+"source": "Solidot",
+"title": "《堡垒之夜》支持 Linux",
+"link": "https://www.solidot.org/story?sid=86064",
+"summary": "受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒之夜》。目前支持的 Linux 发行版包括 Bazzite、CachyOS、Fedora、Omarchy 和 Ubuntu。Linux 版本的反作弊实现无需安装…",
+"published": 1796287671.0
+},
+{
+"source": "36氪",
+"title": "银河通用机器人首席战略官赵于莉：具身智能大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4096227081356040?f=rss",
+"summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于…",
+"published": 1796287026.0
+},
+{
+"source": "爱范儿",
+"title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+"link": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796285108.0
+},
+{
+"source": "Solidot",
+"title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+"link": "https://www.solidot.org/story?sid=86063",
+"summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资…",
+"published": 1796284367.0
+},
+{
+"source": "36氪",
+"title": "执惠集团创始人兼董事长，亿星郎宇联合创始人、联席总裁刘照慧：当航天科技走进文商旅 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4096192478987010?f=rss",
+"summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于…",
+"published": 1796283937.0
+},
+{
+"source": "36氪",
+"title": "兰台律所高级合伙人何欢《2026中国具身智能产业法律与合规白皮书》发布 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4096151882007304?f=rss",
+"summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于…",
+"published": 1796282575.0
+},
+{
+"source": "Solidot",
+"title": "币安律师通过小额比特币支付向黑客递交法庭命令",
+"link": "https://www.solidot.org/story?sid=86062",
+"summary": "币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文件。在 23,444 个接收地址中，有 22,122 个（约占 94%）此前未持…",
+"published": 1796281541.0
+},
+{
+"source": "36氪",
+"title": "氪睿研究院执行董事、RET睿意德创始合伙人索珊：技术能力到真实价值，场景的大门如何开启？ | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4096106461758216?f=rss",
+"summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于…",
+"published": 1796278637.0
+},
+{
+"source": "Solidot",
+"title": "NSA 建议立即转向后量子加密",
+"link": "https://www.solidot.org/story?sid=86060",
+"summary": "NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。",
+"published": 1796276878.0
+},
+{
+"source": "Solidot",
+"title": "小行星 Bennu 发现含磷化合物",
+"link": "https://www.solidot.org/story?sid=86059",
+"summary": "研究人员在小行星贝努(Bennu)的样本中发现生命分子的关键组成部分——含磷化合物，为其可能形成过程提供了证据。研究结果表明，这些化合物可能是通过贝努行星体上的地质过程形成。含磷化合物常见于地球上的有机分子中，包括ATP(三磷酸腺苷)、DNA(脱氧核糖核酸)中的核酸、磷脂。其广泛存在表明，这些化合物早在生命起源之前就已大量出现，提示它们是在地球上产生或来自地外。之前很少在小行星这类地外天体上检测到这些含磷化合物。研究人员分析了从贝努带回的样本，发现了含磷有机化合物磷酸酯。在实…",
+"published": 1796274605.0
+},
+{
+"source": "TechCrunch",
+"title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+"link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+"summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+"published": 1796274000.0
+},
+{
+"source": "爱范儿",
+"title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+"link": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "编辑部的活现在都让它揽下来了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796272891.0
+},
+{
+"source": "36氪",
+"title": "00后对谈：怎么样去黑客松拿奖 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4095959994155777?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796272359.0
+},
+{
+"source": "少数派",
+"title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+"link": "https://sspai.com/post/119957",
+"summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文",
+"published": 1796270491.0
+},
+{
+"source": "36氪",
+"title": "「天选之炫」华硕天选炫技场-有技就炫，天选上场 | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4095021042516488?f=rss",
+"summary": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有个人名字：公司就是本人。 这场分会场的与众不同之处，在于它不谈规模、不谈融资，只谈一个人生意经的全部关口：获客、复利、定价、成交、避坑。一人公司已经从个体现象，长成了生态事件。 接下来，36氪将以现场…",
+"published": 1796269427.0
+},
+{
+"source": "爱范儿",
+"title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+"link": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "OpenAI 需要再创造一次 ChatGPT#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796262407.0
+},
+{
+"source": "爱范儿",
+"title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
+"link": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "戴字节眼镜，看 Seedance 短剧#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796259650.0
+},
+{
+"source": "爱范儿",
+"title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
+"link": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· 三星否认设备体验部门拟裁员约一万人 · 张雪机车公布员工年货与年终奖，年终奖预计人均 1.5 万元 · 小红书将整治操纵「点点」推荐，涉事品牌可能被限制展示#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796256537.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "AI attackers now strike in minutes, making safe patching at speed critical",
+"link": "https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/",
+"summary": "Patching at artificial intelligence speed, the promise behind IBM Concert, the company’s AI-powered platform for managing application operations, is quickly becoming the baseline as AI-assisted attackers compress months of intrusion work in…",
+"published": 1796334713.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Why math proofs are becoming essential as AI-powered attacks shrink to seconds",
+"link": "https://siliconangle.com/2026/12/03/math-proofs-essential-ai-attacks-speed-up-awsreinvent/",
+"summary": "With AWS Greenlight, Amazon Web Services Inc. is betting that mathematical proof, not blind trust, will decide how much autonomy companies hand to their AI agents. The bet arrives as attacks that once took weeks to unfold now land in second…",
+"published": 1796334112.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption",
+"link": "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/",
+"summary": "Eight major tech firms today backed a call by the U.S. government to accelerate the adoption of post-quantum cryptography. The group includes Amazon.com Inc., Anthropic Group PBC, Apple Inc., Cloudflare Inc., Google LLC, Microsoft Corp., Op…",
+"published": 1796332000.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Voice brings AI agent orchestration closer to customers",
+"link": "https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/",
+"summary": "Enterprises are spinning up AI agents faster than they can govern them, making AI agent orchestration one of the most pressing problems in enterprise technology. Voice is adding a new layer to that problem, as customers increasingly expect …",
+"published": 1796331078.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Data agents and citizen developers advance shadow IT",
+"link": "https://siliconangle.com/2026/12/03/data-agents-citizen-developers-shadow-it-awsreinvent/",
+"summary": "Enterprise AI is moving from experiments into production, and data agents are among the first tools changing how nontechnical employees work. Staff in sales, marketing and finance are now writing software of their own, while AI agents incre…",
+"published": 1796330217.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Poor resource utilization leaves AI capacity idle amid shortages",
+"link": "https://siliconangle.com/2026/12/03/poor-resource-utilization-ai-capacity-idle-awsreinvent/",
+"summary": "Artificial intelligence has made writing and deploying software far easier, and the resulting flood of applications, agents and models is now outrunning cloud supply. Shortages that started with GPUs have spread to CPU and memory, yet poor …",
+"published": 1796329147.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Data analytics shifts to DuckDB as AI agents pick the tools",
+"link": "https://siliconangle.com/2026/12/03/data-analytics-shifts-duckdb-ai-agents-pick-tools-awsreinvent/",
+"summary": "Data analytics is losing one of its oldest assumptions: that working with data at scale means sending queries to a remote cluster. As agents write more of the code and pick more of the tools, the engines they reach for are reshaping how clo…",
+"published": 1796327463.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Why a 10x surge in AI agents is reshaping custom silicon for AWS and the cloud",
+"link": "https://siliconangle.com/2026/12/03/ai-agent-surge-reshaping-aws-custom-silicon-awsreinvent/",
+"summary": "Amazon Web Services Inc.’s custom silicon, from Graviton processors to Trainium accelerators, has grown into a $25 billion business. Now agentic AI is forcing the cloud giant to rethink every layer of its chip stack at once. The work traces…",
+"published": 1796326408.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Elastic develops armor for analysts as AI speeds up attackers",
+"link": "https://siliconangle.com/2026/12/03/data-normalization-shapes-elastic-s-agentic-soc-analysts-awsreinvent/",
+"summary": "Artificial intelligence now lets attackers weaponize a known vulnerability and spread it worldwide at a pace once reserved for nation-states. Security teams are answering with AI agents of their own, but those agents depend on data normaliz…",
+"published": 1796325758.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Agent orchestration becomes the harder AI problem as agents multiply",
+"link": "https://siliconangle.com/2026/12/03/agent-orchestration-ibm-ties-ai-costs-workloads-agents-awsreinvent/",
+"summary": "Enterprise AI has moved past the pilot stage, and agent orchestration is emerging as the harder problem as employees spin up agents faster than information technology teams can track them. Data, security and cost pressures are now convergin…",
+"published": 1796324460.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Supabase rebuilds its backend for agent-native governance",
+"link": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/",
+"summary": "AI agents and nontechnical employees are now building software, and the backends behind that software are struggling to keep up. At Supabase Inc., creating a database now happens at machine speed, which makes agent-native governance a secur…",
+"published": 1796323291.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Roger Healthcare raises $30M to give home health workers breathing room",
+"link": "https://siliconangle.com/2026/12/03/roger-healthcare-raises-30m-to-give-home-health-workers-breathing-room/",
+"summary": "Roger Labs Inc., the company behind Roger Healthcare, an artificial intelligence platform for home health, today announced it has raised $30 million, led by M13, to reduce the burden on healthcare workers’ time. Many Americans receive care …",
+"published": 1796322330.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+"link": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+"summary": "Salesforce Inc. today released an open-weight artificial intelligence model that combines speech recognition, reasoning and agentic tool use, enabling developers to build voice-powered applications that go beyond responding to spoken instru…",
+"published": 1796321964.0
+},
+{
+"source": "SiliconANGLE",
+"title": "8 insights from AWS executives: Provable trust is moving AI agents into production",
+"link": "https://siliconangle.com/2026/12/03/aws-executives-provable-trust-ai-agents-production-awsreinvent/",
+"summary": "Amazon Web Services Inc. is rebuilding the cloud around a new kind of customer: the AI agent. AWS executives now describe agents as the heaviest users of their infrastructure. What keeps most of those agents in pilots is no longer model cap…",
+"published": 1796321815.0
+},
+{
+"source": "SiliconANGLE",
+"title": "From Customer Zero to the agentic enterprise: Dell charts the economics of AI",
+"link": "https://siliconangle.com/2026/12/03/ai-agents-dell-customer-zero-thecube-aifactoriesdatacenters/",
+"summary": "As enterprises move from generative AI experimentation to autonomous agents, the challenge is expanding beyond productivity gains to the cost of running AI at scale. Organizations must account for rising token consumption, changing infrastr…",
+"published": 1796321471.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Salesforce gives AI agents identities of their own and a collective memory",
+"link": "https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/",
+"summary": "Salesforce Inc. today announced two new core updates to its agentic artificial intelligence infrastructure: Agent Identity and Agent Memory, which add AI agent identity and memory capabilities to enhance enterprise control over what agents …",
+"published": 1796318118.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Clipto enables ChatGPT and Claude to search and analyze years of people’s meetings and video calls",
+"link": "https://siliconangle.com/2026/12/03/clipto-enables-chatgpt-and-claude-to-search-and-analyze-years-of-peoples-meetings-and-video-calls/",
+"summary": "Artificial intelligence assistants such as ChatGPT and Claude have become essential tools for millions of workers worldwide, helping them compose emails in seconds, generate complex code and draft reports by looking at whatever data that pe…",
+"published": 1796317250.0
+},
+{
+"source": "EU-Startups",
+"title": "NVIDIA backs British AI startup Hiverge in €37 million round to accelerate algorithm discovery",
+"link": "https://www.eu-startups.com/2026/12/nvidia-backs-british-ai-startup-hiverge-in-e37-million-round-to-accelerate-algorithm-discovery/",
+"summary": "Hiverge, a British AI company building a discovery engine that supercharges algorithms for complex problems across science and industry, has raised €37 million ($40 million) in funding to expand the team and commercial capabilities, acceler…",
+"published": 1796310437.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Exclusive: Yardstik launches Embedded background checks for platforms, names former Okta exec CTO",
+"link": "https://siliconangle.com/2026/12/03/exclusive-yardstik-launches-embedded-background-checks-for-platforms-names-former-okta-exec-cto/",
+"summary": "Workforce screening software provider Yardstik Inc. today announced the launch of Yardstik Embedded, a new business line that allows other software platforms to offer its background checks, fraud prevention and ongoing monitoring inside the…",
+"published": 1796310057.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Mistral introduces Crashtral to bring physics AI simulations to automotive engineering",
+"link": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+"summary": "French foundation model developer Mistral AI SAS today announced the launch of its first physics AI model, Crashtral, trained on petabyte-scale simulation data to provide crash simulation data for the automotive industry. Crash simulation p…",
+"published": 1796306458.0
+},
+{
+"source": "SiliconANGLE",
+"title": "ControlMonkey takes on full cloud environment recovery as backups alone fall short",
+"link": "https://siliconangle.com/2026/12/03/controlmonkey-takes-on-full-cloud-environment-recovery-as-backups-alone-fall-short/",
+"summary": "Cloud configuration disaster recovery company ControlMonkey Ltd. today announced the general availability of cloud recovery orchestration, a new offering for bringing cloud environments back online that combines infrastructure and data reco…",
+"published": 1796306404.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Exclusive: 0G Labs unveils 0GM-2.0 AI model with 120 times the memory of leading AI models",
+"link": "https://siliconangle.com/2026/12/03/exclusive-0g-labs-unveils-0gm-2-0-ai-model-with-120-times-the-memory-of-leading-ai-models/",
+"summary": "Artificial intelligence lab and blockchain developer Zero Gravity Labs Inc. today unveiled 0GM-2.0, a 35 billion-parameter AI model that can draw on up to 120 million tokens of memory. That’s 120 times the 1 million-token context windows of…",
+"published": 1796302846.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Koah Labs and Sail Research try to fix AI’s broken economics with free, ad-supported compute",
+"link": "https://siliconangle.com/2026/12/03/koah-labs-and-sail-research-try-to-fix-ais-broken-economics-with-free-ad-supported-compute/",
+"summary": "Artificial intelligence startups Koah Labs Inc. and Sail Research Inc. have formed an alliance to try to bring an ad-supported contextual advertising model to AI applications and reduce the cost of access. The two companies are partnering t…",
+"published": 1796302842.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Cyrebro AI raises $25M to become a security platform for managed service providers",
+"link": "https://siliconangle.com/2026/12/03/cyrebro-ai-raises-25m-to-become-a-security-platform-for-managed-service-providers/",
+"summary": "Agentic security operations startup Cyrebro AI announced today that it has raised $25 million in a strategic investment to fund its shift from managed security provider to a platform that managed service providers and managed security servi…",
+"published": 1796302822.0
+},
+{
+"source": "EU-Startups",
+"title": "JOIN Impact Fund launches today with €50 million – Europe’s first dedicated social impact fund-of-funds",
+"link": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds/",
+"summary": "Dutch impact investor Wire Group has today launched the “first European fund-of-funds dedicated to social impact“; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million o…",
+"published": 1796299285.0
+},
+{
+"source": "EU-Startups",
+"title": "Zürich’s Planted secures €20 million from EIB to expand production in Germany and create over 100 jobs",
+"link": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/",
+"summary": "Planted, a Zürich-based FoodTech company making plant-based meat from natural ingredients, has secured €20 million in venture debt from the European Investment Bank (EIB). This financing will support the expansion of fermentation capacity a…",
+"published": 1796296074.0
+},
+{
+"source": "EU-Startups",
+"title": "The EU-Startups Podcast | Interview with Olivier Reynaud, co-founder and CEO of Aive",
+"link": "https://www.eu-startups.com/2026/12/the-eu-startups-podcast-interview-with-olivier-reynaud-co-founder-and-ceo-of-aive/",
+"summary": "Key points Co-founding Teads taught him how video advertising and content consumption really work, directly shaping the thesis behind Aive. Working with L’Oréal, LVMH, and Nestlé means producing video at enormous scale, with localization, r…",
+"published": 1796292718.0
+},
+{
+"source": "EU-Startups",
+"title": "MeOut Summit 2026: Bringing innovation back at the heart of CEE",
+"link": "https://www.eu-startups.com/2026/12/meout-summit-2026-bringing-innovation-back-at-the-heart-of-cee/",
+"summary": "On 25 and 26 November 2026, startups, investors, corporations and key ecosystem stakeholders gathered at Budapest’s Akvárium Klub for the inaugural MeOut Summit, which in addition to the official side-events, welcomed more than 1,600 attend…",
+"published": 1796289494.0
+},
+{
+"source": "EU-Startups",
+"title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation",
+"link": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/",
+"summary": "Aikido Security, a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation – allegedly making it Europe’s most valuable private cybersecurity company. The pre-emptiv…",
+"published": 1796288027.0
+},
+{
+"source": "EU-Startups",
+"title": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
+"link": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/",
+"summary": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security. The round was led by …",
+"published": 1796286834.0
+},
+{
+"source": "EU-Startups",
+"title": "Finnish MedTech Askel Healthcare raises €10 million to advance biodegradable knee cartilage repair implant",
+"link": "https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/",
+"summary": "Askel Healthcare, a Finnish MedTech company developing a biodegradable knee cartilage repair implant, has closed its Series A funding round at €10 million. The round was cornerstone-funded by the European Innovation Council (EIC) Fund and l…",
+"published": 1796285430.0
+},
+{
+"source": "EU-Startups",
+"title": "Suprema raises €25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+"link": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/",
+"summary": "Suprema, a Rome-based startup producing high-temperature superconducting (HTS) tape, has raised €25 million in an oversubscribed Seed round. The round was co-led by DeepTech investor Vsquared Ventures and Balderton Capital. It also saw back…",
+"published": 1796281234.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+"link": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+"summary": "Google LLC has been releasing a steady stream of updates to its flagship artificial intelligence offerings, starting with the Gemini 4 Argon text-generation model in October, and it’s now turning its attention to its audio models. The compa…",
+"published": 1796267776.0
+},
+{
+"source": "SiliconANGLE",
+"title": "NSA urges faster post-quantum cryptography rollouts amid AI advances",
+"link": "https://siliconangle.com/2026/12/02/nsa-urges-faster-post-quantum-cryptography-rollouts-amid-ai-advances/",
+"summary": "The U.S. National Security Agency today urged the federal government to more quickly adopt post-quantum cryptography. The NSA shared the guidance in a notice posted on its website. The memo is addressed to government agencies that operate n…",
+"published": 1796262673.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss",
+"link": "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/",
+"summary": "Big-data company Snowflake Inc. posted mixed financial results today, but its revenue growth was so strong that investors appeared to forgive its lower profit-per-share and instead pushed its stock price up more than 10% in late trading. Th…",
+"published": 1796261508.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+"link": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+"summary": "Salesforce Inc. beat expectations in its latest financial results today, but issued lower guidance for the current quarter than fell short of analysts’ estimates, and its stock sank more than 10% after-hours. The company reported adjusted t…",
+"published": 1796259399.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+"link": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+"summary": "Discovery Loop Inc., a startup led by former Google LLC chief scientist Jeff Dean, today announced that it has raised $1.2 billion in a huge seed funding round. Radical Ventures and Khosla Ventures jointly led the round. They were joined by…",
+"published": 1796256651.0
+}
+]
+}
+}

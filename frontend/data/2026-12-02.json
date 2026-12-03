@@ -1,6 +1,6 @@
 {
 "date": "2026-12-02",
-"total": 130,
+"total": 147,
 "categories": {
 "AI": [
 {
@@ -11,11 +11,39 @@
 "published": 1796252600.0
 },
 {
+"source": "The Decoder",
+"title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+"link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+"summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the A…",
+"published": 1796243869.0
+},
+{
+"source": "OpenAI 博客",
+"title": "The demand for frontier intelligence",
+"link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+"summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+"published": 1796241600.0
+},
+{
+"source": "OpenAI 博客",
+"title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+"link": "https://openai.com/business/customer-stories/leave-a-nest",
+"summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+"published": 1796241600.0
+},
+{
 "source": "InfoQ 中国",
 "title": "Quick BI 数据分析智能体的可靠工程实践",
 "link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796240857.0
+},
+{
+"source": "The Decoder",
+"title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+"link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+"summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted …",
+"published": 1796240585.0
 },
 {
 "source": "InfoQ 中国",
@@ -30,6 +58,13 @@
 "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796239658.0
+},
+{
+"source": "The Decoder",
+"title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+"link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+"summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI …",
+"published": 1796234989.0
 },
 {
 "source": "InfoQ 中国",
@@ -114,6 +149,13 @@
 "link": "https://www.infoq.cn/article/9uzbbB9UVpvkRs5wgKXc?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796220000.0
+},
+{
+"source": "量子位",
+"title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+"link": "https://www.qbitai.com/2026/12/514522.html",
+"summary": "人类不在，AI先替老马小播（ber）一会儿～",
+"published": 1796217244.0
 },
 {
 "source": "InfoQ 中国",
@@ -215,6 +257,34 @@
 },
 {
 "source": "量子位",
+"title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+"link": "https://www.qbitai.com/2026/12/514512.html",
+"summary": "一次性看懂中国人工智能的全貌",
+"published": 1796202228.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Joint statement on transition to post-quantum cryptography",
+"link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+"summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+"published": 1796198400.0
+},
+{
+"source": "量子位",
+"title": "啥？连影视飓风也开始做benchmark了？",
+"link": "https://www.qbitai.com/2026/12/514496.html",
+"summary": "",
+"published": 1796193846.0
+},
+{
+"source": "量子位",
+"title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+"link": "https://www.qbitai.com/2026/12/514476.html",
+"summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+"published": 1796193415.0
+},
+{
+"source": "量子位",
 "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
 "link": "https://www.qbitai.com/2026/12/514404.html",
 "summary": "万亿参数，2200 Token/s",
@@ -249,6 +319,13 @@
 "published": 1796176571.0
 },
 {
+"source": "OpenAI 博客",
+"title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+"link": "https://openai.com/index/expanding-our-salesforce-partnership",
+"summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+"published": 1796173500.0
+},
+{
 "source": "量子位",
 "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
 "link": "https://www.qbitai.com/2026/12/514331.html",
@@ -261,9 +338,30 @@
 "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
 "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
 "published": 1796169600.0
+},
+{
+"source": "OpenAI 博客",
+"title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+"link": "https://openai.com/business/customer-stories/godaddy",
+"summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+"published": 1796169600.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Momentic builds software tests that adapt as products change",
+"link": "https://openai.com/business/customer-stories/momentic",
+"summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+"published": 1796169600.0
 }
 ],
 "科技": [
+{
+"source": "少数派",
+"title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+"link": "https://sspai.com/post/119930",
+"summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
+"published": 1796254533.0
+},
 {
 "source": "The Verge",
 "title": "Twitch’s CEO is stepping down",
@@ -786,6 +884,20 @@
 "创投": [
 {
 "source": "SiliconANGLE",
+"title": "Shrinking platform teams swap million-alert days for root causes delivered in minutes",
+"link": "https://siliconangle.com/2026/12/02/incident-command-shifts-ai-agents-alert-floods-grow-awsreinvent/",
+"summary": "Cloud estates are growing faster than the teams that run them, and the old bridge-call model of incident command is starting to break. AI site reliability engineering agents now aim to take the first seat in that room. Platform teams have l…",
+"published": 1796250957.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI shopping agents push retailers to rethink their data foundations",
+"link": "https://siliconangle.com/2026/12/02/data-harmonization-base-agentic-retail-catalyst-awsreinvent/",
+"summary": "Data harmonization is becoming the price of entry for retailers as AI agents start shopping on behalf of consumers. Systems built for human shoppers now have to serve agents, and agentic commerce is rewriting their requirements. A single pu…",
+"published": 1796249900.0
+},
+{
+"source": "SiliconANGLE",
 "title": "AI agents in regulated industries revive the cloud trust debate",
 "link": "https://siliconangle.com/2026/12/02/ai-agents-regulated-industries-trust-awsreinvent/",
 "summary": "For years, Amazon Web Services Inc. has worked to convince banks, telecom carriers and government agencies to move workloads they believed would never leave the data center. Artificial intelligence is reopening that debate, as AI agents in …",
@@ -832,6 +944,13 @@
 "link": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
 "summary": "There was no shortage of product news in Amazon Web Services Inc. Chief Executive Matt Garman’s re:Invent keynote Tuesday, but the thread that tied together his two-plus hours onstage wasn’t product. It was the thesis that, in the agentic a…",
 "published": 1796226222.0
+},
+{
+"source": "EU-Startups",
+"title": "With €4 million in funding, France’s Initiativ prepares to launch its next-generation commodities exchange",
+"link": "https://www.eu-startups.com/2026/12/with-e4-million-in-funding-frances-initiativ-prepares-to-launch-its-next-generation-commodities-exchange/",
+"summary": "Initiativ, a Parisian FinTech founded by commodities trading and financial markets veterans, has today announced it has raised €4 million in a Seed funding round as it prepares to launch InEx, an exchange built for the AI economy, designed …",
+"published": 1796225701.0
 },
 {
 "source": "SiliconANGLE",

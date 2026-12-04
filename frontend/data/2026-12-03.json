@@ -1,6 +1,6 @@
 {
 "date": "2026-12-03",
-"total": 157,
+"total": 171,
 "categories": {
 "AI": [
 {
@@ -158,6 +158,20 @@
 "published": 1796305366.0
 },
 {
+"source": "量子位",
+"title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+"link": "https://www.qbitai.com/2026/12/514860.html",
+"summary": "",
+"published": 1796305313.0
+},
+{
+"source": "量子位",
+"title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+"link": "https://www.qbitai.com/2026/12/514845.html",
+"summary": "奇点真的存在",
+"published": 1796305184.0
+},
+{
 "source": "InfoQ 中国",
 "title": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
 "link": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article",
@@ -257,6 +271,62 @@
 }
 ],
 "科技": [
+{
+"source": "TechCrunch",
+"title": "Inference startup Baseten raises $3B at $30B valuation",
+"link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+"summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+"published": 1796341786.0
+},
+{
+"source": "36氪",
+"title": "8点1氪丨12306新增“不要分配静音车厢”功能；iPhone Duo被曝因破裂太多，替换屏幕和零件不够用；比特币创2年来价格新低",
+"link": "https://36kr.com/p/4097141816263681?f=rss",
+"summary": "今日热点导览 国内金饰价格反弹，再度逼近1100元关口 胖东来回应自有品牌取消DL标志 星巴克考虑并购，谋求业务版图扩张 特斯拉董事长：SpaceX与特斯拉合并谈判尚未达成协议 TOP 3大新闻 “请不要为我分配静音车厢”，12306功能上新 12月1日，有网友发文称，在12306购买高铁票时发现，“静音车厢席位偏好”一栏由过去仅有“请优先为我分配静音车厢席位”一项，变为两个并列选项——新增“请不要为我分配‘静音车厢’席位”，这一变化引发网友热议。12月2日，经视直播记者联系…",
+"published": 1796341710.0
+},
+{
+"source": "The Verge",
+"title": "Silicon Valley, is this your king?",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+"summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals…",
+"published": 1796339700.0
+},
+{
+"source": "The Verge",
+"title": "Rumors of the encryption AI apocalypse keep coming",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+"summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as s…",
+"published": 1796338754.0
+},
+{
+"source": "TechCrunch",
+"title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+"link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+"summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+"published": 1796337962.0
+},
+{
+"source": "TechCrunch",
+"title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+"link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+"summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+"published": 1796336558.0
+},
+{
+"source": "TechCrunch",
+"title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+"link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+"summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+"published": 1796335801.0
+},
+{
+"source": "TechCrunch",
+"title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+"link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+"summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+"published": 1796335101.0
+},
 {
 "source": "The Verge",
 "title": "Nine big moments from Jensen Huang’s hearing",
@@ -847,6 +917,34 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+"link": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+"summary": "Cognition Inc. today announced that it has raised more than $3 billion in funding at a $78 billion valuation. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the investment. The deal comes just three months after…",
+"published": 1796341593.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+"link": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+"summary": "Google LLC today launched Pillowfort, an experimental browser-based canvas from its Google Labs division for building 2D and 3D games with help from artificial intelligence. Pillowfort is aimed at game makers who want AI to take on the grun…",
+"published": 1796339319.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+"link": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+"summary": "Cybersecurity continues to rake in investment, as application security company Aikido Security BV and cyber operations startup Method Security Inc. today announced separate funding rounds totaling $510 million. Aikido raised $370 million at…",
+"published": 1796337820.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI-accelerated attacks shrink a company takeover to four hours",
+"link": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
+"summary": "AI-accelerated attacks are collapsing the window between a vulnerability’s discovery and its exploitation from weeks to hours. That compression leaves traditional patch cycles a step behind adversaries that now automate everything from reco…",
+"published": 1796335176.0
+},
 {
 "source": "SiliconANGLE",
 "title": "AI attackers now strike in minutes, making safe patching at speed critical",

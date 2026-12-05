@@ -1,14 +1,35 @@
 {
 "date": "2026-12-04",
-"total": 69,
+"total": 122,
 "categories": {
 "AI": [
+{
+"source": "HN AI 热门",
+"title": "C64 3D first person game written in assembly by an LLM",
+"link": "https://github.com/needlestack/lest-c64",
+"summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 110 # Comments: 41",
+"published": 1796412805.0
+},
+{
+"source": "The Decoder",
+"title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+"link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+"summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is gr…",
+"published": 1796411504.0
+},
 {
 "source": "InfoQ 中国",
 "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
 "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796407863.0
+},
+{
+"source": "The Decoder",
+"title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+"link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+"summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for target…",
+"published": 1796407012.0
 },
 {
 "source": "InfoQ 中国",
@@ -18,11 +39,46 @@
 "published": 1796404884.0
 },
 {
+"source": "The Decoder",
+"title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+"link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+"summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one…",
+"published": 1796404376.0
+},
+{
+"source": "The Decoder",
+"title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+"link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+"summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains…",
+"published": 1796403692.0
+},
+{
 "source": "InfoQ 中国",
 "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
 "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796400972.0
+},
+{
+"source": "HN AI 热门",
+"title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+"link": "https://an.dywa.ng/ecc.html",
+"summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 807 # Comments: 571",
+"published": 1796400011.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Expanding AI access for California’s public servants",
+"link": "https://openai.com/index/expanding-ai-access-california-government",
+"summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+"published": 1796400000.0
+},
+{
+"source": "The Decoder",
+"title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+"link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+"summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberat…",
+"published": 1796397533.0
 },
 {
 "source": "InfoQ 中国",
@@ -39,6 +95,13 @@
 "published": 1796392800.0
 },
 {
+"source": "HN AI 热门",
+"title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+"link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+"summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 581 # Comments: 323",
+"published": 1796391338.0
+},
+{
 "source": "InfoQ 中国",
 "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
 "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
@@ -46,11 +109,39 @@
 "published": 1796389200.0
 },
 {
+"source": "The Decoder",
+"title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+"link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+"summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shi…",
+"published": 1796386886.0
+},
+{
 "source": "InfoQ 中国",
 "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
 "link": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796385600.0
+},
+{
+"source": "The Decoder",
+"title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+"link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+"summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta ackn…",
+"published": 1796384319.0
+},
+{
+"source": "The Decoder",
+"title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+"link": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+"summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't …",
+"published": 1796383656.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+"link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+"summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI f…",
+"published": 1796383415.0
 },
 {
 "source": "InfoQ 中国",
@@ -100,6 +191,13 @@
 "link": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796376607.0
+},
+{
+"source": "HN AI 热门",
+"title": "Intellectual Debt After Generative AI",
+"link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+"summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 511 # Comments: 358",
+"published": 1796369084.0
 },
 {
 "source": "量子位",
@@ -156,9 +254,184 @@
 "link": "https://www.qbitai.com/2026/12/514888.html",
 "summary": "让认知与“感知行动”高效协作",
 "published": 1796348384.0
+},
+{
+"source": "HN AI 热门",
+"title": "I quit big tech to build with AI",
+"link": "https://drawsolve.com/blog/building-with-ai",
+"summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symboli…",
+"published": 1796345748.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Sierra completes 3 months of work in 2 days with Codex",
+"link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+"summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+"published": 1796342400.0
 }
 ],
 "科技": [
+{
+"source": "The Verge",
+"title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+"link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+"summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes wi…",
+"published": 1796427155.0
+},
+{
+"source": "The Verge",
+"title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+"link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+"summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Coo…",
+"published": 1796425048.0
+},
+{
+"source": "The Verge",
+"title": "Drugs aren’t good for everyone",
+"link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+"summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will s…",
+"published": 1796425034.0
+},
+{
+"source": "TechCrunch",
+"title": "Yo is back to remind us of a time when the internet was fun",
+"link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+"summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+"published": 1796422933.0
+},
+{
+"source": "TechCrunch",
+"title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+"link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+"summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+"published": 1796422055.0
+},
+{
+"source": "The Verge",
+"title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+"link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+"summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garci…",
+"published": 1796420556.0
+},
+{
+"source": "TechCrunch",
+"title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+"link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+"summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+"published": 1796418162.0
+},
+{
+"source": "TechCrunch",
+"title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+"link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+"summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+"published": 1796417466.0
+},
+{
+"source": "TechCrunch",
+"title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+"link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+"summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+"published": 1796410335.0
+},
+{
+"source": "The Verge",
+"title": "Trump is flip-flopping on Jensen Huang — or is he?",
+"link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+"summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there h…",
+"published": 1796409903.0
+},
+{
+"source": "The Verge",
+"title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+"link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+"summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale…",
+"published": 1796406783.0
+},
+{
+"source": "Solidot",
+"title": "Bernie Sanders 呼吁对亿万富翁征税",
+"link": "https://www.solidot.org/story?sid=86083",
+"summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的…",
+"published": 1796403966.0
+},
+{
+"source": "The Verge",
+"title": "Sonos adds iPhone home screen widgets to its iOS app",
+"link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+"summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open th…",
+"published": 1796400012.0
+},
+{
+"source": "The Verge",
+"title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+"link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+"summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that …",
+"published": 1796400000.0
+},
+{
+"source": "Solidot",
+"title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+"link": "https://www.solidot.org/story?sid=86082",
+"summary": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin E 或 IgE。在孤星蜱常见的地区，体…",
+"published": 1796399749.0
+},
+{
+"source": "Solidot",
+"title": "全球暖化增加闪电的频率",
+"link": "https://www.solidot.org/story?sid=86081",
+"summary": "根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上…",
+"published": 1796397442.0
+},
+{
+"source": "The Verge",
+"title": "Jensen Huang’s testimony does not compute",
+"link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+"summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thu…",
+"published": 1796396623.0
+},
+{
+"source": "TechCrunch",
+"title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+"link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+"summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+"published": 1796394593.0
+},
+{
+"source": "Solidot",
+"title": "英国 AI 大臣建议英国人开设两个银行账号",
+"link": "https://www.solidot.org/story?sid=86080",
+"summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。居民应尽量选择不同的银行卡支付网络，如果一个账号属于 Visa 卡，…",
+"published": 1796393836.0
+},
+{
+"source": "TechCrunch",
+"title": "Data centers and startups face big changes with new permitting bill",
+"link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+"summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+"published": 1796393641.0
+},
+{
+"source": "TechCrunch",
+"title": "The biggest obstacle to runaway AI is paying for compute",
+"link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+"summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+"published": 1796389200.0
+},
+{
+"source": "36氪",
+"title": "五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段｜最前线",
+"link": "https://36kr.com/p/4097828190143488?f=rss",
+"summary": "作者｜黄楠 编辑｜袁斯来 12月4日，五一视界地球克隆计划9（EC9）大会在深圳举办。会上，五一视界创始人、董事长兼CEO李熠围绕物理AI基础设施建设，发布了AES 7 AI原生场景底座及AperData无本体采集全系列产品，并介绍SimOne 3、SimOne 4智驾仿真平台的最新进展，同时正式启动了地球克隆计划的W5阶段。 过去一年，物理AI从行业名词变成了资本与产业共同追逐的确定性方向，但一个底层矛盾正在快速暴露：模型的能力边界，正在被数据的供给能力卡住。在大语言模型依…",
+"published": 1796385717.0
+},
+{
+"source": "36氪",
+"title": "2026年度36氪项目推荐卓越投资人评选开启！",
+"link": "https://36kr.com/p/4097811565167878?f=rss",
+"summary": "36氪项目推荐2026年度卓越投资人榜单！ 2026年的创投市场，正在从规模扩张转向价值判断。随着一级市场回归理性，投资机构对项目的考察更加聚焦技术壁垒、产品能力与商业化进展，真正具备长期价值的项目，正成为资本关注的重点。 投资人、FA及产业从业者长期活跃在项目发现与推动的一线，既是优质项目的重要发现者，也是连接创业企业、资本与产业资源的关键力量。让这些项目获得更专业的市场表达，也是创投生态中不可忽视的一环。 好项目需要专业的发现者，也需要有效的市场表达。 基于此，36氪项目…",
+"published": 1796383585.0
+},
 {
 "source": "36氪",
 "title": "华锐精密：拟购买江西明和通达精工有限公司100%股权，股票下周一复牌",
@@ -242,6 +515,13 @@
 "link": "https://36kr.com/newsflashes/4097789087171590?f=rss",
 "summary": "36氪获悉，本次评价对象为2025年1月1日至12月31日开展股票保荐、债券承销、并购重组财务顾问和全国股转公司（北交所）相关投行业务的证券公司，仅开展持续督导业务的证券公司未纳入评价范围。根据《证券公司投行业务质量评价办法（2025年修订）》，评价结果分为A、B、C三类，本次评价结果A类14家、B类64家、C类14家。其类别的划分主要反映参评证券公司股票保荐、债券承销、并购重组财务顾问和全国股转公司（北交所）等四类投行业务执业质量、内控制度建设与执行、服务高水平科技自立自强…",
 "published": 1796381197.0
+},
+{
+"source": "少数派",
+"title": "本周看什么 | 最近值得一看的 9 部作品",
+"link": "https://sspai.com/post/120038",
+"summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文",
+"published": 1796380745.0
 },
 {
 "source": "36氪",
@@ -462,6 +742,97 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "F5 to acquire AI agent security specialist Zenity for $700M",
+"link": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+"summary": "F5 Inc. is buying Zenity Ltd., a startup that helps enterprises prevent their artificial intelligence agents from misusing business data. The companies stated on Thursday that the deal is worth about $700 million. According to CTech, that’s…",
+"published": 1796427991.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS re:Invent takeaways: Provable security could unlock enterprise agents",
+"link": "https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/",
+"summary": "Among the clearest AWS re:Invent takeaways this year: Agents have replaced human developers as the cloud’s most important new customers. Enterprises, however, won’t turn those agents loose until they can prove the agents stay under control.…",
+"published": 1796423673.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Agentic coding outruns the processes meant to govern it",
+"link": "https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/",
+"summary": "Agentic coding is flooding enterprise pipelines with machine-written software faster than decades-old governance processes can absorb it. For banks, federal agencies and other regulated organizations, the question is shifting from whether t…",
+"published": 1796421188.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Cloud cost management turns into a GPU capacity problem",
+"link": "https://siliconangle.com/2026/12/04/new-price-gpu-access-two-year-terms-upfront-awsreinvent/",
+"summary": "Cloud cost management used to mean trimming idle instances and negotiating discounts. Now, artificial intelligence has turned it into a high-stakes wager, as companies sign multiyear deals for graphics processing units and tokens tied to te…",
+"published": 1796420680.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+"link": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+"summary": "A pair of reports about Nvidia Corp. and OpenAI Group PBC set off a broad selloff in tech stocks today. The chipmaker’s shares dropped almost 8% after sources told Semafor that it will “likely” miss a key regulatory deadline. According to t…",
+"published": 1796419190.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+"link": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
+"summary": "Warnings that artificial intelligence could weaken today’s cryptography have turned post-quantum encryption from a long-range planning item into an urgent engineering job. The hard part is less the new math than the sheer number of systems …",
+"published": 1796413305.0
+},
+{
+"source": "SiliconANGLE",
+"title": "HPE’s message from Discover Barcelona: The network now leads",
+"link": "https://siliconangle.com/2026/12/04/hpes-message-from-discover-barcelona-the-network-now-leads/",
+"summary": "For most of its history, Hewlett Packard Enterprise Co. has been known as a compute company that also sold networking. Under Chief Executive Antonio Neri, the company has been working to change that, which is why it acquired Juniper Network…",
+"published": 1796412166.0
+},
+{
+"source": "Crunchbase",
+"title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+"link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+"summary": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.",
+"published": 1796409601.0
+},
+{
+"source": "SiliconANGLE",
+"title": "How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series",
+"link": "https://siliconangle.com/2026/12/04/software-growth-aws-marketplace-thecube-awsmarketplaceseries/",
+"summary": "The AWS Marketplace, where companies can find and deploy solutions from Amazon Web Services Inc. partners, also offers a roadmap for where software growth is headed. When AWS added an AI agents and tools section to Marketplace in July 2025,…",
+"published": 1796397015.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AWS reinvents the cloud for its newest customers: AI agents",
+"link": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/",
+"summary": "Amazon has been seen, sometimes correctly, as falling behind as OpenAI, Anthropic and even closer rivals such as Google stole a march on generative artificial intelligence a few years ago. Now it’s trying to remedy that situation. At Amazon…",
+"published": 1796396449.0
+},
+{
+"source": "SiliconANGLE",
+"title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
+"link": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
+"summary": "As Ecuador’s second-largest private lender by assets, Banco Guayaquil S.A. has a mission to strengthen customer relationships and drive growth across the various financial segments in which it operates. AI deployment will be a key element i…",
+"published": 1796392770.0
+},
+{
+"source": "Crunchbase",
+"title": "Biotech Startup Funding Hits Highest Level In Four Years",
+"link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+"summary": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot.",
+"published": 1796385639.0
+},
+{
+"source": "Crunchbase",
+"title": "Why European Founders Should Go To Silicon Valley Early",
+"link": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/",
+"summary": "Silicon Valley's best investors have decided they can back Europe from California. What does that mean for European founders?",
+"published": 1796385614.0
+},
 {
 "source": "SiliconANGLE",
 "title": "Google unveils MedGemma 2 to power AI agents in healthcare",

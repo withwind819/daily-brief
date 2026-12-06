@@ -1,8 +1,57 @@
 {
 "date": "2026-12-05",
-"total": 31,
+"total": 86,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+"link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+"summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own…",
+"published": 1796501096.0
+},
+{
+"source": "The Decoder",
+"title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+"link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+"summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per t…",
+"published": 1796500814.0
+},
+{
+"source": "The Decoder",
+"title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+"link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+"summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI …",
+"published": 1796486872.0
+},
+{
+"source": "The Decoder",
+"title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+"link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+"summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company…",
+"published": 1796485008.0
+},
+{
+"source": "The Decoder",
+"title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+"link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+"summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael …",
+"published": 1796479319.0
+},
+{
+"source": "The Decoder",
+"title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+"link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+"summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article …",
+"published": 1796477565.0
+},
+{
+"source": "The Decoder",
+"title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+"link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+"summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese A…",
+"published": 1796476204.0
+},
 {
 "source": "InfoQ 中国",
 "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
@@ -18,6 +67,27 @@
 "published": 1796468400.0
 },
 {
+"source": "The Decoder",
+"title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+"link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+"summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubs…",
+"published": 1796467803.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+"link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+"summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest too…",
+"published": 1796466544.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+"link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+"summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential…",
+"published": 1796465558.0
+},
+{
 "source": "InfoQ 中国",
 "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
 "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
@@ -30,9 +100,310 @@
 "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796464800.0
+},
+{
+"source": "量子位",
+"title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+"link": "https://www.qbitai.com/2026/12/515552.html",
+"summary": "循环放进编码器，真的更有用吗？",
+"published": 1796462579.0
+},
+{
+"source": "量子位",
+"title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+"link": "https://www.qbitai.com/2026/12/515539.html",
+"summary": "Anthropic公开历代Claude训练底牌",
+"published": 1796462374.0
+},
+{
+"source": "量子位",
+"title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+"link": "https://www.qbitai.com/2026/12/515519.html",
+"summary": "1999年，Agent就得有记忆了",
+"published": 1796461999.0
+},
+{
+"source": "量子位",
+"title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+"link": "https://www.qbitai.com/2026/12/515507.html",
+"summary": "两条技术路线，寻找四维空间的反例",
+"published": 1796461518.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+"link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+"summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+"published": 1796461200.0
+},
+{
+"source": "量子位",
+"title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+"link": "https://www.qbitai.com/2026/12/515458.html",
+"summary": "MiniCPM5-15B-A2.5B，了解一下~",
+"published": 1796456594.0
+},
+{
+"source": "量子位",
+"title": "最新研究：失眠怕不是缺维D了",
+"link": "https://www.qbitai.com/2026/12/515422.html",
+"summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+"published": 1796447935.0
+},
+{
+"source": "量子位",
+"title": "Claude之父：黄仁勋是个贪婪的人",
+"link": "https://www.qbitai.com/2026/12/515393.html",
+"summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+"published": 1796447803.0
+},
+{
+"source": "量子位",
+"title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+"link": "https://www.qbitai.com/2026/12/515122.html",
+"summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+"published": 1796447633.0
+},
+{
+"source": "量子位",
+"title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+"link": "https://www.qbitai.com/2026/12/515109.html",
+"summary": "AI解题就像直接抄答案",
+"published": 1796439322.0
+},
+{
+"source": "量子位",
+"title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+"link": "https://www.qbitai.com/2026/12/515097.html",
+"summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+"published": 1796437366.0
 }
 ],
 "科技": [
+{
+"source": "爱范儿",
+"title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+"link": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796514153.0
+},
+{
+"source": "The Verge",
+"title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+"summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against …",
+"published": 1796510807.0
+},
+{
+"source": "The Verge",
+"title": "Yo, one of the most pointless apps ever, is back",
+"link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+"summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It e…",
+"published": 1796504157.0
+},
+{
+"source": "The Verge",
+"title": "Fortnite launches its ‘next era’ with a new way to play",
+"link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+"summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous …",
+"published": 1796502784.0
+},
+{
+"source": "TechCrunch",
+"title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+"link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+"summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+"published": 1796502160.0
+},
+{
+"source": "The Verge",
+"title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+"summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp…",
+"published": 1796500172.0
+},
+{
+"source": "TechCrunch",
+"title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+"link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+"summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+"published": 1796496663.0
+},
+{
+"source": "TechCrunch",
+"title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+"link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+"summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+"published": 1796490000.0
+},
+{
+"source": "TechCrunch",
+"title": "Jensen Huang does not recall",
+"link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+"summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+"published": 1796489111.0
+},
+{
+"source": "TechCrunch",
+"title": "Pebble’s $75 ring puts AI agents at your fingertips",
+"link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+"summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+"published": 1796487300.0
+},
+{
+"source": "The Verge",
+"title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+"link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+"summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which even…",
+"published": 1796486400.0
+},
+{
+"source": "The Verge",
+"title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+"link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+"summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if …",
+"published": 1796486280.0
+},
+{
+"source": "爱范儿",
+"title": "鸿蒙星光盛典把排面留给伙伴",
+"link": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796485371.0
+},
+{
+"source": "TechCrunch",
+"title": "8 more iPhone Duo apps that put its foldable screen to good use",
+"link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+"summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+"published": 1796483916.0
+},
+{
+"source": "The Verge",
+"title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+"link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+"summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d…",
+"published": 1796482800.0
+},
+{
+"source": "Solidot",
+"title": "比特币币值跌至 4.1 万美元左右",
+"link": "https://www.solidot.org/story?sid=86088",
+"summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。…",
+"published": 1796479355.0
+},
+{
+"source": "Solidot",
+"title": "天问二号完成首次小行星采样",
+"link": "https://www.solidot.org/story?sid=86087",
+"summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 202…",
+"published": 1796477448.0
+},
+{
+"source": "Solidot",
+"title": "加州居民有权要求与大公司的真人客服对话",
+"link": "https://www.solidot.org/story?sid=86086",
+"summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI …",
+"published": 1796476409.0
+},
+{
+"source": "The Verge",
+"title": "Solitaire is having a moment",
+"link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+"summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any for…",
+"published": 1796475600.0
+},
+{
+"source": "The Verge",
+"title": "A great new app for saving almost anything",
+"link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+"summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've be…",
+"published": 1796475600.0
+},
+{
+"source": "Solidot",
+"title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+"link": "https://www.solidot.org/story?sid=86085",
+"summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服务提供商进行更换。Google 还建议将…",
+"published": 1796475161.0
+},
+{
+"source": "36氪",
+"title": "昂跑想把LightSpray从精英跑鞋做成规模生意｜最前线",
+"link": "https://36kr.com/p/4099304593163523?f=rss",
+"summary": "12月3日，昂跑（On）在上海世博展览馆举办的2026上海体博会上展示了LightSpray技术，并推出两款上海限定配色产品：LightSpray Cloudboom Strike 2和LightSpray Cloudmonster 3 Hyper。前者面向马拉松竞速，后者针对长距离训练。两款产品均采用纯白鞋面与樱桃木红外底，在12月3日至5日展期内开放试穿和销售。 相比推出限定配色，昂跑更值得关注的动作是扩大LightSpray的商业化规模。 LightSpray是昂跑近年…",
+"published": 1796473943.0
+},
+{
+"source": "36氪",
+"title": "半年股价大涨40%，国产「中女」品牌都想活成它",
+"link": "https://36kr.com/p/4096018274468613?f=rss",
+"summary": "作者｜贺哲馨 编辑｜乔芊 寒潮中的另类 2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。 Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。 相比科技公司，这一点市值显然不够看，但对比一下仅五年前排队上市的华尔街时尚宠儿们——Allbirds如今出售资产并转型AI、Farfetch退市，创始人至今还在应付和投资者的官司、Poshmark在持续亏损后被韩国科技巨头Naver…",
+"published": 1796473202.0
+},
+{
+"source": "Solidot",
+"title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+"link": "https://www.solidot.org/story?sid=86084",
+"summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还…",
+"published": 1796469696.0
+},
+{
+"source": "36氪",
+"title": "中信建投：量子科技企业投融资爆发，建议关注核心零部件环节",
+"link": "https://36kr.com/newsflashes/4099122481480969?f=rss",
+"summary": "36氪获悉，中信建投证券研报指出，量子科技企业投融资爆发，重点关注窄线宽激光器、稀释制冷机、低温同轴线缆等环节。当前一级的量子计算公司融资活跃，据不完全统计，2025年中国量子科技领域融资约30亿元，2026年上半年融资额已经超过140亿元，很多公司在A轮就能融到数亿元，整机厂融到钱后加大向上游采购，因此建议优先关注窄线宽激光器、稀释制冷机、低温同轴线缆等核心零部件环节。",
+"published": 1796464731.0
+},
+{
+"source": "36氪",
+"title": "国产储能产品海外爆单，储能产品订单火到按小时发货",
+"link": "https://36kr.com/newsflashes/4099121825465346?f=rss",
+"summary": "今年以来，我国储能产品海外销售持续火热。深圳一家储能企业负责人介绍，“今年是史上卖得最好的，现在我们的产品在欧洲属于脱销的状态，原来我们是按天来排发运物流，但现在我们是按小时来发运的。”记者了解到，由于春节期间工厂放假、船期减少，海外客户通常提前下单，目前，已经有不少企业提前备货，部分企业明年一季度订单已经锁定。数据显示，今年前三季度全球储能电池出货量达779.9GWh（吉瓦时），同比增长73%，出货量前17名的企业中16家来自中国，合计市场份额超过92%。（央视财经）",
+"published": 1796463975.0
+},
+{
+"source": "36氪",
+"title": "美法官同意肯尼迪中心关闭翻修两年",
+"link": "https://36kr.com/newsflashes/4098998016361728?f=rss",
+"summary": "美国一名联邦法官4日部分推翻自己5月发布的禁令，同意肯尼迪表演艺术中心关闭两年进行翻修。美国总统特朗普随后回应称，法官“干了一件对的事”。哥伦比亚特区联邦地区法院法官克里斯托弗·库珀4日裁定，该中心大楼“将在为期两年的翻新和维修后再开放”。不过，他依然维持了先前关于中心名称的裁定，要求特朗普不得将其姓名添加到中心大楼外墙上。（新华社）",
+"published": 1796463319.0
+},
+{
+"source": "36氪",
+"title": "安利股份：公司与苹果合作深化，有新项目处于开发阶段",
+"link": "https://36kr.com/newsflashes/4099121020257539?f=rss",
+"summary": "36氪获悉，安利股份接受机构调研时表示，公司在消费电子品类具有良好的先发优势，覆盖了国内外较多品牌客户，在其部分终端产品及官方配件上实现应用，近两年公司消费电子品类销售情况总体稳定。公司与苹果合作深化，有新项目处于开发阶段。同时积极拓展谷歌、亚马逊等品牌，努力提高市场份额。",
+"published": 1796462491.0
+},
+{
+"source": "36氪",
+"title": "天问二号探测器首次成功开展小行星采样",
+"link": "https://36kr.com/newsflashes/4099120346498056?f=rss",
+"summary": "国家航天局消息，天问二号探测器于2026年12月5日对小行星2016HO3实施首次采样，成功获取到小行星样品。当天，探测器在距离小行星30米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降，于11时59分触地，高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。（央视新闻）",
+"published": 1796462450.0
+},
+{
+"source": "少数派",
+"title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+"link": "https://sspai.com/prime/story/inside-release-notes-261205",
+"summary": "[......]查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+"published": 1796461271.0
+},
+{
+"source": "少数派",
+"title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+"link": "https://sspai.com/post/120053",
+"summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文",
+"published": 1796457457.0
+},
+{
+"source": "爱范儿",
+"title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+"link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796443248.0
+},
 {
 "source": "36氪",
 "title": "年底并购冲刺，上市公司纷纷现金“买单”",
@@ -217,6 +588,20 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "AWS and the economics of expertise",
+"link": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+"summary": "Artificial intelligence agents are a new kind of computing element – adaptive where traditional applications are deterministic. They already deliver value for self-contained tasks. But deploying them across the complex, cross-functional wor…",
+"published": 1796492967.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Cloud 2.0 builds AI primitives as agents become developers",
+"link": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/",
+"summary": "The arrival of cloud 2.0 is following the script of the first public cloud era, with developers driving adoption, security acting as the gating issue and a new class of startups building on top of Amazon Web Services Inc. But this time, the…",
+"published": 1796480921.0
+},
 {
 "source": "SiliconANGLE",
 "title": "TSMC to invest $100B more in US chip infrastructure",

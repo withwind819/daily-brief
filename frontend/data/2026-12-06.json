@@ -1,8 +1,71 @@
 {
 "date": "2026-12-06",
-"total": 20,
+"total": 54,
 "categories": {
 "AI": [
+{
+"source": "HN AI 热门",
+"title": "StudyBolt – Every AI study tool combined into one platform",
+"link": "https://studybolt.ai/",
+"summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 102 # Comments: 0",
+"published": 1796590771.0
+},
+{
+"source": "HN AI 热门",
+"title": "NSA weighing restrictions on AI-powered cryptography work",
+"link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+"summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 199 # Comments: 189",
+"published": 1796588953.0
+},
+{
+"source": "HN AI 热门",
+"title": "Learnings from running an LLM honeypot network",
+"link": "https://vectoral.com/blog/llm-honeypot-network",
+"summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 84 # Comments: 13",
+"published": 1796587337.0
+},
+{
+"source": "The Decoder",
+"title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+"link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+"summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good exam…",
+"published": 1796578497.0
+},
+{
+"source": "The Decoder",
+"title": "Less news coverage pushed Claude users to seek more voting guidance",
+"link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+"summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude f…",
+"published": 1796565703.0
+},
+{
+"source": "HN AI 热门",
+"title": "LLM UI smells and how to avoid them",
+"link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+"summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 817 # Comments: 290",
+"published": 1796564171.0
+},
+{
+"source": "The Decoder",
+"title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+"link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+"summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand…",
+"published": 1796562023.0
+},
+{
+"source": "The Decoder",
+"title": "Pangram's own CEO says people trust the AI detector more than they should",
+"link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+"summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed…",
+"published": 1796557483.0
+},
+{
+"source": "The Decoder",
+"title": "AI models may be building Plato's vision of one shared factual world",
+"link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+"summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had st…",
+"published": 1796555417.0
+},
 {
 "source": "InfoQ 中国",
 "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
@@ -23,9 +86,177 @@
 "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796551200.0
+},
+{
+"source": "The Decoder",
+"title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+"link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+"summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reac…",
+"published": 1796551063.0
+},
+{
+"source": "The Decoder",
+"title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+"link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+"summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished jus…",
+"published": 1796550425.0
+},
+{
+"source": "量子位",
+"title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+"link": "https://www.qbitai.com/2026/12/515599.html",
+"summary": "Agent框架也有苦涩的教训",
+"published": 1796530404.0
+},
+{
+"source": "量子位",
+"title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+"link": "https://www.qbitai.com/2026/12/515585.html",
+"summary": "皮衣换成了夹克，没变的是面临的危机。",
+"published": 1796529702.0
+},
+{
+"source": "HN AI 热门",
+"title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+"link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+"summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 110 # Comments: 35",
+"published": 1796524200.0
 }
 ],
 "科技": [
+{
+"source": "36氪",
+"title": "8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录",
+"link": "https://36kr.com/p/4101394815992833?f=rss",
+"summary": "今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖，666元起 钟睒睒捐赠100亿元股份建钱塘大学 英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 TOP 3大新闻 贾跃亭的法拉第未来，被纳斯达克通知退市 当地时间12月4日，法拉第未来宣布，已收到纳斯达克工作人员出具的认定函，告知公司已不再满足纳斯达克上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美…",
+"published": 1796601287.0
+},
+{
+"source": "少数派",
+"title": "派早报：特斯拉 FSD 在中国落地",
+"link": "https://sspai.com/post/120108",
+"summary": "特斯拉 FSD 在中国落地黄仁勋在美国国会受到严厉质询税务总局明确个人折价出售闲置物品无需缴纳个税美国国家安全局考虑限制 AI 密码学研究因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书《咬文嚼字》发布 2026 年十大流行语看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
+"published": 1796599699.0
+},
+{
+"source": "TechCrunch",
+"title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+"link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+"summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+"published": 1796593369.0
+},
+{
+"source": "TechCrunch",
+"title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+"link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+"summary": "This was probably inevitable.",
+"published": 1796591020.0
+},
+{
+"source": "TechCrunch",
+"title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+"link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+"summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+"published": 1796588962.0
+},
+{
+"source": "The Verge",
+"title": "Apple could build an App Store for AI agents",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+"summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But th…",
+"published": 1796584319.0
+},
+{
+"source": "The Verge",
+"title": "The uncredited father of the CD has died",
+"link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+"summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and r…",
+"published": 1796581527.0
+},
+{
+"source": "TechCrunch",
+"title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+"link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+"summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+"published": 1796576700.0
+},
+{
+"source": "Solidot",
+"title": "ESA 寻求启动自己的载人航天计划",
+"link": "https://www.solidot.org/story?sid=86091",
+"summary": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧…",
+"published": 1796575081.0
+},
+{
+"source": "TechCrunch",
+"title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+"link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+"summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+"published": 1796574756.0
+},
+{
+"source": "The Verge",
+"title": "YouTube is demonetizing AI music",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+"summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launchin…",
+"published": 1796574075.0
+},
+{
+"source": "Solidot",
+"title": "考古学家称发现亚历山大大帝的陵墓",
+"link": "https://www.solidot.org/story?sid=86090",
+"summary": "一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比伦去世后，其遗体经防腐处理被运往亚历山大港，最终安葬于 Soma。该陵墓建筑群之后还容纳了后来统治埃及的托勒密王朝的皇家陵墓。亚历山大的具体安葬地点一直未被现代研究人员发现。埃及旅游与文物部认为，考古学家发现的一座大型石质建筑可能是 Som…",
+"published": 1796572858.0
+},
+{
+"source": "TechCrunch",
+"title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+"link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+"summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+"published": 1796572800.0
+},
+{
+"source": "Solidot",
+"title": "Linux 5.x 系列内核终止支持",
+"link": "https://www.solidot.org/story?sid=86089",
+"summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LT…",
+"published": 1796571989.0
+},
+{
+"source": "The Verge",
+"title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+"link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+"summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some a…",
+"published": 1796565600.0
+},
+{
+"source": "The Verge",
+"title": "There are too many yearly app recaps",
+"link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+"summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it sta…",
+"published": 1796562000.0
+},
+{
+"source": "36氪",
+"title": "科氪|科技深马，敢想敢不同，2026荣耀深圳马拉松今日开跑",
+"link": "https://36kr.com/p/4100561681679361?f=rss",
+"summary": "12月6日， 2026荣耀深圳马拉松正式开赛，城市赛道再次迎来全球3万名跑者，科技与体育在奔跑中同频共振。作为连续五年冠名赞助深圳马拉松的高新科技企业，本次荣耀携荣耀手表6 Pro等全场景智慧生态全程护航，与跑友并肩奔跑、见证佳绩，让硬核科技更有温度地融入大众运动，全场景守护每一次突破。 官方图片 五年同行深马，荣耀以全场景科技全面护航 作为扎根深圳的高新技术企业代表，2026年荣耀已连续五年冠名赞助深圳马拉松，从初次登场的品牌亮相，到如今与3万名全球跑者并肩起跑，荣耀成为赛…",
+"published": 1796550446.0
+},
+{
+"source": "少数派",
+"title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+"link": "https://sspai.com/post/119330",
+"summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+"published": 1796541386.0
+},
+{
+"source": "爱范儿",
+"title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+"link": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "音乐会自己说话#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796540405.0
+},
 {
 "source": "36氪",
 "title": "广西印发平陆运河经济带建设“十五五”实施方案",
@@ -144,6 +375,15 @@
 "link": "https://36kr.com/newsflashes/4100006855361536?f=rss",
 "summary": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。（新浪财经）",
 "published": 1796518800.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future",
+"link": "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/",
+"summary": "One of the Dominican Republic’s largest and fastest-growing private banks is preparing to expand its use of AI. Banco Santa Cruz is taking an incremental approach to adoption, ensuring the necessary controls for data security and privacy ar…",
+"published": 1796587866.0
 }
 ]
 }

@@ -1,8 +1,127 @@
 {
 "date": "2026-12-07",
-"total": 30,
+"total": 106,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "Sans AI font turns scraped web text into gibberish for AI bots",
+"link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+"summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can'…",
+"published": 1796675978.0
+},
+{
+"source": "InfoQ 中国",
+"title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+"link": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796670032.0
+},
+{
+"source": "InfoQ 中国",
+"title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+"link": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796669417.0
+},
+{
+"source": "HN AI 热门",
+"title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+"link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+"summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 116 # Comments: 74",
+"published": 1796669222.0
+},
+{
+"source": "The Decoder",
+"title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+"link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+"summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had de…",
+"published": 1796668566.0
+},
+{
+"source": "The Decoder",
+"title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+"link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+"summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder.",
+"published": 1796668490.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+"link": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796668378.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+"link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+"summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly dif…",
+"published": 1796668101.0
+},
+{
+"source": "InfoQ 中国",
+"title": "叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题",
+"link": "https://www.infoq.cn/article/dpjZgrKQoOKHIxLmI6y1?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796667402.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京",
+"link": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796661567.0
+},
+{
+"source": "InfoQ 中国",
+"title": "2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录",
+"link": "https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796660758.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京",
+"link": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796660718.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+"link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+"summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents o…",
+"published": 1796659776.0
+},
+{
+"source": "InfoQ 中国",
+"title": "缓存从“可选”走向“推荐默认”：Next.js 16.4 为 17 铺路",
+"link": "https://www.infoq.cn/article/afl2A0B3rOfQhBHYWBDZ?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796659200.0
+},
+{
+"source": "HN AI 热门",
+"title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+"link": "https://news.ycombinator.com/item?id=50796504",
+"summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.I think the user's domain kn…",
+"published": 1796657946.0
+},
+{
+"source": "The Decoder",
+"title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+"link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+"summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hos…",
+"published": 1796657879.0
+},
+{
+"source": "The Decoder",
+"title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+"link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+"summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center in…",
+"published": 1796645084.0
+},
 {
 "source": "InfoQ 中国",
 "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
@@ -11,14 +130,364 @@
 "published": 1796643230.0
 },
 {
+"source": "The Decoder",
+"title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+"link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+"summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance…",
+"published": 1796643028.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+"link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+"summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. …",
+"published": 1796642468.0
+},
+{
+"source": "量子位",
+"title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+"link": "https://www.qbitai.com/2026/12/515849.html",
+"summary": "20万用户验证、覆盖29省招录库",
+"published": 1796638878.0
+},
+{
 "source": "InfoQ 中国",
 "title": "从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
 "link": "https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796637600.0
+},
+{
+"source": "The Decoder",
+"title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+"link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+"summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenA…",
+"published": 1796636240.0
+},
+{
+"source": "量子位",
+"title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+"link": "https://www.qbitai.com/2026/12/515845.html",
+"summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+"published": 1796635365.0
+},
+{
+"source": "HN AI 热门",
+"title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+"link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+"summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 245 # Comments: 99",
+"published": 1796627283.0
 }
 ],
 "科技": [
+{
+"source": "The Verge",
+"title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+"link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+"summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's fir…",
+"published": 1796687477.0
+},
+{
+"source": "The Verge",
+"title": "Here are the first photos from NASA’s new Roman Space Telescope",
+"link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+"summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel im…",
+"published": 1796687161.0
+},
+{
+"source": "TechCrunch",
+"title": "Instinct and DoorDash team up for agent-led deliveries",
+"link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+"summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+"published": 1796685694.0
+},
+{
+"source": "The Verge",
+"title": "The Verge’s 2026 fitness and wellness gift guide",
+"link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+"summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support hea…",
+"published": 1796681072.0
+},
+{
+"source": "TechCrunch",
+"title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+"link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+"summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+"published": 1796680338.0
+},
+{
+"source": "The Verge",
+"title": "The Verge’s favorite holiday gifts that cost $50 or less",
+"link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+"summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught betwe…",
+"published": 1796678875.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+"link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+"summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+"published": 1796678615.0
+},
+{
+"source": "The Verge",
+"title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+"link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+"summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze of…",
+"published": 1796677594.0
+},
+{
+"source": "The Verge",
+"title": "Amazon’s Echo Time is back down to its Black Friday price",
+"link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+"summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts…",
+"published": 1796674934.0
+},
+{
+"source": "TechCrunch",
+"title": "Suno wants to redefine what counts as AI-generated music with new label",
+"link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+"summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+"published": 1796673600.0
+},
+{
+"source": "The Verge",
+"title": "Kindle books are getting author commentaries",
+"link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+"summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient…",
+"published": 1796673499.0
+},
+{
+"source": "TechCrunch",
+"title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+"link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+"summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+"published": 1796673382.0
+},
+{
+"source": "The Verge",
+"title": "The PlayStation 5 is back in stock",
+"link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+"summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct …",
+"published": 1796670286.0
+},
+{
+"source": "TechCrunch",
+"title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+"link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+"summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+"published": 1796668749.0
+},
+{
+"source": "TechCrunch",
+"title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+"link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+"summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+"published": 1796668677.0
+},
+{
+"source": "The Verge",
+"title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+"link": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+"summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way:…",
+"published": 1796668051.0
+},
+{
+"source": "TechCrunch",
+"title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+"link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+"summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+"published": 1796662803.0
+},
+{
+"source": "TechCrunch",
+"title": "Reddit tightens teens’ access to chat, mature content, and more",
+"link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+"summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+"published": 1796662800.0
+},
+{
+"source": "TechCrunch",
+"title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+"link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+"summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+"published": 1796662011.0
+},
+{
+"source": "Solidot",
+"title": "日本考虑上调高度专门职在留资格的年收入要求",
+"link": "https://www.solidot.org/story?sid=86105",
+"summary": "日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨论把学术类和技术类的 1 号上调至 400 万日元、2号上调至 700 万日元，把经营类的 1 号上调至 900 万日元、2 号上调至 1500 万日元。",
+"published": 1796659268.0
+},
+{
+"source": "Solidot",
+"title": "巨细胞病毒感染后会终生留在大脑",
+"link": "https://www.solidot.org/story?sid=86104",
+"summary": "一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失。研究显示，大脑免疫细胞在抑制病毒过程中…",
+"published": 1796658623.0
+},
+{
+"source": "TechCrunch",
+"title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+"link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+"summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+"published": 1796658453.0
+},
+{
+"source": "Solidot",
+"title": "AI 订阅服务的留存率较低",
+"link": "https://www.solidot.org/story?sid=86103",
+"summary": "哈佛商学院教授 Mark Egan 领导的团队发表论文《Competition in Generative AI: Evidence from Consumer Demand（尚未经过同行评审）》，分析了 1.74 亿消费者和 1140 亿笔交易的信用卡及借记卡数据。数据显示，截至 2026 年 4 月，约 2.9% 的美国消费者曾为至少一项主流生成式 AI 服务付费。四家主要 AI 服务提供商 OpenAI、Anthropic、Google 和 xAI 的年用户留存率在 2…",
+"published": 1796656082.0
+},
+{
+"source": "TechCrunch",
+"title": "The New York Times is acquiring Letterboxd for $330M",
+"link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+"summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+"published": 1796654125.0
+},
+{
+"source": "TechCrunch",
+"title": "DoorDash data breach leaks over 273M users’ addresses",
+"link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+"summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+"published": 1796654033.0
+},
+{
+"source": "TechCrunch",
+"title": "LG’s battery business resumes partial production after cyberattack",
+"link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+"summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+"published": 1796653124.0
+},
+{
+"source": "TechCrunch",
+"title": "Tesla, SpaceX call off merger over disagreements on valuation",
+"link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+"summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+"published": 1796652555.0
+},
+{
+"source": "Solidot",
+"title": "Wireshark 5.0 发布",
+"link": "https://www.solidot.org/story?sid=86102",
+"summary": "开源网络抓包分析工具 Wireshark 释出了 v5.0 版本。主要新特性包括：记录发送或接收每个数据包的本地进程；HTTP/3 解析器支持重组和解压；统计捕获数据中字段值的出现频率；支持更改颜色、字体和外观模式；等等。Wireshark 上一个版本是 4.6.10，版本号跃迁不是因为包含大量新特性，而是 Wireshark 主开发 Gerald Combs 希望和配套的系统调用和日志分析工具 Stratoshark 对应起来，Stratoshark 刚刚发布了 1.0 版…",
+"published": 1796652506.0
+},
+{
+"source": "TechCrunch",
+"title": "Cohere updates its open source transcription model, launches a nano version",
+"link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+"summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+"published": 1796652000.0
+},
+{
+"source": "TechCrunch",
+"title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+"link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+"summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+"published": 1796648400.0
+},
+{
+"source": "36氪",
+"title": "最前线丨IFA CEO莱夫·林德纳：中国科技出海，欧洲消费者只为“看得见的收益”买单",
+"link": "https://36kr.com/p/4102042111640840?f=rss",
+"summary": "作者丨欧雪 编辑丨袁斯来 近日，在IFA媒体圆桌深圳站，IFA Management CEO莱夫·林德纳（Leif Lindner）与中国媒体进行了一场小范围交流。 林德纳宣布，IFA 2027将推出新平台“IFA Frontier”，把现有的IFA Next初创展区与Computing & Gaming整合进一个更大的生态框架，覆盖AI、计算、半导体、Physical AI、机器人和新兴技术。用他的话说，IFA不只展示成品，还要展示\"成品背后的技术\"。 这一调整有其数据支撑…",
+"published": 1796640816.0
+},
+{
+"source": "Solidot",
+"title": "古腾堡项目下线两周后重新上线",
+"link": "https://www.solidot.org/story?sid=86101",
+"summary": "古腾堡项目（Project Gutenberg）下线逾两周后重新上线。此前有黑客利用该项目已故 CEO 的凭据，在多个热门书籍页面中植入了色情网站链接。古腾堡项目成立于 1971 年，是历史最悠久的数字图书馆，提供数以万计的免费和版权过期电子书，用户无需注册或付费即可访问。古腾堡项目文学档案基金会执行董事 Eric Hellman 表示，安全事件发生于 11 月 15 日，几小时后便被工作人员发现。他们没有发现数据被盗、删除或加密的情况。目前尚不清楚入侵者是如何获取凭据的。对…",
+"published": 1796640776.0
+},
+{
+"source": "爱范儿",
+"title": "国产大模型的天花板，不该由英伟达决定",
+"link": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "国产大模型的上限，不该由英伟达决定#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796640444.0
+},
+{
+"source": "Solidot",
+"title": "LibreOffice 过去半年周平均下载量逾百万",
+"link": "https://www.solidot.org/story?sid=86100",
+"summary": "负责开源办公软件套件 LibreOffice 项目的基金会 The Document Foundation 披露，LibreOffice 26.8 发布之后下载量出现激增，周平均下载量逾百万，认为世界各国都认识到过于依赖少数几家美国公司所带来的问题，正通过拥抱开源软件、开放标准和数字主权去纠正以前犯下的错误。LibreOffice 在 7 月和 8 月月下载量接近 400 万次，9 月突破 450 万次，10 月和 11 月达到 550 万次，逼近 600 万次大关。这意味着…",
+"published": 1796639395.0
+},
+{
+"source": "少数派",
+"title": "派评 | 近期值得关注的 App",
+"link": "https://sspai.com/post/120157",
+"summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+"published": 1796638424.0
+},
+{
+"source": "爱范儿",
+"title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
+"link": "https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "特斯拉说了，这是 L2 级驾驶辅助。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796637772.0
+},
+{
+"source": "Solidot",
+"title": "LG 新能源因勒索软件攻击停产",
+"link": "https://www.solidot.org/story?sid=86098",
+"summary": "韩国电池制造商 LG 新能源遭到网络攻击后，于 12 月 6 日起暂停分布于全球各地的生产设施。韩企因网络攻击而在全球范围内全面暂停生产活动，实属罕见。LG 新能源于 12 月 6 日凌晨发现遭到网络攻击，为防止损失进一步扩大，随即关闭网络系统，由此暂停国内外的一切生产活动，复产时间待定。LG 新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国内外生产线连接的网络系统电源，随后向负责应对网络安全事件的韩国互联网振兴院（KISA）报告相关情况。到 12 月 7 日下午，LG …",
+"published": 1796634865.0
+},
+{
+"source": "Solidot",
+"title": "FreeCAD 26.3 发布，将每年发布 3 个版本",
+"link": "https://www.solidot.org/story?sid=86096",
+"summary": "FreeCAD 宣布采用新的发布方案，每年发布三个版本，版本号基于日历年，所以今年初发布 FreeCAD 1.1 之后下一个版本是 26.3，再下一个版本将是 27.1。FreeCAD 26.3 的新特性包括：Core——支持同时编辑多个文档，每个文档有独立的任务管理和 undo/redo 记录。重新计算任务在后台运行，采用更细粒度的计算机制，确保大型模型保持流畅响应。表达式编辑器中的自动补全功能现在支持模糊匹配。新增质量属性（Mass Properties） 命令，可计算体…",
+"published": 1796629377.0
+},
+{
+"source": "Solidot",
+"title": "腾讯用开放权重模型解决 65 道数学开放问题",
+"link": "https://www.solidot.org/story?sid=86095",
+"summary": "腾讯使用其开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布了相关原始思维链轨迹。腾讯称：“大模型已经开始给出颠覆性的数学成果。截至目前，前沿闭源模型已经攻克了两个千禧年大奖难题，包括 Navier–Stokes 方程与黎曼猜想。然而，这些成果都依赖前沿厂商的内部模型，外界无从得知模型的思维过程，以及借助了怎样的智能体集群。公众能够使用的 GPT 与 Claude 前沿模型同样具备解决一些数学难题的能力，但它们的权重并不公开，数学家无法通过思维链（CoT）看出模型…",
+"published": 1796627116.0
+},
+{
+"source": "少数派",
+"title": "工作多年后，还有必要再读一个硕士吗？",
+"link": "https://sspai.com/post/120120",
+"summary": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。查看全文",
+"published": 1796626815.0
+},
+{
+"source": "Solidot",
+"title": "Windows XP 默认墙纸摄影师去世，享年 84 岁",
+"link": "https://www.solidot.org/story?sid=86094",
+"summary": "史上观看次数最多的照片、Windows XP 默认桌面背景《Bliss》的摄影师 Charles“Chuck”O’Rear 因癌症于 11 月 17 日去世，享年 84 岁。O’Rear 出生于密苏里州堪萨斯城，从小就对摄影感兴趣，小学时就曾以 5 美分的价格为同学拍肖像。他先后担任《堪萨斯城星报》及《洛杉矶时报》的摄影师，1971 年起在《国家地理》工作。1990 年代他在加州 St. Helena 居住期间结识了一名住在 Marin 的女友，每周五下午都会开车去见她。一个…",
+"published": 1796625631.0
+},
+{
+"source": "Solidot",
+"title": "MH370 搜寻工作重启",
+"link": "https://www.solidot.org/story?sid=86093",
+"summary": "失踪十二年的马航 MH370 航班的搜寻工作于周日重新启动。从吉隆坡飞往北京的 MH370 航班于 2014 年 3 月 8 日失踪，当时机上有 239 人。受害者家属希望其失踪之谜最终能解开。此前的多次搜寻尝试均告失败。最新的搜寻工作由美国海洋勘探公司 Ocean Infinity 主导。Ocean Infinity 与马来西亚政府签署了一份“无发现不收费”的协议，Ocean Infinity 只有在找到飞机残骸后才能获得 7000 万美元的报酬。马来西亚政府让该公司在 2…",
+"published": 1796621070.0
+},
+{
+"source": "Solidot",
+"title": "长三角多地刷新 12 月最高气温纪录",
+"link": "https://www.solidot.org/story?sid=86092",
+"summary": "长三角多地上周末接连刷新 12 月最高气温纪录，其中浙江多地气温突破 30 摄氏度。浙江上周六（12 月 5 日）共有 40 个县（市、区）创下当地 12 月最高气温纪录，其中安吉以 30 摄氏度打破全省 12 月最高气温纪录；这一纪录仅维持一天，就被周日录得 31.7 摄氏度的松阳刷新。杭州上周六以 27.1 摄氏度的气温打破尘封 58 年的 12 月最高气温纪录，周日中午主城区气温进一步攀升至 30.7 摄氏度。上海徐家汇气象站周日也录得 26.7 摄氏度的最高气温，打破…",
+"published": 1796618581.0
+},
+{
+"source": "爱范儿",
+"title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+"link": "https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "App 时代过去，苹果需要再革命一次#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796616000.0
+},
 {
 "source": "36氪",
 "title": "世界第一跨钢拱桥——凤来大溪河特大桥主体完工",
@@ -210,6 +679,69 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "AI employee startup Viktor bags $100M in fresh funding",
+"link": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+"summary": "Viktor, a startup that has created an artificial intelligence employee of the same name, said today it has closed on a $100 million Series B funding round at a hefty $2 billion valuation, just 10 months after it was founded. Today’s round w…",
+"published": 1796685333.0
+},
+{
+"source": "SiliconANGLE",
+"title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+"link": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+"summary": "Artificial intelligence training data curation startup DatologyAI Inc. today announced that it has raised $100 million in new funding at a $1 billion valuation. Along with enabling the company to scale up its customer deployments globally, …",
+"published": 1796682351.0
+},
+{
+"source": "SiliconANGLE",
+"title": "SpaceX, Tesla end merger talks after price disagreements, TSLA stock dives",
+"link": "https://siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements/",
+"summary": "SpaceX Corp. and Tesla Inc. today ended their closely watched merger negotiations, at least for now. The companies disclosed the development in separate filings with the U.S. Securities and Exchange Commission. Tesla’s stock fell more than …",
+"published": 1796678129.0
+},
+{
+"source": "SiliconANGLE",
+"title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
+"link": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/",
+"summary": "Amazon Web Services Inc. unveiled a plan at AWS re:Invent to reorient its entire cloud services around artificial intelligence agents — with security and guaranteed as central priorities. That last component is absolutely critical after fea…",
+"published": 1796664177.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Legal tech startup Clio launches Bench, a platform exclusively for judges",
+"link": "https://siliconangle.com/2026/12/07/legal-tech-startup-clio-launches-bench-a-platform-exclusively-for-judges/",
+"summary": "Canadian artificial intelligence legal software provider Clio today launched Bench, a new platform designed exclusively to assist judges and court staff. The company said the new platform introduces an ambient approach to preparing the pape…",
+"published": 1796661047.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Kora Security launches with $20M to build and run AI agents for security teams",
+"link": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/",
+"summary": "Applied artificial intelligence cybersecurity startup Kora Security Ltd. formally launched today with $20 million in new funding to build and run AI agents for enterprise security teams. Founded in July, Kora offers tailored AI solutions fo…",
+"published": 1796655646.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Exclusive: Dashlane adds shadow AI detection as Omnix AI Advisor reaches general availability",
+"link": "https://siliconangle.com/2026/12/07/exclusive-dashlane-adds-shadow-ai-detection-as-omnix-ai-advisor-reaches-general-availability/",
+"summary": "Credential security company Dashlane Inc. today announced the general availability of Omnix AI Advisor, an artificial intelligence assistant in its Omnix platform that admins can question about credential risk in plain language. New with th…",
+"published": 1796652017.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Netwrix shows security teams which sensitive data their AI agents can reach",
+"link": "https://siliconangle.com/2026/12/07/netwrix-shows-security-teams-which-sensitive-data-their-ai-agents-can-reach/",
+"summary": "Identity and data security company Netwrix Corp. today announced new artificial intelligence agent security capabilities for its Netwrix 1Secure platform. The offering is designed to give information technology and security teams at midsize…",
+"published": 1796648441.0
+},
+{
+"source": "SiliconANGLE",
+"title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+"link": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+"summary": "Artificial intelligence model optimization startup Hoid Inc. says it’s giving developers much greater choice about what chips they can use to run their AI applications after raising $7.8 million in seed funding today. The round was led by I…",
+"published": 1796648424.0
+},
 {
 "source": "SiliconANGLE",
 "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",

@@ -1,0 +1,446 @@
+{
+"date": "2026-12-08",
+"total": 62,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+"link": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796744267.0
+},
+{
+"source": "InfoQ 中国",
+"title": "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码",
+"link": "https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796742000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+"link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796742000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+"link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796741561.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
+"link": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796740864.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+"link": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796739496.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+"link": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796738400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+"link": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796734800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+"link": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796731200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+"link": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796731200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
+"link": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796727600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+"link": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796724000.0
+},
+{
+"source": "量子位",
+"title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+"link": "https://www.qbitai.com/2026/12/515954.html",
+"summary": "87美元搓出复杂3D大作",
+"published": 1796709580.0
+},
+{
+"source": "量子位",
+"title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+"link": "https://www.qbitai.com/2026/12/515936.html",
+"summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+"published": 1796698708.0
+},
+{
+"source": "量子位",
+"title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+"link": "https://www.qbitai.com/2026/12/515917.html",
+"summary": "45秒直出、70个全模态参考",
+"published": 1796698310.0
+},
+{
+"source": "量子位",
+"title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+"link": "https://www.qbitai.com/2026/12/515914.html",
+"summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+"published": 1796698212.0
+},
+{
+"source": "量子位",
+"title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+"link": "https://www.qbitai.com/2026/12/515904.html",
+"summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+"published": 1796697587.0
+},
+{
+"source": "量子位",
+"title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+"link": "https://www.qbitai.com/2026/12/515899.html",
+"summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+"published": 1796697244.0
+},
+{
+"source": "量子位",
+"title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+"link": "https://www.qbitai.com/2026/12/515891.html",
+"summary": "做出“影像云平台+大模型”长期运营新模式",
+"published": 1796691662.0
+},
+{
+"source": "量子位",
+"title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+"link": "https://www.qbitai.com/2026/12/515883.html",
+"summary": "MiniMax M4还在发力",
+"published": 1796691007.0
+}
+],
+"科技": [
+{
+"source": "36氪",
+"title": "商务部办公厅等8单位发布关于推进企业出海服务“高效办成一件事”的通知",
+"link": "https://36kr.com/newsflashes/4103284447938049?f=rss",
+"summary": "36氪获悉，商务部办公厅等8单位发布关于推进企业出海服务“高效办成一件事”的通知。",
+"published": 1796716607.0
+},
+{
+"source": "36氪",
+"title": "智元联合华天科技、华智天成，推动具身智能端到端方案落地芯片封测",
+"link": "https://36kr.com/newsflashes/4103283688130056?f=rss",
+"summary": "36氪获悉，智元首批精灵G2机器人在华天科技南京工厂芯片封测产线并线，执行料盘上料、空盘补给和已测料盘下料等作业。方案包括机器人本体、AGV、智能调度系统及产线既有信息系统OneIT，在不改动产线的情况下接入。华天科技提供产线场景与工艺经验，智元提供机器人本体及Genie Operator、Genie Studio、Genie Sim等方案，华智天成承担方案设计与现场落地，并提供OneMind-InduV1和OneRDS。三方表示将继续推进多机台、多工位部署。",
+"published": 1796716561.0
+},
+{
+"source": "36氪",
+"title": "SpaceX与特斯拉合并的中止并非结束，分析师强调交易并未完全被掐灭",
+"link": "https://36kr.com/newsflashes/4103274329376264?f=rss",
+"summary": "特斯拉与SpaceX已解散并购特别委员会，因未能就包含估值在内的交易条款达成一致。两家公司在人工智能、能源等领域拥有重大共同利益，这是促成合并的底层逻辑，且这一逻辑并未改变。业内人士认为，虽然本次交易告吹，但未来两家公司仍有可能重提合并谈判。（财联社）",
+"published": 1796716522.0
+},
+{
+"source": "36氪",
+"title": "福元医药：子公司屈螺酮炔雌醇片（Ⅱ）获药品注册证书",
+"link": "https://36kr.com/newsflashes/4103266547844869?f=rss",
+"summary": "36氪获悉，福元医药公告，公司全资子公司浙江爱生药业收到国家药监局颁发的屈螺酮炔雌醇片(Ⅱ)《药品注册证书》，批准该药品生产。该药品用于女性口服避孕及中度寻常痤疮治疗，视同通过一致性评价。",
+"published": 1796715988.0
+},
+{
+"source": "36氪",
+"title": "Personal Agent：AI2C 的下一场豪赌",
+"link": "https://36kr.com/p/4102959453767424?f=rss",
+"summary": "1994 年，MIT 媒体实验室的研究者 Pattie Maes 就设想过一种软件，它能够学习用户的习惯，主动筛选信息、管理邮件、安排会议，甚至替用户完成日常操作。 三十多年后，这个设想成为科技巨头争相布局的产品方向。 2026 年初，OpenClaw 在开发者社区爆火，很多人第一次直观感受到AI 不只能回答问题，还可以连接各种工具，操作电脑，持续替自己处理事务。 至此，Personal Agent（个人智能体，以下简称 PA）正式从极客群体走向大众视野。 随后，大厂和创业公…",
+"published": 1796715913.0
+},
+{
+"source": "36氪",
+"title": "韩国快捷支付服务PAYCO遭网络攻击，约570万用户信息泄露",
+"link": "https://36kr.com/newsflashes/4103271391069705?f=rss",
+"summary": "韩国快捷支付服务PAYCO提供商NHN PAYCO发布消息称遭到网络攻击，造成约570万名用户信息及36万个加盟商信息泄露。遭泄信息包括用户姓名、地址、手机号码、银行账号、出生日期、性别、国籍等。公司表示，经查发现，PAYCO用户名、密码、支付密码及卡号未遭泄露。（界面）",
+"published": 1796715903.0
+},
+{
+"source": "36氪",
+"title": "机构：Q3联发科与高通当季芯片出货量均同比下滑超30%",
+"link": "https://36kr.com/newsflashes/4103258576160261?f=rss",
+"summary": "市场调查机构CounterPoint Research 报告显示，2026年第三季度全球智能手机AP-SoC芯片市场明显承压。报告指出由于存储芯片成本上升，以及手机厂商采取更谨慎的库存管理策略，导致该季度全球智能手机出货量同比下降22%。受此影响，联发科与高通当季芯片出货量均同比下滑超过 30%。中低端市场预计将承受最大压力，厂商可能减少入门级机型，并优化产品组合以保障利润率。（财联社）",
+"published": 1796715500.0
+},
+{
+"source": "36氪",
+"title": "光华股份：电子封装材料用聚酯树脂仅有小批量试产，尚未形成营业收入",
+"link": "https://36kr.com/newsflashes/4103265794983689?f=rss",
+"summary": "36氪获悉，光华股份在互动平台表示，公司研发的电子封装材料用聚酯树脂，属于特殊用途聚酯树脂，目前仅有小批量试产，尚未形成营业收入。",
+"published": 1796715468.0
+},
+{
+"source": "36氪",
+"title": "国检集团：暂未开展芯片封装测试服务",
+"link": "https://36kr.com/newsflashes/4103263522457089?f=rss",
+"summary": "36氪获悉，国检集团在互动平台表示，公司获批“半导体高纯石英与先进封装材料北京市重点实验室”，面向先进封装材料开展检测评价，暂未开展芯片封装测试环节的测试服务。",
+"published": 1796715330.0
+},
+{
+"source": "36氪",
+"title": "市场监管总局发布《强制性产品认证实施规则 消防产品（试行）》",
+"link": "https://36kr.com/newsflashes/4103250648876802?f=rss",
+"summary": "市场监管总局发布《强制性产品认证实施规则 消防产品（试行）》。 新版规则坚持问题导向和目标导向，对消防产品认证制度进行了系统性重构：将原火灾报警产品、灭火器、避难逃生产品三份规则整合为一份，采用“总规则＋产品附件”体例，覆盖火灾探测报警、可燃气体探测报警、灭火器、消防应急照明和疏散指示系统、逃生、自救呼吸器等产品，并统一实行“型式试验＋初始工厂检查＋获证后监督”认证模式，实现消防产品全品类统一管理。（央视新闻）",
+"published": 1796714899.0
+},
+{
+"source": "36氪",
+"title": "OpenAI发现ChatGPT对话服务错误率升高",
+"link": "https://36kr.com/newsflashes/4103254175122945?f=rss",
+"summary": "OpenAI状态页面显示，公司正在部署缓解措施，受影响组件多达16项，包括对话、登录以及ChatGPT Work。据故障监测网站Downdetector统计，截至美国东部时间凌晨1点35分（北京时间14:35），用户上报OpenAI相关故障已超过2800条。（财联社）",
+"published": 1796714759.0
+},
+{
+"source": "36氪",
+"title": "中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应",
+"link": "https://36kr.com/newsflashes/4103251365086726?f=rss",
+"summary": "外交部发言人毛宁主持例行记者会。彭博社记者提问，美国人工智能企业Anthropic的CEO达里奥·阿莫迪表示，他不支持美国人工智能行业单方面暂停AI开发；但如果能够建立一项真正覆盖全球、可以核查执行情况且中国参与其中的暂停机制，各方就应该采取行动。请问中方是否同意采取这种协作措施来减缓AI发展的速度？“我们注意到有关言论。”毛宁表示，人工智能技术的发展要坚持向上向善、造福人类的方向，要精准把握监管治理的尺度，及时完善防范失控的措施。人工智能的发展和治理需要践行真正的多边主义。…",
+"published": 1796714588.0
+},
+{
+"source": "36氪",
+"title": "澳洲联储：现金利率维持4.85%，暂停激进紧缩",
+"link": "https://36kr.com/newsflashes/4103248094660101?f=rss",
+"summary": "澳洲联储12月8日一致决定将现金利率目标维持在4.85%不变，符合市场预期。这是该行今年内累计加息五次后的首次按兵不动，暂停了发达经济体中最激进的紧缩行动，以评估此前加息对经济的影响以及遏制顽固高企通胀的政策效果。澳洲联储在政策声明中表示，通胀仍处于高位，近期数据证实通胀压力具有广泛性。这反映出受中东冲突影响而处于高位的燃料及其他大宗商品价格正在向国内价格传导，同时国内经济也面临产能压力。人工智能相关需求也在推动全球部分科技相关商品价格快速上涨。（新华财经）",
+"published": 1796714388.0
+},
+{
+"source": "36氪",
+"title": "日本10月经常项目顺差1.9034万亿日元，同比减少28.8%",
+"link": "https://36kr.com/newsflashes/4103243434379012?f=rss",
+"summary": "日本财务省12月8日公布的10月国际收支初值显示，反映与海外货物、服务及投资交易状况的经常项目为顺差1.9034万亿日元（约合人民币792亿元），较上年同期减少28.8%。顺差额连续2个月缩小。（界面）",
+"published": 1796714104.0
+},
+{
+"source": "36氪",
+"title": "占全球六成，我国变压器产能全球第一",
+"link": "https://36kr.com/newsflashes/4103235476473352?f=rss",
+"summary": "中国电力企业联合会最新数据显示，今年以来，依托完整的产业体系、产品解决方案和科技创新能力，中国电力装备出口结构持续优化，高端产品出海步伐加快。今年，随着全球AI算力需求爆发、数据中心建设提速，“变压器”这个传统电力设备成了“香饽饽”。数据显示，今年前十个月，我国变压器出口总值为‌642亿元，同比增长23%。今年以来，中国电力装备的出口结构不断升级，不再只靠性价比取胜，而是靠创新能力和高附加值赢得市场。中国电力企业联合会秘书长郝英杰表示，我国已构建起垂直整合、高效协同的变压器产…",
+"published": 1796713618.0
+},
+{
+"source": "36氪",
+"title": "A股三大指数集体收涨，全市场超5200只个股上涨",
+"link": "https://36kr.com/newsflashes/4103230344037889?f=rss",
+"summary": "36氪获悉，A股三大指数集体收涨，沪指涨1.08%，深成指涨1.59%，创业板指涨1.51%；航天军工、日用化工、发电设备板块领涨，奥普光电涨停，珀莱雅涨超5%，威力传动涨超3%；酒类、银行、电力板块跌幅居前，山西汾酒跌超4%，交通银行、长江电力跌超2%；全市场超5200只个股上涨。",
+"published": 1796713305.0
+},
+{
+"source": "36氪",
+"title": "德意志银行：美联储很可能在2027年初进一步收紧政策",
+"link": "https://36kr.com/newsflashes/4103200054314752?f=rss",
+"summary": "德意志银行策略师表示，美联储主席沃什正面临一项“棘手的沟通挑战”；预计沃什将强调近期市场波动，并指出美联储政策委员会内部存在不同看法；基本预期是，美联储很可能在2027年初进一步收紧政策，即在1月和3月分别加息25个基点。（财联社）",
+"published": 1796713009.0
+},
+{
+"source": "36氪",
+"title": "澳大利亚网络服务商Megaport遭遇网络安全事件",
+"link": "https://36kr.com/newsflashes/4103199377360645?f=rss",
+"summary": "澳大利亚网络服务提供商Megaport宣布暂停股票交易，此前其旗下云服务部门Latitude披露发生网络安全事件。停牌前，Megaport股价已下跌约14%。Latitude表示，公司正在处理一起影响其云服务平台的安全事件，并建议客户立即更改密码，密切监测账户及服务器是否存在可疑活动。Latitude的服务状态页面显示，其线上平台多项服务出现中断或性能下降。目前，公司尚未披露此次安全事件的具体原因、影响范围，以及是否涉及客户数据泄露。（新浪财经）",
+"published": 1796712605.0
+},
+{
+"source": "36氪",
+"title": "中保投资、泰康保险等在嘉兴成立新股权投资合伙企业，出资额约29.95亿",
+"link": "https://36kr.com/newsflashes/4103198010918658?f=rss",
+"summary": "36氪获悉，天眼查App显示，近日，中保投智汇新（嘉兴）股权投资合伙企业（有限合伙）成立，执行事务合伙人为中保投资有限责任公司，出资额约29.95亿人民币，经营范围为股权投资、以私募基金从事创业投资活动。合伙人信息显示，该合伙企业由瑞众人寿保险有限责任公司、富泽人寿保险股份有限公司、泰康人寿保险有限责任公司等共同出资。",
+"published": 1796712220.0
+},
+{
+"source": "36氪",
+"title": "外媒：中国黄金储备超过意大利和法国，跃居全球第三",
+"link": "https://36kr.com/newsflashes/4103209147516420?f=rss",
+"summary": "据外媒报道，随着中国央行持续增持黄金，中国已成为全球第三大黄金储备国。官方公布的数据显示，仅11月，中国央行的黄金储备就增加了19.9吨，达到2455.3吨，账面价值约为2884亿美元。据路透社测算，中国的黄金储备量由此超过意大利和法国，仅次于美国（8133.5吨）和德国（3349.1吨）。“这是一个重要的里程碑。”MKS贵金属艺术制品集团的尼基·希尔斯说。分析师预计，作为全球第二大经济体，中国将继续增购黄金，排名还会进一步上升。因为截至目前，中国的总储备资产规模大约3.7万…",
+"published": 1796712011.0
+},
+{
+"source": "36氪",
+"title": "全球首艘风帆助力甲醇双燃料动力汽车滚装船“沪荣”轮命名交付，一次可载7800辆车",
+"link": "https://36kr.com/newsflashes/4103196252292873?f=rss",
+"summary": "今天，全球首艘风帆助力甲醇双燃料动力汽车滚装船“沪荣”轮在江苏南通命名交付。“沪荣”轮总长199.9米、型宽37.7米，设计载量7800标准车位，总装车面积67076平方米，可承运乘用客车、纯电动汽车、卡车及各类轮式、履带式工程机械设备。船舶搭载甲醇双燃料动力系统，使用绿色甲醇航行时，全生命周期温室气体减排幅度超70%。“沪荣”轮交付后的首个航次，将装载近6000辆出口汽车驶往巴西，为国产汽车出口提供坚实的运力支撑。（央视新闻）",
+"published": 1796711818.0
+},
+{
+"source": "Solidot",
+"title": "纽约时报收购 Letterboxd，承诺保持免费",
+"link": "https://www.solidot.org/story?sid=86107",
+"summary": "纽约时报以 3.3 亿美元从加拿大科技控股公司 Tiny 收购了电影社交目录应用 Letterboxd。Letterboxd 成立于 2011 年总部位于新西兰，拥有逾 3500 万会员，会员可以对电影进行评分和评论，追踪过去看过的电影和时间，创建电影列表，展示自己最喜欢的电影，使用文字关键字标记电影，并与其他影迷互动。Tiny 此前持有 Letterboxd 六成股权，Letterboxd 最近一直在寻找买家，纽约时报、A24、索尼影业、Netflix、派拉蒙以及 Redd…",
+"published": 1796711070.0
+},
+{
+"source": "36氪",
+"title": "与翰森制药达成最高3.17亿元合作，「昂心生物」累计完成数千万美元融资｜36氪首发",
+"link": "https://36kr.com/p/4097338439418881?f=rss",
+"summary": "文 | 刘凌果 编辑 | 海若镜 36氪获悉，AI制药公司昂心生物（AilsynBio）自成立以来已累计完成数千万美元融资，投资方包括亚洲头部美元基金、产业基金等。募集资金将主要用于AI药物研发平台迭代、自研管线推进及团队扩充。 昂心生物成立于2023年，自成立之初就专注于AI原生口服环肽药物研发，致力于成为一家AI Native创新药企。 上个月，昂心与翰森制药达成合作开发协议，后者将利用昂心的AI平台发现新型口服环肽候选药物。据协议，昂心有望获得最高3.17亿元人民币的合…",
+"published": 1796706510.0
+},
+{
+"source": "Solidot",
+"title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+"link": "https://www.solidot.org/story?sid=86106",
+"summary": "Nala Ginrut 写道：SonicBoom 是 HardenedLinux 社区开源的基于 AI 编译器的 Pytorch 平替，目标是完全去除 Pytorch 以减轻部署的痛苦以及冗长的SBOM攻击链，同时提供更好的 AI 训练和推理性能。更重要的是，它同时还提供可复现的输出，也就是在相同release版本，相同系统，相同prompt，相同的随机种子，结果永远不变。这种可复现性使得它能够有更高效率的抽卡，并且容易做安全审计。0.1.0 带来的性能变化是，在 RTX30…",
+"published": 1796705874.0
+},
+{
+"source": "36氪",
+"title": "沐曦股份领投数千万元，前华为云副总裁想把语音模型装进几十元的芯片",
+"link": "https://36kr.com/p/4103077275158280?f=rss",
+"summary": "媲美科技 文｜赵芮 编辑｜张雨忻 如今，AI语音模型正在变得越来越擅长与人交流。从模仿真人的声音、感知人的语气和情绪，到适时接话、回应，语音模型正在追求从“说得像真人”走向“能像人一样交流”。 不过，目前不少具备自然语音交互能力的模型依赖云端算力运行，用户聊得越多，云端调用费用就越高，因持续的模型调用费用，一些端侧硬件难以拥有这类丰富的语音表现。 如果想让一款手机应用或一台售价百元的AI玩具、家电，以可控成本得到这类语音交互体验，需要如何实现？ 媲美科技（Lychee AI）…",
+"published": 1796704142.0
+},
+{
+"source": "36氪",
+"title": "独家对话PICO李晓凯： 过去几年像在经历一场场火灾",
+"link": "https://36kr.com/p/4103066165380865?f=rss",
+"summary": "作者 | 邱晓芬 编辑 | 袁斯来 过去6年，对PICO业务负责人李晓凯而言，像是在经历一场又一场火灾。 从Facebook收购Oculus，到元宇宙概念哑火，再到苹果推出Vision Pro，他看着热钱和期待一次次涌入XR赛道，又在失望后迅速撤离。XR这个老概念，在各个层面都被扫到边缘。以至于当PICO在今年12月，时隔4年发布新一代旗舰MR设备PICO Space Pro时，外界都有些惊讶。 这并不是一款敷衍的产品，在当下甚至有些“不合时宜”。它采用分体式设计，头显本体重…",
+"published": 1796703376.0
+},
+{
+"source": "36氪",
+"title": "给超市店长戴上头环，一个哈佛「企二代」的AI实验",
+"link": "https://36kr.com/p/4102969636898567?f=rss",
+"summary": "作者 | 谢芸子 编辑 | 张帆 北京西城区的一家“物美X超值”门店，店长石晓凯多了一顶特殊的“头环”。他每天理货、补货的常规工作，都会以第一人称视角被拍成视频，实时录入系统。 这种“头环”的全称是“EGO第一人称多目数采头环”，本质上是具身智能行业的数据采集工具——镜头固定在头部、手腕或眼位，能完整记录执行者视野内的遮挡、距离与操作关系。采集到的数据流向同一家公司：灵美智能。 张康融是“中国超市之父”、物美集团创始人张文中之女，本科就读于哈佛大学应用数学专业，之后在清华大学…",
+"published": 1796700661.0
+},
+{
+"source": "36氪",
+"title": "圆桌对话：长效运营——具身智能如何激活新消费赛道？ | 36氪 2026WISE商业之王大会",
+"link": "https://36kr.com/p/4101676329616640?f=rss",
+"summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于…",
+"published": 1796700483.0
+},
+{
+"source": "36氪",
+"title": "独立游戏不相信AI，也没有拒绝AI | 游戏风向标",
+"link": "https://36kr.com/p/4102969761367816?f=rss",
+"summary": "文丨二几 比起ChinaJoy这样的综合行业大展，我在WePlay这样的独立游戏展上总是更自在一点。 这里的展位普遍不大，可能只有一两台电脑用于试玩，任何人都能直接走到开发者面前聊几句想法。从业者之间的交流也可以在遛弯过程中完成，或许上一秒还在和朋友聊天，下一秒就会发现，某个全球知名的开发者正站在旁边。 女王盐偶遇吉田修平 虽然这次展会换了新的场馆，从展商到观众，都难免被场馆里弯弯绕绕的动线折磨。但我还是很喜欢这种松弛感。在场的研发、发行、媒体多多少少都带着工作任务，但大家也…",
+"published": 1796700273.0
+},
+{
+"source": "少数派",
+"title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+"link": "https://sspai.com/post/120065",
+"summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+"published": 1796699387.0
+},
+{
+"source": "爱范儿",
+"title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+"link": "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "让好想法不再「倒」在开机前#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796697254.0
+},
+{
+"source": "36氪",
+"title": "聚焦移动储能与光储微网，「云能魔方」完成近亿元A轮融资｜36氪首发",
+"link": "https://36kr.com/p/4101948142093318?f=rss",
+"summary": "36氪获悉，近日，苏州云能魔方能源科技有限公司（以下简称“云能魔方”）完成近亿元A轮融资。本轮融资由无锡锡创苏环基金、许昌赋豫创投基金联合投资。锡创苏环基金由锡创投受托管理，聚焦绿色低碳与战略性新兴产业赛道，深耕长三角硬科技领域投资。许昌赋豫基金由河南资本集团联合许昌地方国资共同发起、河南资本集团旗下基金管理机构参与管理，是省市联动产业基金，围绕新能源、先进制造等战略性新兴产业开展投资布局。 本轮融资将主要用于移动储能与光储微网核心技术研发及产品认证、无锡与许昌两大生产基地产…",
+"published": 1796695200.0
+},
+{
+"source": "爱范儿",
+"title": "苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store",
+"link": "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "门店即认知#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796694482.0
+},
+{
+"source": "爱范儿",
+"title": "14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了",
+"link": "https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "2026 年了，吉利还在给蓝牌车堆配置。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796694236.0
+},
+{
+"source": "爱范儿",
+"title": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
+"link": "https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "好的 AI 视频模型，应该让创作回归快乐#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796692026.0
+},
+{
+"source": "The Verge",
+"title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+"link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+"summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic report…",
+"published": 1796690403.0
+},
+{
+"source": "爱范儿",
+"title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+"link": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· 蓝色起源首轮外部融资超 100 亿美元，亚马逊、英伟达和 OpenAI 参投 · 特斯拉上海超级工厂第 500 万辆整车下线 · 乘联分会负责人：建议设 C7 驾照，给低速代步车用户多一种选择#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796689064.0
+},
+{
+"source": "少数派",
+"title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+"link": "https://sspai.com/post/120177",
+"summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
+"published": 1796688921.0
+},
+{
+"source": "36氪",
+"title": "8点1氪丨优衣库回应VOGUE穿搭挑战争议；袁记云饺在港交所挂牌上市；全球亿万富豪人数首次突破3000人",
+"link": "https://36kr.com/p/4102817147684361?f=rss",
+"summary": "今日热点导览 特斯拉与SpaceX宣布终止潜在合并谈判 LG电子将在CES2027前推出AI电视 Claude多个模型出现错误率上升，Anthropic：正在调查 比特币暴涨超8%，近18万人爆仓 英伟达GPU出现安全漏洞，数据中心遭黑客入侵 TOP 3大新闻 优衣库回应VOGUE穿搭挑战争议：会对所有试穿过的商品进行检查和整理 近日，《VOGUE服饰与美容》编辑团队在上海优衣库全球旗舰店开展穿搭挑战，引发网络热议。继穿搭造型受到网友吐槽后，拍摄所用服装是否购买、是否重新上架…",
+"published": 1796688109.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+"link": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+"summary": "Microsoft Corp., Nvidia Corp., OpenAI Group PBC and Notion Labs Inc. today formed a new artificial intelligence consortium. The companies refer to the organization as the Interoperable Context working group. It will focus on easing the task…",
+"published": 1796694568.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+"link": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+"summary": "Advanced Micro Devices Inc. is getting even more serious about robots, announcing today the acquisition of a Warsaw, Poland-based startup called Robotec.ai sp. z o.o. for an undisclosed price. Robotec.ai, which has also not disclosed how mu…",
+"published": 1796694177.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Jeff Bezos’ Blue Origin raises $10B+ in first outside funding round",
+"link": "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/",
+"summary": "Blue Origin Enterprises LP today announced that it has raised more than $10 billion in funding. The Series A round, the spaceflight company’s first outside investment, was led by Coatue and Jeff Bezos. The Amazon.com Inc. founder launched B…",
+"published": 1796688122.0
+}
+]
+}
+}

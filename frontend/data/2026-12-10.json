@@ -1,8 +1,43 @@
 {
 "date": "2026-12-10",
-"total": 65,
+"total": 136,
 "categories": {
 "AI": [
+{
+"source": "InfoQ 中国",
+"title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+"link": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796938779.0
+},
+{
+"source": "The Decoder",
+"title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+"link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+"summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's st…",
+"published": 1796936133.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+"link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+"summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Us…",
+"published": 1796934021.0
+},
+{
+"source": "The Decoder",
+"title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+"link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+"summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less q…",
+"published": 1796931348.0
+},
+{
+"source": "The Decoder",
+"title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+"link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+"summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is f…",
+"published": 1796929291.0
+},
 {
 "source": "InfoQ 中国",
 "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
@@ -11,10 +46,24 @@
 "published": 1796928111.0
 },
 {
+"source": "The Decoder",
+"title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+"link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+"summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independ…",
+"published": 1796920859.0
+},
+{
 "source": "InfoQ 中国",
 "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
 "link": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
+"published": 1796914800.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Investing in San Francisco",
+"link": "https://openai.com/index/investing-in-san-francisco-housing",
+"summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
 "published": 1796914800.0
 },
 {
@@ -32,11 +81,25 @@
 "published": 1796911200.0
 },
 {
+"source": "OpenAI 博客",
+"title": "Honoring human rights defenders",
+"link": "https://openai.com/index/honoring-human-rights-defenders",
+"summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+"published": 1796911200.0
+},
+{
 "source": "InfoQ 中国",
 "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
 "link": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796907600.0
+},
+{
+"source": "The Decoder",
+"title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+"link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+"summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of m…",
+"published": 1796906803.0
 },
 {
 "source": "InfoQ 中国",
@@ -60,11 +123,32 @@
 "published": 1796904000.0
 },
 {
+"source": "OpenAI 博客",
+"title": "Additional privacy information for Australian users",
+"link": "https://openai.com/policies/au-privacy-information",
+"summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+"published": 1796904000.0
+},
+{
+"source": "The Decoder",
+"title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+"link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+"summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deli…",
+"published": 1796903928.0
+},
+{
 "source": "InfoQ 中国",
 "title": "NetWasm 0.10 提升了 C# 在 WebAssembly 上的运行速度，现已比 Mono AOT 更快",
 "link": "https://www.infoq.cn/article/C0LddjN8X22ofcUf7pS2?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796900400.0
+},
+{
+"source": "量子位",
+"title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+"link": "https://www.qbitai.com/2026/12/516410.html",
+"summary": "激辩Agent时代",
+"published": 1796899150.0
 },
 {
 "source": "InfoQ 中国",
@@ -95,6 +179,20 @@
 "published": 1796894832.0
 },
 {
+"source": "量子位",
+"title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+"link": "https://www.qbitai.com/2026/12/516403.html",
+"summary": "奖金和新股票也暂停了",
+"published": 1796893763.0
+},
+{
+"source": "量子位",
+"title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+"link": "https://www.qbitai.com/2026/12/516393.html",
+"summary": "触觉训练数据暴涨近10倍",
+"published": 1796892879.0
+},
+{
 "source": "InfoQ 中国",
 "title": "不止买量：中国App出海如何建立增长新引擎",
 "link": "https://www.infoq.cn/article/o7268l5ooXWbQWZMiq5l?utm_source=rss&utm_medium=article",
@@ -114,15 +212,267 @@
 "link": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1796889600.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Reconstructing molecular structures with AI",
+"link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+"summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+"published": 1796889600.0
+},
+{
+"source": "量子位",
+"title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+"link": "https://www.qbitai.com/2026/12/516330.html",
+"summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+"published": 1796887425.0
+},
+{
+"source": "量子位",
+"title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+"link": "https://www.qbitai.com/2026/12/516326.html",
+"summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+"published": 1796886613.0
+},
+{
+"source": "量子位",
+"title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+"link": "https://www.qbitai.com/2026/12/516318.html",
+"summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+"published": 1796883201.0
+},
+{
+"source": "量子位",
+"title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+"link": "https://www.qbitai.com/2026/12/516312.html",
+"summary": "一句话，说给全世界听。",
+"published": 1796882843.0
+},
+{
+"source": "量子位",
+"title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+"link": "https://www.qbitai.com/2026/12/516244.html",
+"summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+"published": 1796875001.0
 }
 ],
 "科技": [
+{
+"source": "TechCrunch",
+"title": "It shouldn’t be this easy to launch an online smear campaign",
+"link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+"summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+"published": 1796944116.0
+},
+{
+"source": "TechCrunch",
+"title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+"link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+"summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+"published": 1796943396.0
+},
+{
+"source": "TechCrunch",
+"title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+"link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+"summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+"published": 1796941575.0
+},
+{
+"source": "The Verge",
+"title": "The Odyssey 4K Blu-ray is supposed to look that way",
+"link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+"summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix,…",
+"published": 1796940108.0
+},
+{
+"source": "The Verge",
+"title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+"link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+"summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as r…",
+"published": 1796939996.0
+},
+{
+"source": "TechCrunch",
+"title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+"link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+"summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+"published": 1796939888.0
+},
+{
+"source": "The Verge",
+"title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+"link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+"summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddo…",
+"published": 1796939870.0
+},
+{
+"source": "The Verge",
+"title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+"link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+"summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"reta…",
+"published": 1796938096.0
+},
+{
+"source": "TechCrunch",
+"title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+"link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+"summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+"published": 1796937603.0
+},
+{
+"source": "TechCrunch",
+"title": "Google engineer resigns over ‘reckless pace of AI development’",
+"link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+"summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+"published": 1796937299.0
+},
+{
+"source": "TechCrunch",
+"title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+"link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+"summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+"published": 1796936997.0
+},
+{
+"source": "TechCrunch",
+"title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+"link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+"summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+"published": 1796936979.0
+},
+{
+"source": "The Verge",
+"title": "The FCC has failed to whack DJI’s latest mole",
+"link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+"summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an inve…",
+"published": 1796932801.0
+},
+{
+"source": "TechCrunch",
+"title": "Allstate’s website is down again, while agents complain of continued outages",
+"link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+"summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+"published": 1796930290.0
+},
+{
+"source": "TechCrunch",
+"title": "Gemini in Chrome can now automatically apply saved AI skills",
+"link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+"summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+"published": 1796928579.0
+},
+{
+"source": "TechCrunch",
+"title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+"link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+"summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
+"published": 1796922000.0
+},
+{
+"source": "Solidot",
+"title": "蜘蛛纸牌从免费应用变成订阅应用",
+"link": "https://www.solidot.org/story?sid=86138",
+"summary": "Windowslatest 的一篇文章回顾了 Windows 操作系统曾经预装的休闲游戏蜘蛛纸牌过去三十多年的变迁。蜘蛛纸牌最早是捆绑在 Windows 3.0 中于 1990 年发布的 ，一直到 Windows 7 时代纸牌游戏一直免费且预装在操作系统中。但 Windows 8 微软决定不再预装游戏，而是通过其应用商店发布名为 Solitaire Collection 的纸牌游戏合集。它有广告，用户可通过付费移除广告。Windows 11 的纸牌游戏 Premium 版本是…",
+"published": 1796920851.0
+},
+{
+"source": "TechCrunch",
+"title": "Instinct brings its AI agent to Google Messages with RCS support",
+"link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+"summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+"published": 1796920795.0
+},
+{
+"source": "TechCrunch",
+"title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+"link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+"summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+"published": 1796918400.0
+},
+{
+"source": "TechCrunch",
+"title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+"link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+"summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+"published": 1796918400.0
+},
+{
+"source": "Solidot",
+"title": "很多现代犬源于千年前",
+"link": "https://www.solidot.org/story?sid=86137",
+"summary": "根据发表在《自然》期刊上的一项研究，惠比特犬、腊肠犬等现代欧洲犬的遗传谱系出现在约 1000 年前。这一结论来自对古代犬类基因组的分析，表明一些现代犬种的基础犬种比其正式培育还要早几百年。研究人员对来自西班牙、德国、匈牙利的 51 只古代犬的基因组进行测序，这些犬的年代距今约 5800 年至 127年。他们将这些基因组与其他古代犬基因组以及 331 个现代种的犬只进行比较显示，欧洲犬的遗传背景自约 4000 年前起基本稳定，但在追溯至公元 1200 年以后的 10 只犬中，有…",
+"published": 1796917919.0
+},
+{
+"source": "Solidot",
+"title": "BepiColombo 项目的两个探测器成功分离",
+"link": "https://www.solidot.org/story?sid=86136",
+"summary": "日欧合作水星探测计划 BepiColombo 的日本探测器“澪”（MIO）与 ESA 探测器“MPO”已成功分离。两台探测器此前以组合状态抵达水星，分离后分别在不同轨道飞行。这将是世界首次有两台探测器同时对水星进行环绕观测，最快从明年 4 月开始。分离作业于 10 日上午 7 点 50 分左右实施，由设在德国的欧洲航天运行中心（ESOC）负责，按照预先设定的程序进行。JAXA 确认接收到“澪”发出的信号，ESA 也接收到“MPO”的信号。今后将确认两台探测器的状态以及分离过程…",
+"published": 1796916519.0
+},
+{
+"source": "TechCrunch",
+"title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+"link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+"summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+"published": 1796916013.0
+},
+{
+"source": "TechCrunch",
+"title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+"link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+"summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+"published": 1796914682.0
+},
+{
+"source": "Solidot",
+"title": "Linux 基金会宣布面向太空的发行版 Space Grade Linux",
+"link": "https://www.solidot.org/story?sid=86135",
+"summary": "在东京举行的日本开源峰会上，Linux 基金会宣布了负责维护面向太空任务的发行版 Space Grade Linux 的同名基金会。Space Grade Linux 采用 MIT 许可证，基于 Yocto 的 Linux 平台，专为太空计算设计。Linux 基金会为各国的太空机构提供了一个中立的共享平台，太空机构在此基础上能开展协作，避免被私有软件锁定。Space Grade Linux 项目目前还没有提供 ISO 镜像，需要对特定​​硬件进行编译。",
+"published": 1796914485.0
+},
+{
+"source": "TechCrunch",
+"title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+"link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+"summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+"published": 1796911200.0
+},
+{
+"source": "爱范儿",
+"title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+"link": "https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "「标准版 Pro」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796909220.0
+},
+{
+"source": "36氪",
+"title": "从Demo到真实需求：下一代科技产品如何找到市场？｜硬氪NEXT·下一代大会",
+"link": "https://36kr.com/p/4104670314006277?f=rss",
+"summary": "12月3日，以“洞见下一代科技，链接全球创新力量”为主题的硬氪NEXT·下一代大会在澳门威尼斯人金光会展中心举行。 从技术创新到商业落地，如何找到真实需求、建立长期竞争优势，也是大会圆桌论坛关注的重点。 在《从Demo到真实需求：下一代科技产品如何找到市场？》圆桌论坛中，硬氪作者乔钰杰与HearWell CEO王志军、极稚科技CTO任政威、熵约科技创始人兼CEO曾武，共同探讨了AI时代的产品定义逻辑。嘉宾从效率工具、情绪价值及家庭服务机器人等不同方向出发，围绕已有需求的重新满…",
+"published": 1796908733.0
+},
+{
+"source": "36氪",
+"title": "从技术创新到核心壁垒：下一代科技企业的竞争力如何建立丨硬氪NEXT·下一代大会",
+"link": "https://36kr.com/p/4104643092252161?f=rss",
+"summary": "12月3日，以“洞见下一代科技，链接全球创新力量”为主题的硬氪NEXT·下一代大会在澳门威尼斯人金光会展中心举行。 本次大会由36Kr 硬氪主办，潮域展览、AIE提供支持，赛文思担任行业赞助单位，出海网担任合作媒体。 大会汇聚来自具身智能、消费电子、空间智能、智能制造、品牌营销等领域的企业代表，通过主题演讲、圆桌论坛及白皮书发布等环节，共同探讨下一代科技产品的创新方向、科技企业的核心竞争力与全球化增长路径。 这场圆桌论坛的主题是《从技术创新到核心壁垒：下一代科技企业的竞争力如…",
+"published": 1796908707.0
+},
 {
 "source": "36氪",
 "title": "雀巢遭遇网络攻击，员工及客户数据泄露",
 "link": "https://36kr.com/newsflashes/4106279637894916?f=rss",
 "summary": "雀巢遭遇网络攻击，黑客获取了该公司的部分数据。这是全球企业和政府机构近期遭遇的又一起备受关注的数据泄露事件。这家瑞士食品巨头周四表示，未经授权的第三方获取了“部分公司数据，包括员工信息以及部分消费者和合作伙伴的数据”。雀巢补充称，公司“已采取措施控制此次事件”，并正在与有关部门保持联系，同时继续调查此次数据泄露事件。旗下拥有Cheerios麦片和KitKat巧克力等品牌的雀巢于周一首次披露，正在调查一起网络安全事件。（新浪财经）",
 "published": 1796900196.0
+},
+{
+"source": "Solidot",
+"title": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
+"link": "https://www.solidot.org/story?sid=86134",
+"summary": "Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文件和诉状：Dario Amodei 在 OpenAI 任职期间直接访问了 LibGen，通过 BT 下载方式获取和使用了盗版内容，然后向储存了 LibGen 内容的 OpenAI GitHub 库递交了标记为 register libgen 的变更。在创办 Anthropic 期间他直接参与了公司的 AI 数据获取工作…",
+"published": 1796899923.0
 },
 {
 "source": "36氪",
@@ -364,6 +714,13 @@
 },
 {
 "source": "爱范儿",
+"title": "替黄仁勋上了 11 天班，她拿走 2000 万美元股票奖励……",
+"link": "https://www.ifanr.com/1700309?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "如何在创始人的个人影响力之外，建立成熟且有效的管理机制，已经成了和研发下一代 GPU 同样值得重视的问题。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796870287.0
+},
+{
+"source": "爱范儿",
 "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
 "link": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
 "summary": "大家好，才是真的好#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -420,6 +777,146 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "IBM’s quantum forecast runs from nearly $5B by 2030 to $30B a year within a decade",
+"link": "https://siliconangle.com/2026/12/10/ibms-quantum-forecast-runs-from-nearly-5b-by-2030-to-30b-a-year-within-a-decade/",
+"summary": "IBM Corp. today told investors that it sees $30 billion in annual revenue potential from quantum computing within a decade. The forecast was laid out at IBM Quantum Day 2026, an investor event held at the company’s research headquarters in …",
+"published": 1796944809.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
+"link": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+"summary": "Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, and the waitlist that has controlled access to the agent since its launch in October …",
+"published": 1796943041.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data",
+"link": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/",
+"summary": "Data and artificial intelligence company Databricks Inc. today launched Genie for Financial Services, a new offering for banks, insurers and capital markets firms that want AI agents to answer from their own data and definitions. The first …",
+"published": 1796941195.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+"link": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+"summary": "Developer tooling startup Conduct AI Ltd. today announced that it has raised $100 million in funding at a $1.35 billion valuation. Returning backer ICONIQ led the Series B round. It co-led Conduct’s previous $60 million raise in June. Two o…",
+"published": 1796938037.0
+},
+{
+"source": "Crunchbase",
+"title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+"link": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+"summary": "Funding to companies in Crunchbase’s military, national security and law enforcement categories hit a staggering $38.6 billion in 2026, more than triple the record set just a year earlier.",
+"published": 1796927057.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Oracle wants the database, not the model, to be the trust layer for agentic AI",
+"link": "https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/",
+"summary": "As enterprises push artificial intelligence into production, AI agents are reaching straight into business data through natural-language queries and tool connections. That shift is turning the database into the front line for trust and gove…",
+"published": 1796924507.0
+},
+{
+"source": "SiliconANGLE",
+"title": "What to expect during the GSA Awards Celebration: Join theCUBE Dec. 15 for post-event coverage",
+"link": "https://siliconangle.com/2026/12/10/gsa-awards-celebration-join-thecube-dec-15-gsaawardscelebration/",
+"summary": "Semiconductor industry innovation is entering a new phase as rising computing demand reshapes the competitive landscape for chipmakers. The rapid expansion of AI infrastructure creates opportunities for established companies and emerging te…",
+"published": 1796921317.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training",
+"link": "https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/",
+"summary": "Robotics perception startup Lyte AI Inc. today announced the launch of a reality-to-simulation solution that captures a physical space, reconstructs it in 3D space and turns it into a simulation-ready environment. The solution provides a wo…",
+"published": 1796921103.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+"link": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+"summary": "Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it has acquired Mimic Robotics AG, a Zurich-based robotic learning company. The companies did not rev…",
+"published": 1796919616.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Hive Science wants to show brands why people choose, not just what they do",
+"link": "https://siliconangle.com/2026/12/10/hive-science-wants-to-show-brands-why-people-choose-not-just-what-they-do/",
+"summary": "Psychological intelligence startup Hive Science LLC today announced what it calls the first comprehensive mapping of human decision psychology, delivered through a platform that measures more than 400 mechanisms behind why people make the c…",
+"published": 1796914808.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Most new open-source framework flaws also hit versions with no fix coming, HeroDevs finds",
+"link": "https://siliconangle.com/2026/12/10/most-new-open-source-framework-flaws-also-hit-versions-with-no-fix-coming-herodevs-finds/",
+"summary": "A new report out today from open-source support provider HeroDevs Inc. finds that close to three-quarters of the vulnerabilities disclosed this year in eight popular open-source frameworks also affect older versions that no longer receive s…",
+"published": 1796911255.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Exclusive: Arcjet extends runtime security to shadow AI, agent identity and content moderation",
+"link": "https://siliconangle.com/2026/12/10/exclusive-arcjet-extends-runtime-security-to-shadow-ai-agent-identity-and-content-moderation/",
+"summary": "Runtime security company Arcjet Labs Inc. today announced a series of new products intended to give companies one set of rules for every artificial intelligence agent they use, build or encounter. Among the new offerings are shadow AI disco…",
+"published": 1796911244.0
+},
+{
+"source": "SiliconANGLE",
+"title": "NextLM launches Savant 4.0, an AI model that helps take guesswork out of business prospecting",
+"link": "https://siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting/",
+"summary": "NextLM Inc., an artificial intelligence agent company for sales teams, today announced the launch of Savant 4.0, the next generation of its AI model that helps companies identify and prioritize buyers. Finding the right business-to-business…",
+"published": 1796911205.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Exclusive: Speakeasy introduces ‘Okta for agents’ to manage identities",
+"link": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
+"summary": "Artificial intelligence governance startup Speakeasy Development Inc. today introduced an identity management module designed specifically for AI agents, addressing a growing security issue as enterprises deploy autonomous software that doe…",
+"published": 1796911203.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI startup HarmonEyes debuts new age verification tool that works by tracking eye movements",
+"link": "https://siliconangle.com/2026/12/10/ai-startup-harmoneyes-debuts-new-age-verification-tool-that-works-by-tracking-eye-movements/",
+"summary": "Many countries are getting tough about the need for age verification as they impose strict rules on who can and cannot access internet services such as social media, but if a startup called HarmonEyes gets its way, the process will soon bec…",
+"published": 1796909453.0
+},
+{
+"source": "Crunchbase",
+"title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+"link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+"summary": "Lenora Health, a New York-based startup that manages health benefits for employers with roughly 250 to 3,000 workers, has raised $7.5 million in a growth round led by Edison Partners.",
+"published": 1796907605.0
+},
+{
+"source": "Crunchbase",
+"title": "Public Companies Spent Record Sums Buying Startups This Year",
+"link": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
+"summary": "Public companies are putting unprecedented sums into startup acquisitions this year, Crunchbase data shows.",
+"published": 1796904031.0
+},
+{
+"source": "Crunchbase",
+"title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
+"link": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
+"summary": "Venture spent 2026 betting that bigger is safer. In 2027, it finds out what happens when everything rides on one outcome, writes SC Moatti of Mighty Capital.",
+"published": 1796904004.0
+},
+{
+"source": "SiliconANGLE",
+"title": "As telecom connectivity becomes a commodity, GPU rentals offer a new revenue stream",
+"link": "https://siliconangle.com/2026/12/10/gpu-service-gives-claro-path-beyond-telecom-connectivity-oracleaiworld/",
+"summary": "Telecom operators are watching connectivity become a commodity, and many are looking for growth further up the stack. In Brazil, that search has led to GPU as a service, which lets enterprises rent artificial intelligence computing power fr…",
+"published": 1796883617.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Vodafone takes end-of-life databases to the cloud",
+"link": "https://siliconangle.com/2026/12/10/vodafone-end-of-life-oracle-databases-cloud-oracleaiworld/",
+"summary": "For large telecom operators, database modernization now faces twin pressures from multicloud architectures and a wave of AI-discovered security flaws. But operators cannot take critical services offline every time a database needs an upgrad…",
+"published": 1796882724.0
+},
 {
 "source": "SiliconANGLE",
 "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",

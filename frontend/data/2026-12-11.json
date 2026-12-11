@@ -1,0 +1,481 @@
+{
+"date": "2026-12-11",
+"total": 67,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+"link": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797004119.0
+},
+{
+"source": "InfoQ 中国",
+"title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+"link": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797003436.0
+},
+{
+"source": "InfoQ 中国",
+"title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+"link": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797001200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+"link": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796997600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+"link": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796996175.0
+},
+{
+"source": "InfoQ 中国",
+"title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟",
+"link": "https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796994000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+"link": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796990400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "容器普及了，虚拟机退场了吗？CNCF 调研：平均 53% 的生产应用仍跑在虚拟机上",
+"link": "https://www.infoq.cn/article/RHgU7pYbY9qOrF2iOHdf?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796990400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+"link": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796986800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AlwaysPreTouch 可以删了吗？JDK 28 把 ZGC 内存准备搬到后台",
+"link": "https://www.infoq.cn/article/Cpqjbi32WY0hBBEsbd4v?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796983200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+"link": "https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1796983200.0
+}
+],
+"科技": [
+{
+"source": "36氪",
+"title": "本周主力资金加码锂电池龙头、半导体产业链",
+"link": "https://36kr.com/newsflashes/4107757867173382?f=rss",
+"summary": "据数据宝统计，本周（12月7日至11日），A股市场共计46股主力资金净流入额超过3亿元。宁德时代、百亚股份、C猎奇、长鑫科技4股净流入额超过10亿元，依次为13.39亿元、10.74亿元、10.52亿元、10.24亿元。从行业来看，多只半导体个股获得主力资金青睐，包括数字芯片设计板块的长鑫科技、大普微-UW、海光信息；半导体设备板块的北方华创、长川科技、屹唐股份。（证券时报）",
+"published": 1796989643.0
+},
+{
+"source": "36氪",
+"title": "央行：引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度",
+"link": "https://36kr.com/newsflashes/4107749531879170?f=rss",
+"summary": "36氪获悉，12月11日，中国人民银行党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。会议指出，深化金融供给侧结构性改革，提升金融服务实体经济的适配性。适应融资结构变化优化金融供给，做好金融“五篇大文章”。发挥结构性货币政策工具引导激励作用，加强与财政政策的协同，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。完善适应科技创新规律的金融服务模式。持续…",
+"published": 1796989134.0
+},
+{
+"source": "36氪",
+"title": "央行：稳步推进人民币国际化，提升人民币计价、支付、投融资、储备等国际货币功能",
+"link": "https://36kr.com/newsflashes/4107748255139592?f=rss",
+"summary": "36氪获悉，12月11日，中国人民银行党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。会议指出，深化金融高水平开放和全球金融治理合作，维护国家金融安全。稳步推进人民币国际化，提升人民币计价、支付、投融资、储备等国际货币功能。进一步加快自主可控的跨境人民币支付体系建设和发展。稳步发展数字人民币。稳步推进上海国际金融中心建设。支持落实香港第一个五年规划，巩固提升香港国际金融中心地位。务实开展金…",
+"published": 1796989056.0
+},
+{
+"source": "36氪",
+"title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+"link": "https://36kr.com/newsflashes/4107747761636868?f=rss",
+"summary": "36氪获悉，12月11日，中国人民银行党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。会议指出，实施好适度宽松的货币政策，加强对实体经济的金融支持。综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同经济增长、价格总水平预期目标相匹配。继续做好利率政策执行和监管，保持社会综合融资成本低位运行。坚持市场在汇率形成中发挥决定性作用，防范汇率短期超调风险，保持人民…",
+"published": 1796989026.0
+},
+{
+"source": "36氪",
+"title": "央行：持续开展金融市场监测评估，发挥支持资本市场的两项货币政策工具作用",
+"link": "https://36kr.com/newsflashes/4107746016003587?f=rss",
+"summary": "36氪获悉，12月11日，中国人民银行党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。会议指出，防范处置重点领域金融风险，守住不发生系统性金融风险的底线。持续开展金融市场监测评估，发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能，实施好应对非银机构债券市场大额赎回的流动性支持工具，坚定维护货币、债券、股票、外汇等金融市场稳定运行。继续做好金融支持融资平台债务风…",
+"published": 1796988919.0
+},
+{
+"source": "36氪",
+"title": "山东证监局：山东辖区召开上市公司股票回购增持座谈会",
+"link": "https://36kr.com/newsflashes/4107742784144896?f=rss",
+"summary": "日前，山东证监局联合省委金融办、省国资委、人民银行山东省分行召开山东辖区上市公司股票回购增持座谈会，引导辖区上市公司、大股东及董事高管加大股票回购增持力度，用好股票回购增持再贷款政策工具，提升上市公司投资价值。下一步，山东证监局将继续深化跨部门协同联动，引导辖区上市公司用好回购、增持、现金分红等多元化市值管理工具，进一步提升公司质量和投资价值，助力稳市场稳预期。（证券时报）",
+"published": 1796988722.0
+},
+{
+"source": "36氪",
+"title": "土耳其对环球、索尼和华纳展开反垄断调查",
+"link": "https://36kr.com/newsflashes/4107738099549703?f=rss",
+"summary": "土耳其对环球、索尼和华纳展开反垄断调查。（新浪财经）",
+"published": 1796988436.0
+},
+{
+"source": "36氪",
+"title": "法国政府计划对大型企业进一步征收7亿欧元税款",
+"link": "https://36kr.com/newsflashes/4107735115106056?f=rss",
+"summary": "法国政府计划对大型企业进一步征收7亿欧元税款。（财联社）",
+"published": 1796988254.0
+},
+{
+"source": "36氪",
+"title": "美国得州动用“雨天基金”买入近5亿美元金条，州审计长直言不信任美元",
+"link": "https://36kr.com/newsflashes/4107732243220228?f=rss",
+"summary": "美国得州动用“雨天基金”买入近5亿美元金条，此次购金为得州现代史上首次以州名义持有实物黄金。得州审计长称不信任美国法定货币，将黄金视为应对货币贬值的“保险”。（财联社）",
+"published": 1796988079.0
+},
+{
+"source": "36氪",
+"title": "安洁科技：拟收购至鑫达泰100%股权",
+"link": "https://36kr.com/newsflashes/4107726545356294?f=rss",
+"summary": "36氪获悉，安洁科技公告，公司拟以现金方式收购苏州至鑫达泰电子科技有限公司（简称“至鑫达泰”）100%股权，本次收购目标公司100%股权基础对价和或有对价合计不超过9000万元。",
+"published": 1796987731.0
+},
+{
+"source": "36氪",
+"title": "青松建化：股东拟增持2400万股—4700万股公司股份",
+"link": "https://36kr.com/newsflashes/4107721050670852?f=rss",
+"summary": "36氪获悉，青松建化公告，股东阿拉尔市国有资本投资运营集团有限公司拟通过上海证券交易所交易系统以集中竞价方式增持公司A股股份，增持数量2400万股—4700万股。",
+"published": 1796987396.0
+},
+{
+"source": "36氪",
+"title": "国常会：要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点",
+"link": "https://36kr.com/newsflashes/4107708523562754?f=rss",
+"summary": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。会议指出，一年多来，有关部门和地方认真组织实施要素市场化配置综合改革试点工作，结合实际开展差异化探索，取得阶段性成效。要及时总结经验，加快形成一批可复制可推广的制度成果，适时向全国推广，在更大范围释放改革红利。要聚焦完善要…",
+"published": 1796986631.0
+},
+{
+"source": "36氪",
+"title": "国常会：要靠前发力保持明年经济平稳运行",
+"link": "https://36kr.com/newsflashes/4107707395393025?f=rss",
+"summary": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。会议强调，要自觉把思想和行动统一到党中央关于经济形势的科学判断和对明年经济工作的决策部署上来，对发展环境中的新情况新变化做到心中有数，对经济运行中的风险挑战保持清醒认识，进一步增强责任感、紧迫感，不折不扣抓好贯彻落实，确保…",
+"published": 1796986562.0
+},
+{
+"source": "36氪",
+"title": "思林杰：拟1亿元—2亿元回购公司股份",
+"link": "https://36kr.com/newsflashes/4107703051093504?f=rss",
+"summary": "36氪获悉，思林杰公告，拟1亿元—2亿元回购公司股份，用于员工股权激励及/或员工持股计划，回购股份价格不超过75.51元/股（含）。",
+"published": 1796986297.0
+},
+{
+"source": "36氪",
+"title": "五洋自控：拟1.5亿元—3亿元回购公司股份",
+"link": "https://36kr.com/newsflashes/4107695964800777?f=rss",
+"summary": "36氪获悉，五洋自控公告，拟1.5亿元—3亿元回购公司股份，用于实施员工持股计划或者股权激励，回购价格不超过8.17元/股。",
+"published": 1796985865.0
+},
+{
+"source": "少数派",
+"title": "本周看什么 | 最近值得一看的 11 部作品",
+"link": "https://sspai.com/post/120420",
+"summary": "☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...查看全文",
+"published": 1796985793.0
+},
+{
+"source": "36氪",
+"title": "利欧股份：终止发行H股并在港交所主板上市的事项",
+"link": "https://36kr.com/newsflashes/4107689121548037?f=rss",
+"summary": "36氪获悉，利欧股份公告，公司拟终止发行H股股票并在香港联交所主板上市的事项。",
+"published": 1796985447.0
+},
+{
+"source": "36氪",
+"title": "天普股份：实控人、董事长杨龚轶凡等涉嫌信息披露违法违规被证监会立案",
+"link": "https://36kr.com/newsflashes/4107687182697984?f=rss",
+"summary": "36氪获悉，天普股份公告，公司实际控制人、董事长杨龚轶凡、控股股东一致行动人中昊芯英（杭州）科技股份有限公司及公司原实际控制人尤建义收到中国证监会下发的《立案告知书》，因其涉嫌信息披露违法违规，中国证监会决定对其进行立案。",
+"published": 1796985329.0
+},
+{
+"source": "36氪",
+"title": "国产大飞机C919载客突破1000万人次",
+"link": "https://36kr.com/newsflashes/4107684704765699?f=rss",
+"summary": "记者11日从中国商飞获悉，截至12月10日，国产大飞机C919安全承运旅客突破1000万人次。（央视新闻）",
+"published": 1796985177.0
+},
+{
+"source": "36氪",
+"title": "上交所：本周对223起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施",
+"link": "https://36kr.com/newsflashes/4107682609612545?f=rss",
+"summary": "36氪获悉，据上交所发布，2026年12月7日至2026年12月11日，上交所对223起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对41起上市公司重大事项等进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
+"published": 1796985049.0
+},
+{
+"source": "36氪",
+"title": "机构今日抛售拓维信息等23股，买入领先股份2.61亿元",
+"link": "https://36kr.com/newsflashes/4107672669816328?f=rss",
+"summary": "盘后数据显示，12月11日龙虎榜中，共38只个股出现了机构的身影，15只股票呈现机构净买入，23只股票呈现机构净卖出。当天机构净买入前三的股票分别是领先股份、恒运昌、托伦斯，净买入金额分别是2.61亿元、2.1亿元、1.59亿元。当天机构净卖出前三的股票分别是拓维信息、九安医疗、东信和平，净流出金额分别是1.42亿元、1.07亿元、7994万元。（第一财经）",
+"published": 1796984443.0
+},
+{
+"source": "爱范儿",
+"title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+"link": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "至少这一次，我们可以把繁琐的团建方案交给 AI，腾出时间，安心抬头看一场航展。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796983214.0
+},
+{
+"source": "Solidot",
+"title": "一高危 Windows 漏洞正被大规模利用",
+"link": "https://www.solidot.org/story?sid=86144",
+"summary": "微软本周二释出的例行安全更新修复了一个高危漏洞 CVE-2026-142748 aka NemesIIS。该漏洞影响基于 .NET Framework 的 Web 框架 Microsoft IIS ASP.NET——被用于构建自定义应用。作为 .NET Framework 的一部分，ASP.NET 包含在几乎所有版本的 Windows 中。攻击者可利用漏洞将恶意 Visual Basic 代码注入到 ASP.NET 生成的源代码中。该漏洞的风险评分为 9.8/10 分，安全公…",
+"published": 1796982027.0
+},
+{
+"source": "36氪",
+"title": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展",
+"link": "https://36kr.com/p/4107572667647490?f=rss",
+"summary": "今年的珠海航展，多少有点“费腿”。 12月7日，第十六届中国国际航空航天博览会在珠海国际航展中心开幕。本届航展主展区展馆增至14个，室内展览面积近15万平方米。同时设置莲洲无人装备展示区、高栏港海上装备展示区，首次形成“一展三区”的整体布局。 官方数据显示，本届航展吸引来自近50个国家和地区的超1100家企业，参展装备超过3000件，其中约10%为首展、首秀。展馆多、展品密，想在一两天内看完，基本不可能。 这里既有歼-20A、运-20B等首次亮相的新装备，也有eVTOL、无人…",
+"published": 1796980342.0
+},
+{
+"source": "The Verge",
+"title": "After outcry, Chamberlain decides it doesn’t own your data",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+"summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain an…",
+"published": 1796980033.0
+},
+{
+"source": "爱范儿",
+"title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+"link": "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "我们总要为后人留下一条能够溯流而上的路。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796979369.0
+},
+{
+"source": "36氪",
+"title": "大模型公司，开始重金雇人省钱",
+"link": "https://36kr.com/p/4107566854227463?f=rss",
+"summary": "智能涌现 文｜赵芮 编辑｜张雨忻 求中得上 今年秋招，一直在Infra方向实习的李亦鑫（化名）几乎没为找工作发愁。 李亦鑫是国内Top2院校的研究生，一直在算力资源管理、集群调度等方向实习，也就是“如何提高算力的利用效率”。7月底开始面试，8月就拿到了满意的Offer。这期间，他投了十几家公司，Infra独角兽、大模型公司、大厂等几乎都在顺利推进。 最终，一家大模型公司率先先开出百万年薪的总包。由于这家公司能让他接触到更多算力资源，他果断取消了其他公司的后续面试。 而两年前，…",
+"published": 1796978270.0
+},
+{
+"source": "Solidot",
+"title": "旅行者 1 号恢复发送工程数据",
+"link": "https://www.solidot.org/story?sid=86143",
+"summary": "12 月 8 日 NASA 旅行者 1 号探测器恢复向地球传回工程数据。该探测器于 11 月 14 日意外停止传输数据，但仍持续发射无法解读的载波信号。这次恢复传回的工程数据/遥测数据能反映探测器当前的运行状态和健康状况。在任务团队对飞行数据子系统（Flight Data Subsystem，FDS）进行重置后，遥测数据重新开始传回地球。FDS 是一台机载计算机，负责对探测器的工程数据和科学数据进行打包处理，然后再将其发送回地球。任务团队还重新正确设置了 FDS 的状态向量（…",
+"published": 1796977591.0
+},
+{
+"source": "爱范儿",
+"title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
+"link": "https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "汽车市场也需要一台「理光 GR」。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796977463.0
+},
+{
+"source": "Solidot",
+"title": "泰国反对党领导人成为间谍软件的目标",
+"link": "https://www.solidot.org/story?sid=86142",
+"summary": "加拿大多伦多大学公民实验室报告，泰国反对党人民党领导人 Natthaphong Ruengpanyawut 的 iPhone 手机在 2026 年遭到多次入侵。公民实验室的分析认为，手机遭到了 Paragon 公司间谍软件的入侵。从 2026 年 2 月至 6 月这部 iPhone 至少遭到过五次入侵。Natthaphong 以及民主党领导人和前总理 ​Abhisit Vejjajiva 在 11 月表示他们收到了苹果的安全警告，称他们的手机成为间谍软件的攻击目标。公民实验室…",
+"published": 1796976658.0
+},
+{
+"source": "36氪",
+"title": "数字游牧 2.0时代，一个人是起点，一群人才是答案",
+"link": "https://36kr.com/p/4107441482991362?f=rss",
+"summary": "在山岚与茶香之间醒来，打开电脑，让几个 AI 智能体分头处理设计、代码与客户服务；上午在家中改产品，下午飞往宁波，和新朋友聊一个刚冒出来的想法。工作不再被一间办公室定义，生活也不再被一条通勤路线切割——一个人、一台电脑、一套 AI 工具，就是一家完整运转的公司。 他们有一个共同的名字：数字游民。智联招聘与清华大学社会科学学院联合发布的《2026中国数字游民发展报告》显示，我国数字游民群体规模已突破800万人，同比增长32%，其中90后、00后占了七成多。这种“只工作不上班”的…",
+"published": 1796976621.0
+},
+{
+"source": "TechCrunch",
+"title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+"link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+"summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+"published": 1796974880.0
+},
+{
+"source": "Solidot",
+"title": "时代杂志年度人物是 Dario Amodei",
+"link": "https://www.solidot.org/story?sid=86141",
+"summary": "《时代》杂志的年度人物是 Anthropic 联合创始人兼 CEO Dario Amodei。现年 43 岁的 Amodei 毕业于斯坦福大学。在从 OpenAI 离职后他在 2021 年与妹妹共同创办了 Anthropic。仅仅相隔不到六年时间，Anthropic 于 2026 年 11 月 19 日上市，筹资 810 亿美元，估值 1.5 万亿美元，创下了 IPO 发行规模的历史纪录。据彭博社估计，这位出生于加州、拥有普林斯顿大学生物物理学博士学位的 CEO 目前身家约 …",
+"published": 1796974635.0
+},
+{
+"source": "36氪",
+"title": "对话鹰角CEO丨拿下Google Play年度游戏，对终末地来说只是开始",
+"link": "https://36kr.com/p/4107346188305928?f=rss",
+"summary": "文丨果脯 12月9日，《明日方舟：终末地》（后称「终末地」）宣布了与《流浪地球3》的联动企划。 终末地与《流浪地球3》联动KV 后者的含金量自不必多说，而考虑到影片上线时间与游戏一周年相近，鹰角指不定也在憋着什么大狠活——就像他们元旦办个音乐会，都要把汉斯·季默都拎过来，下个2.0大版本还要把本家强关联的「罗德岛」正式搬上桌…… 不久前终末地的前瞻 作为鹰角核心IP新作，「终末地」自上线以来持续保持着良好表现。其开服两周，全球全平台累计流水就突破12亿，后续多个版本都跑出了良…",
+"published": 1796973784.0
+},
+{
+"source": "36氪",
+"title": "在 36氪AI测评圈子，找一群真正在用 AI 的同路人",
+"link": "https://36kr.com/p/4107482915849735?f=rss",
+"summary": "这两年用 AI，最真实的感受大概就一个字：快。 周一刚摸清一个工具的脾气，这周刷手机，首页又冒出三个“号称彻底颠覆工作流”的新产品；昨天刚把一套提示词调明白，今早一睁眼，模型又更新了一代。 有时候睡一觉起来，甚至有种“昨天白学了”的错觉。 工具越出越多，收藏夹也越塞越满。微信和小红书里躺着几十篇“保姆级教程”“10 分钟搞定周报 / PPT / 剪辑”，每次刷到的时候都热血沸腾，心想“明天上班就用上”。 结果真到了DDL，老板在群里催稿，你兴冲冲翻出工具、照着配好流程，埋头折…",
+"published": 1796973516.0
+},
+{
+"source": "Solidot",
+"title": "《影之刃零》赢得 TGA 最佳动作游戏",
+"link": "https://www.solidot.org/story?sid=86140",
+"summary": "《影之刃零》获 TGA 最佳动作游戏奖，成为继 2024 年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。《影之刃零》由灵游坊（S-Game）开发，于 10 月 29 日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，发售 72 小时内，全球销量突破 400 万份。GTA 6 赢得了 TGA 年度游戏奖、最佳游戏指导、玩家之声、最佳叙事、最佳音乐、最佳音效设计、最佳表演、最佳动作冒险等主要奖项， 最佳艺术指导授予了《塞尔达传说：时之笛》重制版。",
+"published": 1796972444.0
+},
+{
+"source": "少数派",
+"title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+"link": "https://sspai.com/post/84834",
+"summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+"published": 1796972436.0
+},
+{
+"source": "Solidot",
+"title": "亚马逊原住民 750 年前就会制作面包",
+"link": "https://www.solidot.org/story?sid=86139",
+"summary": "根据发表在《科学》期刊上的一项亚马逊雨林考古研究，至少在 750 年前原住民社区就已经在用木薯、本地块茎植物和玉米制作并保存面包。面包是人类最古老的食物加工技术之一。来自近东和地中海地区的考古证据表明，面包制作的历史至少可追溯至 1 万 4400 年前；而面包可能独立起源于世界不同地区。然而热带地区（尤其在亚马逊一带）面包制作的起源仍知之甚少，因为植物性食物和许多其他易腐材料一样，很少能在考古记录中得以保存。研究人员分析了 44 个得到保存的原住民面包（pães-de-índ…",
+"published": 1796970578.0
+},
+{
+"source": "TechCrunch",
+"title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+"link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+"summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+"published": 1796969580.0
+},
+{
+"source": "爱范儿",
+"title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+"link": "https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "诸神之战#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796966264.0
+},
+{
+"source": "爱范儿",
+"title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+"link": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "技术之外，智己也在研究怎么做好一辆家用车#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796964091.0
+},
+{
+"source": "The Verge",
+"title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+"link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+"summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half …",
+"published": 1796957838.0
+},
+{
+"source": "少数派",
+"title": "AI 时代，孩子还需要培养阅读能力吗？",
+"link": "https://sspai.com/post/118462",
+"summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文",
+"published": 1796957151.0
+},
+{
+"source": "36氪",
+"title": "四成收入不靠打赏，斗鱼如何在周期底部获得向上空间？",
+"link": "https://36kr.com/p/4107203287057920?f=rss",
+"summary": "游戏直播行业悄然生变，从“规模扩张期的同质竞争”转向“存量期的效率竞争与生态位竞争”。在此大背景下，平台纷纷开启业务模式转轨。 12月8日，斗鱼发布2026年第三季度未经审计财务报告，总营收达到7.17亿元。其中，创新业务、广告及其他收入3.15亿元，占总收入的40.8%，继续保持对总收入的稳定贡献。业务转型过程中，斗鱼的开源节流依然在持续，本季度，平台毛利润为1.16亿元，毛利率为15%实现同比提升，整体以稳健运营为核心延续财务韧性。 财报发布后，斗鱼CEO任思敏坦言，第三…",
+"published": 1796957069.0
+},
+{
+"source": "The Verge",
+"title": "Fallout season 3 streams in the summer",
+"link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+"summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute lon…",
+"published": 1796954360.0
+},
+{
+"source": "36氪",
+"title": "36氪首发丨复旦团队做二维存储芯片完成近亿元天使轮融资，顶级财投及多家产业方下注",
+"link": "https://36kr.com/p/4107161380701699?f=rss",
+"summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约4100字，建议阅读10分钟 硬氪获悉，二维存储平台企业「长缨超存」近日完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投。融资资金将主要用于技术研发及量产迭代。 长缨超存成立于2026年7月，专注基于二维半导体材料的新型存储芯片研发，试图通过底层材料与器件结构创新，解决传统存储技术在速度、功耗和容量之间难以兼顾的问题。 长缨超存创始人、董事长兼CEO刘春森为复旦大学研究员，国家优秀青年科学基金获得者、科技部重大…",
+"published": 1796953435.0
+},
+{
+"source": "The Verge",
+"title": "The next BioShock is a new shooter called Memento Mori",
+"link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+"summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a rele…",
+"published": 1796952569.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia’s stock gives back its Huang bump entirely",
+"link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+"summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+"published": 1796950542.0
+},
+{
+"source": "少数派",
+"title": "派早报：小米推出多款新品等",
+"link": "https://sspai.com/post/120372",
+"summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。查看全文",
+"published": 1796949794.0
+},
+{
+"source": "The Verge",
+"title": "The Game Awards 2026: All the biggest news and trailers",
+"link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+"summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “F…",
+"published": 1796949000.0
+},
+{
+"source": "36氪",
+"title": "8点1氪丨大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁",
+"link": "https://36kr.com/p/4107078437308163?f=rss",
+"summary": "今日热点导览 贾跃亭现金薪酬降低至美国加州最低工资标准 摩根大通成立AI实验室，开发用于金融市场的“基础模型” Kimi将发首款Flash模型，能用国��芯片推理 英伟达CFO克雷斯担任临时CEO的11天赚取2025万美元 王兴兴称非常看好太空算力，太空算力让人类变成星际文明 TOP3大新闻 大众汽车员工主动离职奖36万元，目标裁员10万人 大众汽车集团在德国推出“冲刺奖金”。据悉，该奖金针对的是生产岗位以外的白领，只要在2027年2月28日前签下自愿离职协议，除了原有补偿，…",
+"published": 1796948351.0
+},
+{
+"source": "爱范儿",
+"title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+"link": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书 · 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1796947818.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Google’s newest speech transcription models are faster and make fewer mistakes",
+"link": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+"summary": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription. The new models are called Gemini Transcribe Live 1 and Gemini Transcribe 1, but despite what the name su…",
+"published": 1796955371.0
+},
+{
+"source": "SiliconANGLE",
+"title": "ZaiNar reels in $190M to track robots’ location with wireless networks",
+"link": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+"summary": "ZaiNar Inc., a startup with software that enables wireless networks to track the location of robots and other systems, has raised $190 million in funding. Prominent venture capitalist Steve Jurvetson and IfMagic Ventures jointly led the rou…",
+"published": 1796954237.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+"link": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+"summary": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined b…",
+"published": 1796952336.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Jensen Huang pledges to tackle chip smuggling in latest congressional hearing",
+"link": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/",
+"summary": "Nvidia Corp. Chief Executive Jensen Huang today said the company would take new steps to prevent the smuggling of its chips to China. Huang made the pledge during a classified closed-door hearing before the House Intelligence Committee. The…",
+"published": 1796947442.0
+}
+]
+}
+}

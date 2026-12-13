@@ -1,8 +1,15 @@
 {
 "date": "2026-12-11",
-"total": 114,
+"total": 124,
 "categories": {
 "AI": [
+{
+"source": "HN AI 热门",
+"title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+"link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+"summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 510 # Comments: 236",
+"published": 1797023571.0
+},
 {
 "source": "The Decoder",
 "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
@@ -32,6 +39,13 @@
 "published": 1797015600.0
 },
 {
+"source": "HN AI 热门",
+"title": "GPT-6.3 Astra",
+"link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+"summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1726 # Comments: 976",
+"published": 1797015468.0
+},
+{
 "source": "MIT科技评论 AI",
 "title": "Why dim software factories are the way forward",
 "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -46,11 +60,25 @@
 "published": 1797011249.0
 },
 {
+"source": "HN AI 热门",
+"title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+"link": "https://arxiv.org/abs/2509.24372",
+"summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 223 # Comments: 42",
+"published": 1797009176.0
+},
+{
 "source": "The Decoder",
 "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
 "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
 "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and p…",
 "published": 1797005950.0
+},
+{
+"source": "HN AI 热门",
+"title": "Ask HN: Technical books for learning AI?",
+"link": "https://news.ycombinator.com/item?id=50854831",
+"summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycom…",
+"published": 1797004635.0
 },
 {
 "source": "InfoQ 中国",
@@ -158,6 +186,20 @@
 "published": 1796983200.0
 },
 {
+"source": "HN AI 热门",
+"title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+"link": "https://www.anthropic.com/news/risk-report-updates",
+"summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 126 # Comments: 110",
+"published": 1796980384.0
+},
+{
+"source": "HN AI 热门",
+"title": "OpenFace – A permanent archive for open-source AI models",
+"link": "https://openface.co/",
+"summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 993 # Comments: 183",
+"published": 1796979421.0
+},
+{
 "source": "量子位",
 "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
 "link": "https://www.qbitai.com/2026/12/516554.html",
@@ -172,6 +214,13 @@
 "published": 1796977906.0
 },
 {
+"source": "HN AI 热门",
+"title": "How to make real pixel art games with AI",
+"link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+"summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 245 # Comments: 166",
+"published": 1796969966.0
+},
+{
 "source": "量子位",
 "title": "刚刚，OpenAI被曝解散了数学团队",
 "link": "https://www.qbitai.com/2026/12/516523.html",
@@ -179,11 +228,25 @@
 "published": 1796966988.0
 },
 {
+"source": "HN AI 热门",
+"title": "Is your son an open source AI hacker?",
+"link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+"summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1150 # Comments: 200",
+"published": 1796965221.0
+},
+{
 "source": "量子位",
 "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
 "link": "https://www.qbitai.com/2026/12/516515.html",
 "summary": "接入1.5万插件",
 "published": 1796957422.0
+},
+{
+"source": "HN AI 热门",
+"title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+"link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+"summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 976 # Comments: 501",
+"published": 1796956794.0
 },
 {
 "source": "量子位",
@@ -205,6 +268,13 @@
 "link": "https://www.qbitai.com/2026/12/516452.html",
 "summary": "通用智能正在从屏幕走向物理世界",
 "published": 1796952942.0
+},
+{
+"source": "HN AI 热门",
+"title": "Artex: AI autonomous penetration testing system",
+"link": "https://github.com/BaaRai/ARTEX",
+"summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 211 # Comments: 79",
+"published": 1796949096.0
 },
 {
 "source": "OpenAI 博客",

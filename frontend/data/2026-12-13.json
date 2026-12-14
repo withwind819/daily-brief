@@ -1,14 +1,56 @@
 {
 "date": "2026-12-13",
-"total": 29,
+"total": 61,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+"link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+"summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry i…",
+"published": 1797189352.0
+},
+{
+"source": "The Decoder",
+"title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+"link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+"summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from t…",
+"published": 1797174522.0
+},
 {
 "source": "InfoQ 中国",
 "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
 "link": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797174000.0
+},
+{
+"source": "量子位",
+"title": "2026年度AI十大趋势发布｜量子位智库",
+"link": "https://www.qbitai.com/2026/12/516918.html",
+"summary": "如何组织智能成为关键命题",
+"published": 1797172854.0
+},
+{
+"source": "The Decoder",
+"title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+"link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+"summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents …",
+"published": 1797172539.0
+},
+{
+"source": "量子位",
+"title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+"link": "https://www.qbitai.com/2026/12/516805.html",
+"summary": "量子计算将以“双指数规律”增长",
+"published": 1797172532.0
+},
+{
+"source": "The Decoder",
+"title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+"link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+"summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle dou…",
+"published": 1797168132.0
 },
 {
 "source": "InfoQ 中国",
@@ -25,11 +67,25 @@
 "published": 1797163200.0
 },
 {
+"source": "The Decoder",
+"title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+"link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+"summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing…",
+"published": 1797160972.0
+},
+{
 "source": "InfoQ 中国",
 "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
 "link": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797159600.0
+},
+{
+"source": "The Decoder",
+"title": "How decades of human management research could guide the design of AI agent teams",
+"link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+"summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 …",
+"published": 1797158476.0
 },
 {
 "source": "InfoQ 中国",
@@ -44,9 +100,170 @@
 "link": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797156000.0
+},
+{
+"source": "量子位",
+"title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+"link": "https://www.qbitai.com/2026/12/516849.html",
+"summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+"published": 1797144773.0
+},
+{
+"source": "量子位",
+"title": "OpenAI证明π与e代数独立，只用21页",
+"link": "https://www.qbitai.com/2026/12/516837.html",
+"summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+"published": 1797143406.0
+},
+{
+"source": "量子位",
+"title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+"link": "https://www.qbitai.com/2026/12/516815.html",
+"summary": "“AI时代的奈飞正在冉冉升起”",
+"published": 1797134417.0
+},
+{
+"source": "量子位",
+"title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+"link": "https://www.qbitai.com/2026/12/516751.html",
+"summary": "数学家已验证",
+"published": 1797134066.0
+},
+{
+"source": "量子位",
+"title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+"link": "https://www.qbitai.com/2026/12/516739.html",
+"summary": "奥特曼：OpenAI彻底回来了",
+"published": 1797133926.0
 }
 ],
 "科技": [
+{
+"source": "少数派",
+"title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+"link": "https://sspai.com/post/120643",
+"summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班OpenAI 发布 GPT-6.3 AstraTGA 2026 奖项公布澳大利亚青少年社交媒体禁令实施半年效果不佳闲鱼禁售境外大模型账号及境内外 API、Token 中转服务苹果计划在 2027 年全面更新产品线看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
+"published": 1797204704.0
+},
+{
+"source": "TechCrunch",
+"title": "In 2027, Apple could launch smart glasses and so many iPhones",
+"link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+"summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+"published": 1797198665.0
+},
+{
+"source": "TechCrunch",
+"title": "The best apps to make new friends right now",
+"link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+"summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+"published": 1797192000.0
+},
+{
+"source": "The Verge",
+"title": "Justice made more music for GTA VI than the rest of their albums combined",
+"link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+"summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of…",
+"published": 1797190993.0
+},
+{
+"source": "TechCrunch",
+"title": "Claude users’ biggest request is AI safety",
+"link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+"summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+"published": 1797190397.0
+},
+{
+"source": "TechCrunch",
+"title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+"link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+"summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+"published": 1797187594.0
+},
+{
+"source": "TechCrunch",
+"title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+"link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+"summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+"published": 1797181500.0
+},
+{
+"source": "Solidot",
+"title": "当遇到无法解决的问题时狗比猫更早寻求人类的帮助",
+"link": "https://www.solidot.org/story?sid=86156",
+"summary": "家犬和家猫是人类最亲密的动物伴侣，但它们的演化历史和社会组织结构都存在显著差异。犬是从一个高度社会化的祖先驯化而来，而猫的祖先则是独居物种，它们与人类的互动关系存在显著差异。研究人员训练了 68 只犬和 65 只猫，学会从一个装置中获取食物，随后又将装置设为无法获取食物的状态，观察它们如何做出反应。结果显示，犬和猫首先都会自己试图解决问题，但当无法解决时，它们会转向人类求助。家犬和家猫在尝试解决问题时所花费的时间都差不多，当无法解决时狗转向主人的时间点更早，持续时间也更长。犬…",
+"published": 1797180106.0
+},
+{
+"source": "TechCrunch",
+"title": "There’s more to the AI viking slop that’s circulating the internet",
+"link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+"summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+"published": 1797177600.0
+},
+{
+"source": "The Verge",
+"title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+"link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+"summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscrip…",
+"published": 1797176063.0
+},
+{
+"source": "The Verge",
+"title": "My favorite albums of 2026",
+"link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+"summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I …",
+"published": 1797175800.0
+},
+{
+"source": "Solidot",
+"title": "家里的生态系统",
+"link": "https://www.solidot.org/story?sid=86155",
+"summary": "人们通常不会把自己的家看作生态系统。但一项迄今为止规模最大的室内生物多样性调查已识别出栖息于加拿大和美国住宅、办公室及其他室内空间的近 2100 种生物。该项目约有 3000 名志愿者参与，分别记录下在自家客厅、地下室和厨房中发现的野生昆虫及其他生物。在排名前十的物种中，有 5 种昆虫、4 种蜘蛛和 1 种蜈蚣。亚洲瓢虫（Harmonia axyridis）位居榜首，这是一种带斑点的小型昆虫，常在冬季寻找室内避寒。数据来自名为“永不独居”（Never Home Alone）的…",
+"published": 1797175789.0
+},
+{
+"source": "The Verge",
+"title": "Sega wants players to vote on what franchise to bring back in 2027",
+"link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+"summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEG…",
+"published": 1797175724.0
+},
+{
+"source": "TechCrunch",
+"title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+"link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+"summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+"published": 1797174000.0
+},
+{
+"source": "The Verge",
+"title": "Boox’s Picco takes the tiny e-reader crown",
+"link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+"summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers b…",
+"published": 1797174000.0
+},
+{
+"source": "The Verge",
+"title": "Why I’m returning the hottest cameras of the year",
+"link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+"summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd nev…",
+"published": 1797170400.0
+},
+{
+"source": "The Verge",
+"title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+"link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+"summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday a…",
+"published": 1797166800.0
+},
+{
+"source": "Solidot",
+"title": "OpenAI 发布扩展黎曼猜想证明",
+"link": "https://www.solidot.org/story?sid=86154",
+"summary": "OpenAI 发布了一系列新的数学论文手稿，其中包括 ABC 猜想和扩展黎曼猜想的证明。扩展黎曼猜想的证明代码已通过 Lean 的验证。OpenAI 竞争对手 Anthropic 的数学家 Levent Alpöge 在三周前公布了黎曼猜想的证明，但其结果晦涩难懂，相比下 OpenAI 的结果则简单易懂多了。OpenAI 的扩展黎曼猜想证明是基于张量理论（tensor theory），与 Anthropic 的方法存在显著差异。",
+"published": 1797166570.0
+},
 {
 "source": "36氪",
 "title": "香港2027至28年度财政预算案展开公众咨询",
@@ -207,6 +424,15 @@
 "link": "https://sspai.com/post/118271",
 "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文",
 "published": 1797130126.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "AI hacking agents stop to play video games planted in their path",
+"link": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
+"summary": "Cyberthreat deception startup Tracebit Ltd. has released the findings of a new study revealing how many artificial intelligence hacking agents stop to play video games planted in their path. The games were found to slow the agents down cons…",
+"published": 1797200625.0
 }
 ]
 }

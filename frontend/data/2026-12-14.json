@@ -1,0 +1,423 @@
+{
+"date": "2026-12-14",
+"total": 59,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+"link": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797265913.0
+},
+{
+"source": "InfoQ 中国",
+"title": "谷歌开源 ABFS，助力大型 Git 仓库加速开发",
+"link": "https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797264000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+"link": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797263901.0
+},
+{
+"source": "InfoQ 中国",
+"title": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
+"link": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797261674.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
+"link": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797260400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
+"link": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797260400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段",
+"link": "https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797258815.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Uber 使用 AutoClean 清理百万行过期代码与 16000 个功能开关",
+"link": "https://www.infoq.cn/article/9Nwh0qZx6xvoM3O5tq1V?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797256800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "GitHub 放弃 CSS-in-JS，转而采用 CSS Modules，经过三年迁移后服务器端渲染（SSR）速度提升了 55%",
+"link": "https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797253200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "DoorDash 将派单规模扩大了 10 倍，同时保持了 99.99% 的峰值可用性",
+"link": "https://www.infoq.cn/article/93P52WdjF6PLmiug7UN7?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797249600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
+"link": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797249600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "“所有中间件都应该变成Rust”：IBM 技术负责人重排技术栈，Harness 成了新入口",
+"link": "https://www.infoq.cn/article/dLk1Qzx9RHGuRPyEK1Wj?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797248523.0
+},
+{
+"source": "InfoQ 中国",
+"title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
+"link": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797247930.0
+},
+{
+"source": "InfoQ 中国",
+"title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
+"link": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797244486.0
+},
+{
+"source": "InfoQ 中国",
+"title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
+"link": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797244059.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+"link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+"summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview …",
+"published": 1797242400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京",
+"link": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797242400.0
+}
+],
+"科技": [
+{
+"source": "36氪",
+"title": "万华化学：拟3亿元—5亿元回购股份",
+"link": "https://36kr.com/newsflashes/4111918219396869?f=rss",
+"summary": "36氪获悉，万华化学公告，公司拟以3亿元—5亿元回购股份，用于注销并减少注册资本。回购价格不超过104.21元/股（含）。",
+"published": 1797243571.0
+},
+{
+"source": "36氪",
+"title": "香港交易所将于明年3月推出港元兑人民币（香港）期货",
+"link": "https://36kr.com/newsflashes/4111916104943111?f=rss",
+"summary": "36氪获悉，香港交易所宣布，将配合市场准备情况，计划于2027年3月1日推出港元兑人民币（香港）期货。新合约将为市场参与者提供在交易所买卖的工具，便利投资者直接管理港元兑离岸人民币的汇率风险，并与香港交易所现有的人民币货币衍生产品互补，进一步完善香港的固定收益及货币生态圈。",
+"published": 1797243441.0
+},
+{
+"source": "爱范儿",
+"title": "不挑设备、没有续航焦虑：Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」",
+"link": "https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797243283.0
+},
+{
+"source": "36氪",
+"title": "依顿电子：控股股东拟增持0.5%—1%公司股份",
+"link": "https://36kr.com/newsflashes/4111912100595464?f=rss",
+"summary": "36氪获悉，依顿电子公告，公司控股股东四川九洲投资控股集团有限公司拟自本公告披露之日起6个月内，以集中竞价方式增持公司股份，计划累计增持股份数量不低于公司总股本的0.5%，且不超过总股本的1%。",
+"published": 1797243197.0
+},
+{
+"source": "36氪",
+"title": "春光科技：终止2025年度向特定对象发行股票事项并撤回申请文件",
+"link": "https://36kr.com/newsflashes/4111906678245127?f=rss",
+"summary": "36氪获悉，春光科技公告，公司董事会审议通过议案，同意公司终止2025年度向特定对象发行A股股票事项并撤回申请文件。本次终止向特定对象发行股票事项不会对公司的日常生产经营造成重大不利影响。",
+"published": 1797242866.0
+},
+{
+"source": "36氪",
+"title": "MINIMAX-W获南向资金净买入6.64亿港元",
+"link": "https://36kr.com/newsflashes/4111898963674626?f=rss",
+"summary": "南向资金净买入50.69亿港元，MINIMAX-W、盈富基金、腾讯控股净买入额位列前三，分别获净买入6.64亿港元、6.01亿港元、5.74亿港元。净卖出方面，华虹宏力、小米集团-W、中国海洋石油分别遭净卖出3.47亿港元、2.64亿港元、1.07亿港元。（第一财经）",
+"published": 1797242395.0
+},
+{
+"source": "36氪",
+"title": "路德科技：拟3000万元—6000万元回购股份",
+"link": "https://36kr.com/newsflashes/4111896995858177?f=rss",
+"summary": "36氪获悉，路德科技公告，公司拟以3000万元—6000万元回购股份，用于维护公司价值及股权激励或员工持股计划。回购价格不超过26元/股。",
+"published": 1797242275.0
+},
+{
+"source": "36氪",
+"title": "2连板华电辽能：不涉及算电协同项目",
+"link": "https://36kr.com/newsflashes/4111895154017796?f=rss",
+"summary": "36氪获悉，2连板华电辽能发布股票交易异常波动公告称，公司目前生产经营活动一切正常，公司主营火力发电，火电装机占比73.56%，日常经营情况未发生重大变化，不涉及算电协同项目。市场环境或行业政策未发生重大调整，生产成本和销售等情况未出现大幅波动，内部生产经营秩序正常。",
+"published": 1797242163.0
+},
+{
+"source": "36氪",
+"title": "华电能源：正在筹划向特定对象发行A股股票事项",
+"link": "https://36kr.com/newsflashes/4111890170152713?f=rss",
+"summary": "36氪获悉，华电能源公告，公司正在筹划向特定对象发行A股股票事项。目前，本次发行股票方案及募集资金使用可行性尚在论证过程中，且该事项尚未经公司董事会、股东会审议同意和国资监管部门批准，尚需上海证券交易所审核通过并经中国证监会作出予以注册决定。",
+"published": 1797241859.0
+},
+{
+"source": "爱范儿",
+"title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+"link": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "好游戏需要好舞台#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797241788.0
+},
+{
+"source": "36氪",
+"title": "2连板航锦科技：与深度求索无任何业务往来，也未持有深度求索股权",
+"link": "https://36kr.com/newsflashes/4111883433444869?f=rss",
+"summary": "36氪获悉，2连板航锦科技发布股票交易异常波动公告称，针对市场关注公司为“DeepSeek概念股”的情况，公司主营业务涉及智算算力、电子和化工三大板块，与杭州深度求索人工智能基础技术研究有限公司（简称“深度求索”）无任何业务往来，也未持有深度求索的股权。敬请广大投资者注意投资风险。",
+"published": 1797241447.0
+},
+{
+"source": "36氪",
+"title": "韩国央行60年来首次购买本土精炼黄金",
+"link": "https://36kr.com/newsflashes/4111872622135047?f=rss",
+"summary": "据韩国央行的一份声明，该行周一购买了350公斤本土生产的黄金。这是韩国央行自1967年以来首次实物购买本土生产的黄金，使该行黄金储备总量达到104.75吨。韩国央行未透露购买价格，仅表示是根据交易时的国际金价确定的。（财联社）",
+"published": 1797240787.0
+},
+{
+"source": "36氪",
+"title": "证监会：完善人工智能在行业安全规范应用的制度规则，提升资本市场基础设施安全防护能力",
+"link": "https://36kr.com/newsflashes/4111871227004673?f=rss",
+"summary": "36氪获悉，中国证监会党委传达学习贯彻中央经济工作会议精神。会议强调，坚持依法从严，着力加强全链条监管。严把融资并购入口关，进一步加强财务造假综合惩防体系建设，依法严惩内幕交易、市场操纵、违规减持等各类违法违规行为。完善人工智能在行业安全规范应用的制度规则，提升资本市场基础设施安全防护能力。推动尽快出台上市公司监管条例和修订证券公司监管条例，加快推动修改基金法，健全并落实私募基金“1+N+X”制度体系，不断夯实市场法治基础。",
+"published": 1797240702.0
+},
+{
+"source": "36氪",
+"title": "证监会：加快推动外汇、液化天然气、电力等基础性战略性期货期权品种研发上市，更好维护产业链供应链安全",
+"link": "https://36kr.com/newsflashes/4111870585358081?f=rss",
+"summary": "36氪获悉，中国证监会党委传达学习贯彻中央经济工作会议精神。会议强调，坚持功能导向，提升服务实体经济质效。紧扣激发内需潜力，支持新型消费、现代服务业以及传统产业等领域优质企业融资发展。完善多层次债券市场体系，助力民营企业债券融资，支持构建房地产发展新模式，稳步推进REITs扩围提质。加快推动外汇、液化天然气、电力等基础性战略性期货期权品种研发上市，更好维护产业链供应链安全。",
+"published": 1797240663.0
+},
+{
+"source": "爱范儿",
+"title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+"link": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797240636.0
+},
+{
+"source": "36氪",
+"title": "证监会：支持保险、企业年金、社保基金等各类中长期资金进一步加大入市力度，推动健全长周期考核机制，更好促进“长钱长投”",
+"link": "https://36kr.com/newsflashes/4111869690086913?f=rss",
+"summary": "36氪获悉，中国证监会党委传达学习贯彻中央经济工作会议精神。会议强调，坚持守正创新，持续深化投融资综合改革。研究建立资本市场投融资综合改革跨部委推进落实机制。深入推进公募基金改革，支持保险、企业年金、社保基金等各类中长期资金进一步加大入市力度，推动健全长周期考核机制，更好促进“长钱长投”。聚焦服务新质生产力，深化“两创板”、再融资、并购重组改革，促进北交所新三板一体化高质量发展，加快构建适配科技创新规律的直接融资服务体系。",
+"published": 1797240609.0
+},
+{
+"source": "36氪",
+"title": "证监会：加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能，用好用足两项结构性货币政策工具",
+"link": "https://36kr.com/newsflashes/4111868571895301?f=rss",
+"summary": "36氪获悉，中国证监会党委传达学习贯彻中央经济工作会议精神。会议强调，坚持稳字当头，进一步健全用好稳市机制。紧盯国际经济金融形势变化，强化跨境跨市场跨行业风险防范应对，推动资本市场平稳健康发展。加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能，用好用足两项结构性货币政策工具，强化充足流动性保障。加强IPO、再融资、融资融券等逆周期调节，鼓励引导上市公司加强市值管理、加大分红回购增持力度，强化交易监管。加强资本市场正面宣传引导，持续抓好资本市场“小作文”等有害…",
+"published": 1797240540.0
+},
+{
+"source": "36氪",
+"title": "华康洁净：中标3.08亿元高端MEMS芯片研发产业化工程施工项目",
+"link": "https://36kr.com/newsflashes/4111863979804166?f=rss",
+"summary": "36氪获悉，华康洁净公告，近日，公司收到招标代理机构发出的《中标通知书》，确认公司为“海康微影FAB-B高端MEMS芯片研发产业化工程项目施工”项目的中标人，中标金额为3.08亿元，占公司2025年度经审计营业收入的13.49%，如项目签订正式合同并顺利实施，预计会对公司未来年度的净利润产生积极的影响。",
+"published": 1797240260.0
+},
+{
+"source": "36氪",
+"title": "业内专家：产业结构加快转型，对贷款依赖度自然下降",
+"link": "https://36kr.com/newsflashes/4111858542593536?f=rss",
+"summary": "12月14日，人民银行发布11月金融统计数据报告显示，11月末，人民币贷款余额283.55万亿元，同比增长4.6%，增速较上月微降0.1个百分点。1—11月人民币贷款增加11.64万亿元，其中，住户贷款减少1.8万亿元，企（事）业单位贷款增加12.8万亿元。对于信贷增速有所放缓，业内专家表示，过去房地产、基建等资金密集型行业拉动信贷高速增长的模式逐步淡出，产业结构加快向轻资产、高科技转型，对贷款的依赖度自然下降。与此同时，社会融资方式正从银行信贷主导向多元市场融资拓展。前11…",
+"published": 1797239928.0
+},
+{
+"source": "36氪",
+"title": "中央财办：优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境",
+"link": "https://36kr.com/newsflashes/4111856920561152?f=rss",
+"summary": "中央财办有关负责同志详解2026年中央经济工作会议精神。维护资本市场稳健运行，事关经济发展大局。这次中央经济工作会议强调，完善资本市场稳市机制，促进资本市场平稳健康发展。目前我国经济正在转型升级，新动能加快壮大，对资本市场平稳健康发展提供支撑。要坚持逆周期调节和改革攻坚两手抓，不断增强资本市场韧性和内在稳定性。加力发挥“国家队”稳市作用，用好用足两项结构性货币政策工具，充分发挥中央汇金公司类“平准基金”功能，关键时刻该出手时就出手，及时阻断外部市场风险冲击。着力培育壮大中长期…",
+"published": 1797239829.0
+},
+{
+"source": "36氪",
+"title": "中央财办：深入整治“内卷式”竞争，为各类经营主体健康发展营造良好环境",
+"link": "https://36kr.com/newsflashes/4111855452816896?f=rss",
+"summary": "中央财办有关负责同志详解2026年中央经济工作会议精神。深入整治“内卷式”竞争，为各类经营主体健康发展营造良好环境。必须坚持优质优价导向，以高标准、强监管推动优胜劣汰。要出台实施全国统一大市场建设“一个条例、三张清单”，规范地方政府招商引资等行为，开展民营经济发展环境优化行动。推动重点领域兼并重组，畅通落后低效产能市场化退出机制。依法加强大企业拖欠中小企业账款、平台过高抽成和强制压价等问题治理，支持大中小企业协同发展。（新华社）",
+"published": 1797239740.0
+},
+{
+"source": "Solidot",
+"title": "法国计划新建 14 座核反应堆",
+"link": "https://www.solidot.org/story?sid=86160",
+"summary": "法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。新建核反应堆总数达到 14 座。Macron 称法国的核能复兴计划对增强法国的工业竞争力、创造就业机会以及实现气候目标至关重要。他认为在 AI 竞争中法国充足的电力供应是一大优势。法国目前正在运行的核反应堆共 57 座，首批六座新反应堆计划于 2038 年至 2043 年间投入使用。",
+"published": 1797239409.0
+},
+{
+"source": "36氪",
+"title": "我国成功发射卫星互联网低轨31组卫星",
+"link": "https://36kr.com/newsflashes/4111849797404164?f=rss",
+"summary": "北京时间2026年12月14日15时25���，我国在海南商业航天发射场使用长征十二号运载火箭，成功将卫星互联网低轨31组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。（央视新闻）",
+"published": 1797239394.0
+},
+{
+"source": "36氪",
+"title": "央行：12月15日将开展5000亿元买断式逆回购操作，期限为6个月",
+"link": "https://36kr.com/newsflashes/4111848277821190?f=rss",
+"summary": "36氪获悉，据央行网站，为保持银行体系流动性充裕，2026年12月15日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展5000亿元买断式逆回购操作，期限为6个月（182天），到期日为2027年6月15日（遇节假日顺延）。",
+"published": 1797239302.0
+},
+{
+"source": "少数派",
+"title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+"link": "https://sspai.com/post/120661",
+"summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...查看全文",
+"published": 1797235966.0
+},
+{
+"source": "爱范儿",
+"title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+"link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "让真正的创作者给 AI 视频打分！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797235514.0
+},
+{
+"source": "Solidot",
+"title": "调查显示 92% 的 Web 开发者使用 AI",
+"link": "https://www.solidot.org/story?sid=86159",
+"summary": "一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示会让一个智能体发布所有内容。66% 的受访者表示为了在 ChatGPT、Perplexity 和 Google AI Overviews 等 AI 工具的回答中表现更好而改变了内容。受访者更青睐 Statamic、Craft CMS 和 October CMS 等小型 CMS，WordPress 正在大量流失用户，离开…",
+"published": 1797235192.0
+},
+{
+"source": "36氪",
+"title": "抖音餐饮门店评分规则升级，好店不只靠好评",
+"link": "https://36kr.com/p/4111778880292612?f=rss",
+"summary": "在本地生活的消费链路里，评分大概是人们做决定前看得最多的那个数字。 贵阳花溪有一家叫湘德源的包子铺，开了二十多年。每天凌晨两点，店里的人就去屠宰场拉回当天的鲜肉，回到店里现绞成馅。早饭和午饭的点，门口总排着队，据老板估计，七成以上是吃了多年的老客。对附近的居民来说，它就是楼下最靠得住的那家早餐铺。 但这些，一个第一次路过的人很难知道。他在手机上搜到湘德源，看到的主要是线上评价：三百来条，分数中规中矩，并不起眼。但无法否认的是，以线上评价为主要维度的评分体系里，门口的长队和一趟…",
+"published": 1797235124.0
+},
+{
+"source": "36氪",
+"title": "36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资",
+"link": "https://36kr.com/p/4111748525409799?f=rss",
+"summary": "36氪获悉，AI+细胞外囊泡技术平台「亿航生物」（Carrier Biomed）近日完成B轮融资首关，由亳州生命健康产业基金、天图美业基金、江阴澄源、辽宁培育、安徽国元等产业资本和知名机构共同投资，宸睿资本（Firmawise Capital）担任独家财务顾问。融资资金将主要用于AI+细胞外囊泡核心技术平台研发、产能建设、临床管线推进，并扩大在植物细胞外囊泡领域的优势，推动中药现代化和大健康产业应用。 最早一批入局者：“严肃医疗+中药现代化”双轮驱动 细胞外囊泡（Extrac…",
+"published": 1797234432.0
+},
+{
+"source": "Solidot",
+"title": "Meta 旗下服务发生大规模宕机",
+"link": "https://www.solidot.org/story?sid=86158",
+"summary": "根据 Downdetector.com 的报告，Meta 旗下服务 Instagram、Facebook、WhatsApp 以及 AI 智能体 Muse 在美国发生大规模宕机事故。截至 12 月 14 日 12:32 a.m. ET (0532 GMT) 逾25,800 名用户报告 Instagram 出现访问问题，而 12 月 13 日的 11:36 p.m. ET 报告故障的用户数超过 32,900。Meta 同时发生故障的还包括商业服务如 WhatsApp Busine…",
+"published": 1797233746.0
+},
+{
+"source": "36氪",
+"title": "又是赛博女鬼！严苛的赌局几乎要了我的肝和肾 | 玩点好的",
+"link": "https://36kr.com/p/4110666215704065?f=rss",
+"summary": "文丨句号 编辑丨果脯 最近上新的一款游戏，再次证明了万物皆可XP化的合理性：当酒蒙子成为萌点，平日再厌酒的玩家，也会选择加入这场赛博豪饮。 让百万玩家染上赛博酒瘾的，是自PV首发，跳了快一年“酒鬼摇”的粉毛恶魔。新游《酒鬼女神的酒诡》（以下简称《酒诡》）被她一口气摇到了全球畅销榜TOP1。 《酒鬼女神的酒诡》GIF 不妨想象一下：在锃亮的酒桌旁，与心爱的人面面相视，小酌美酒，眼中她的脸蛋微微泛起诱人的红晕，好像一颗熟透的苹果正待你唇齿接近…… 这是我们期待中的Galgame场…",
+"published": 1797232981.0
+},
+{
+"source": "Solidot",
+"title": "微软 Azure 云储存服务宕机 11 小时",
+"link": "https://www.solidot.org/story?sid=86157",
+"summary": "微软云服务再次发生大规模宕机事故。微软称，多个区域的 Azure Storage 云储存基础设施发生问题，导致部分部分存储资源不可用，用户访问这些资源时会报错。故障始于 12 月 13 日 17:30 UTC 左右。受影响的服务包括：Azure Backup、Azure Container Registry、Azure Cosmos DB、Azure Data Explorer、Azure SQL Database、EventHubs、KeyVault、Logic Apps、…",
+"published": 1797232779.0
+},
+{
+"source": "爱范儿",
+"title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+"link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "AI 手机的先行者退场#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797221533.0
+},
+{
+"source": "爱范儿",
+"title": "iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件",
+"link": "https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "这回能信 Siri 一次吗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797221455.0
+},
+{
+"source": "爱范儿",
+"title": "拍照讲究天时地利人和，现在「天时」可以自己造了",
+"link": "https://www.ifanr.com/1700831?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "当传统摄影的氙气闪光灯遇上当代计算摄影，催生了怎样的人像新物种？我们带着 vivo S70 旗舰版和人像套装来到大理，从借光、补光到造光，看看如何把「天时」掌握在自己手里。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797219037.0
+},
+{
+"source": "爱范儿",
+"title": "领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年",
+"link": "https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "成家，立业。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797216147.0
+},
+{
+"source": "36氪",
+"title": "36氪首发丨清华团队做实时理解生理与情绪的基座模型，获蚂蚁和英诺领投超亿元融资",
+"link": "https://36kr.com/p/4111461511071235?f=rss",
+"summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约5200字，建议阅读13分钟 硬氪获悉，北京微面科技有限公司（以下简称“微面科技”）近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与投资。 微面科技聚焦人类感知与理解基座模型的研发，让AI不仅能理解人说了什么，还能通过面部视频、身体动作等非接触式信号，实时感知人的生理状态、情绪乃至意图，实现主动式交互。 简单来说，微面科技做的是“扫脸读心术”：用户面对手机或电脑上的普通摄…",
+"published": 1797215790.0
+},
+{
+"source": "36氪",
+"title": "36氪首发丨清华无锡研究院孵化，半导体量检测设备商完成千万级种子轮融资，已交付设备",
+"link": "https://36kr.com/p/4111459037169160?f=rss",
+"summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2900字，建议阅读7分钟 硬氪获悉，半导体量检测设备公司「清智光微」近日完成千万级种子轮融资，由清智资本领投。本轮融资将主要用于高速纳米级晶圆量检测设备的迭代研发及市场渠道拓展。 清智光微成立于2026年，聚焦半导体量检测设备的研发与产业化，产品主要面向先进封装、第三代半导体及新型显示等领域。 随着HBM、CoWoS等先进封装技术发展，晶圆堆叠、凸点（Bump）等工艺对检测精度和效率提出了更高要求。 根据行业数据，2025年全球半导…",
+"published": 1797215614.0
+},
+{
+"source": "36氪",
+"title": "重要企业动态与行业资讯，这里持续更新｜36氪企业全情报社群招募",
+"link": "https://36kr.com/p/4111450810484481?f=rss",
+"summary": "企业消息、行业新闻、市场热点、政策变化……每天都有大量信息涌现。 信息越来越多，获取渠道越来越分散，真正的难题已经不只是找到信息，而是如何更快发现重要变化，减少无效浏览，把时间留给真正值得关注的事情。 36氪「企业全情报」持续开放社群招募，希望通过专业资讯、AI辅助整理和社群交流，为关注企业、行业及资本市场的用户提供一个高效的信息获取渠道。 一、从海量信息中，找到值得关注的动态 36氪联合红麦聚信打造「企业全情报」，依托多年大数据积累，7×24小时追踪全网信息，覆盖权威媒体、…",
+"published": 1797215184.0
+},
+{
+"source": "少数派",
+"title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+"link": "https://sspai.com/post/120610",
+"summary": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...查看全文",
+"published": 1797213614.0
+},
+{
+"source": "36氪",
+"title": "8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号",
+"link": "https://36kr.com/p/4111312497690112?f=rss",
+"summary": "今日热点导览 MiniMax订阅上线DeepSeek Flash模型 宗馥莉拟布局新品牌“哈兜兜”“呦yo快线” 追觅回应旗下多家公司股权冻结 深证成指、创业板指、深证100、创业板50等指数将于12月14日调样 OpenAI据悉计划最早于2027年初IPO 大新闻 奥迪A6L跌至26万，换代后月销不到5000辆 曾经动辄四五十万元的豪华行政级轿车奥迪A6L，如今正经历量价双跌。目前经销商端A6L最低26万元起。奥迪经销商销售人员表示，上述26万元起的车型为第八代（C8）A6…",
+"published": 1797206818.0
+},
+{
+"source": "爱范儿",
+"title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+"link": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797206483.0
+}
+]
+}
+}

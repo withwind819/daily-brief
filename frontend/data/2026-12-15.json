@@ -1,0 +1,796 @@
+{
+"date": "2026-12-15",
+"total": 112,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "把 AI 塞进原有的研发流程，就能提效吗？",
+"link": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797376552.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+"link": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797366622.0
+},
+{
+"source": "InfoQ 中国",
+"title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+"link": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797366290.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+"link": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797364494.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+"link": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797363000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+"link": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797362400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "成为 Snowflake Data Superhero 的三年，我收获了什么",
+"link": "https://www.infoq.cn/article/vJ1acY2yMZXMZTCwHRwG?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797361856.0
+},
+{
+"source": "InfoQ 中国",
+"title": "ToolCall 不是授权：工具型 Agent 执行边界的工程化落地｜AICon北京",
+"link": "https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797361092.0
+},
+{
+"source": "InfoQ 中国",
+"title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
+"link": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797358493.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
+"link": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797349728.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
+"link": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797348894.0
+},
+{
+"source": "InfoQ 中国",
+"title": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
+"link": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797346800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎",
+"link": "https://www.infoq.cn/article/RPMz84PtrU38XctDIx0E?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797345983.0
+},
+{
+"source": "InfoQ 中国",
+"title": "50多年编程神作遭 AI 疯狂纠错，88岁图灵奖得主被迫“闭门谢客”：“我永远也追不上了”",
+"link": "https://www.infoq.cn/article/NhOYAe5cBsvFk6Sq3pX1?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797345805.0
+},
+{
+"source": "InfoQ 中国",
+"title": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+"link": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797343200.0
+},
+{
+"source": "The Decoder",
+"title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+"link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+"summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder.",
+"published": 1797340437.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台",
+"link": "https://www.infoq.cn/article/SwNNoNWJYP9vhbD8xSyW?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797339600.0
+},
+{
+"source": "The Decoder",
+"title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+"link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+"summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder.",
+"published": 1797336719.0
+},
+{
+"source": "The Decoder",
+"title": "Nvidia halts shipments of four US-compliant AI chips to China",
+"link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+"summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder.",
+"published": 1797336655.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+"link": "https://www.infoq.cn/article/bIikPAJSot8dNbNGew9h?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797336000.0
+},
+{
+"source": "The Decoder",
+"title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+"link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+"summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided chang…",
+"published": 1797335706.0
+},
+{
+"source": "The Decoder",
+"title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+"link": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+"summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent ta…",
+"published": 1797335118.0
+},
+{
+"source": "The Decoder",
+"title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+"link": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+"summary": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in rea…",
+"published": 1797334634.0
+},
+{
+"source": "InfoQ 中国",
+"title": "PgBouncer、HAProxy、Envoy 各管一段，Datadog 决定自己造一个 PostgreSQL 代理",
+"link": "https://www.infoq.cn/article/02XW3tgmkgrTXFYEdIsL?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797332400.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "AI taught robots to think. Now they need to learn to move.",
+"link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+"summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Eac…",
+"published": 1797323063.0
+},
+{
+"source": "OpenAI 博客",
+"title": "AI use is accelerating. So is the gap between companies.",
+"link": "https://openai.com/index/enterprise-ai-in-2027",
+"summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+"published": 1797314400.0
+},
+{
+"source": "HN AI 热门",
+"title": "Brazil's Nubank will provide an MCP server for AI agents",
+"link": "https://nu-mcp.nubank.com.br/?lang=en",
+"summary": "Article URL: https://nu-mcp.nubank.com.br/?lang=en Comments URL: https://news.ycombinator.com/item?id=50899739 Points: 108 # Comments: 53",
+"published": 1797297842.0
+},
+{
+"source": "HN AI 热门",
+"title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+"link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+"summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 804 # Comments: 378",
+"published": 1797295310.0
+}
+],
+"科技": [
+{
+"source": "TechCrunch",
+"title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+"link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+"summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+"published": 1797350867.0
+},
+{
+"source": "The Verge",
+"title": "Public’s new trading platform is built around AI",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+"summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as …",
+"published": 1797350596.0
+},
+{
+"source": "The Verge",
+"title": "The Dia browser is going all in on the split screen",
+"link": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+"summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it …",
+"published": 1797348600.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia reportedly pauses AI chip shipments to China",
+"link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+"summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+"published": 1797347474.0
+},
+{
+"source": "TechCrunch",
+"title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+"link": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+"summary": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.",
+"published": 1797346962.0
+},
+{
+"source": "The Verge",
+"title": "Tesla gets the green light for FSD rollout in Europe",
+"link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+"summary": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech,…",
+"published": 1797346655.0
+},
+{
+"source": "TechCrunch",
+"title": "MetLife confirms data breach after November cyberattack",
+"link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+"summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+"published": 1797344923.0
+},
+{
+"source": "The Verge",
+"title": "Apple begins shipping Mac Minis assembled in Houston",
+"link": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+"summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, dou…",
+"published": 1797344868.0
+},
+{
+"source": "The Verge",
+"title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+"link": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+"summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today, …",
+"published": 1797344318.0
+},
+{
+"source": "TechCrunch",
+"title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+"link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+"summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+"published": 1797343200.0
+},
+{
+"source": "36氪",
+"title": "对话开源社区魔搭：不止做中国的Hugging Face",
+"link": "https://36kr.com/p/4113532254570243?f=rss",
+"summary": "12月12日，2026魔搭开发者大会在上海徐汇西岸艺术中心举办。来自全球30多个国家的6000+开发者报名，Qwen、MiniMax、Google、AMD、Intel、ComfyUI等模型厂商和科技公司同在现场。 大会围绕基础模型、多模态视觉、AI产品创新和行业应用展开了近50场技术分享。此外，大会还设置了动手工作坊和50多个项目展台。开发者可现场实践，并在开放麦环节交流开发经验。 魔搭（ModelScope）是一个AI开源社区，由阿里巴巴与中国计算机学会开源发展技术委员会于…",
+"published": 1797342417.0
+},
+{
+"source": "Solidot",
+"title": "甲骨文可能终止了 VirtualBox 项目开发",
+"link": "https://www.solidot.org/story?sid=86174",
+"summary": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光了，没有人能更新官方库了。另一名 GitHub 用户称，甲骨文解雇了整个开发团队，放弃了这个项目。对 VirtualBox Git 活跃度的观察发现，自 9 月…",
+"published": 1797341194.0
+},
+{
+"source": "爱范儿",
+"title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+"link": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "AI 可以越来越复杂，但使用 AI 应该越来越简单。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797340383.0
+},
+{
+"source": "Solidot",
+"title": "山东研究发现数学性别刻板印象与数学学习焦虑正相关",
+"link": "https://www.solidot.org/story?sid=86173",
+"summary": "对山东临沂一所公立中学一群平均年龄 13.5 岁、女生占 55% 的 469 名初一和初二学生的调查发现，数学性别刻板印象与数学学习焦虑正相关。数学性别刻板印象程度越高，其数学焦虑感越强，数学学习投入水平越低。女生尤其容易受负面刻板印象的影响，担心自己的表现会印证“女孩数学不好”的刻板标签。而男孩则面临更大的表现数学好的压力，加剧其学习焦虑。研究人员强调，数学性别刻板印象只是导致数学学习焦虑的众多因素之一。",
+"published": 1797339919.0
+},
+{
+"source": "36氪",
+"title": "倍轻松：控股股东及实控人存在非经营性资金占用，公司股票存在被实施其他风险警示可能",
+"link": "https://36kr.com/newsflashes/4113492661274371?f=rss",
+"summary": "36氪获悉，倍轻松公告，公司自查发现控股股东、实际控制人马学军通过与银行机构及第三方公司开展供应链金融业务合作的方式形成对公司的非经营性资金占用，合计发生额3618.69万元，占最近一期经审计净资产15.52%；逾期金额（含罚息）3615.58万元，占净资产15.50%。若相关资金占用款项未能及时清偿，公司股票可能被实施其他风险警示。目前核查工作尚未完成，本次披露金额并非全部潜在资金占用情况，相关核查工作仍在持续推进，最终是否存在其他非经营性资金占用及占用总额尚存在不确定性。",
+"published": 1797339667.0
+},
+{
+"source": "36氪",
+"title": "热门中概股美股盘前多数上涨，蔚来跌超1%",
+"link": "https://36kr.com/newsflashes/4113486256899587?f=rss",
+"summary": "36氪获悉，热门中概股美股盘前多数上涨，截至发稿，拼多多涨0.82%，百度涨0.53%，阿里巴巴涨0.47%，理想汽车涨0.13%，爱奇艺涨0.09%；蔚来跌超1%，小鹏集团跌0.98%。",
+"published": 1797339276.0
+},
+{
+"source": "36氪",
+"title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
+"link": "https://36kr.com/newsflashes/4113480969258752?f=rss",
+"summary": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67%，苹果跌0.24%。",
+"published": 1797338953.0
+},
+{
+"source": "36氪",
+"title": "宇树科技：拟使用不超35亿元闲置募集资金（含超募资金）进行现金管理",
+"link": "https://36kr.com/newsflashes/4113475272197892?f=rss",
+"summary": "36氪获悉，宇树科技公告，公司计划使用最高不超过35亿元的部分闲置募集资金（含超募资金）进行现金管理。公司将按照相关规定严格控制风险，购买安全性高、流动性好、具有合法经营资质的金融机构销售的保本型产品（包括但不限于结构性存款、通知存款、定期存款、大额存单、协定存款等）；产品期限不超过12个月，不得质押，不得用于证券投资。",
+"published": 1797338605.0
+},
+{
+"source": "TechCrunch",
+"title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+"link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+"summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+"published": 1797338518.0
+},
+{
+"source": "36氪",
+"title": "5天3板中旗新材：目前未开展半导体设备制造业务",
+"link": "https://36kr.com/newsflashes/4113467160037127?f=rss",
+"summary": "36氪获悉，5天3板中旗新材发布股票交易异常波动公告，近日，公司控股股东发布关于自主研制的大面积扫描光刻机主要应用于AI芯片先进封装领域，该设备用于超大尺寸中介层或基板的图形曝光，并非大众通常认为的前道光刻机。该设备属于控股股东星空科技的研发与经营成果，公司自身目前并未开展半导体设备制造业务。公司主营业务仍为人造石英石装饰材料、高纯石英砂及石英硅晶新材料的研发、生产、销售和服务。",
+"published": 1797338110.0
+},
+{
+"source": "36氪",
+"title": "英国石油公司公布新战略：计划2030年前实现每股收益年均增长超10%",
+"link": "https://36kr.com/newsflashes/4113460720715527?f=rss",
+"summary": "12月15日，英国石油公司（BP）公布战略调整计划，拟强化上游、下游及贸易业务，预计2025年至2030年调整后每股收益年均复合增长率超过10%。公司计划到2030年将成本基础从2025年的220亿美元降至约160亿美元，并维持每年约120亿美元的维持性资本支出。BP还计划在调整后资产负债率回到15%至25%的目标区间后，以每年不低于20亿美元的规模恢复股票回购。（界面）",
+"published": 1797337717.0
+},
+{
+"source": "36氪",
+"title": "苹果首次在美国得州休斯敦工厂组装Mac mini",
+"link": "https://36kr.com/newsflashes/4113460424279809?f=rss",
+"summary": "12月15日，苹果公司宣布，已在美国得克萨斯州休斯敦工厂启动Mac mini最终组装，并首次从该工厂发货，产品预计下周交付美国客户。该工厂此前已开始生产用于苹果数据中心的人工智能服务器，此次Mac mini组装业务投产使工厂规模扩大一倍。苹果表示，休斯敦业务将创造数千个就业岗位。公司计划2025年至2028年在得州投资超过600亿美元。此次扩产是苹果6000亿美元美国投资计划的一部分。（界面）",
+"published": 1797337699.0
+},
+{
+"source": "TechCrunch",
+"title": "Claude now lets you create widgets on iOS and Android",
+"link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+"summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+"published": 1797337460.0
+},
+{
+"source": "36氪",
+"title": "京东向德国CECONOMY发起公开退市收购要约，每股作价4.60欧元",
+"link": "https://36kr.com/newsflashes/4113448966276866?f=rss",
+"summary": "36氪获悉，京东集团公告，通过全资间接子公司JINGDONG Holding Germany GmbH，向德国零售集团CECONOMY AG发起公开退市收购要约，以每股4.60欧元现金收购尚未持有的全部已发行流通股份。要约接受期为2026年12月15日至2027年1月12日，不设最低接纳门槛或其他要约条件，预计于2027年1月下半月完成交割。",
+"published": 1797337000.0
+},
+{
+"source": "36氪",
+"title": "三峡新材：拟1.21亿元收购临港新材料60%股权",
+"link": "https://36kr.com/newsflashes/4113437096560135?f=rss",
+"summary": "36氪获悉，三峡新材公告，公司拟向宜昌国有资本投资控股集团有限公司收购其持有的三峡新材临港新材料（宜昌）有限公司（简称“临港新材料”）60%股权，交易金额为1.21亿元。交易完成后，公司持有临港新材料100%股权，临港新材料将纳入公司合并报表范围。",
+"published": 1797336990.0
+},
+{
+"source": "36氪",
+"title": "印度称采购5000亿美元美国商品的计划只是意向而非承诺",
+"link": "https://36kr.com/newsflashes/4113426932123143?f=rss",
+"summary": "印度商务部长皮尤什·戈亚尔表示，根据新签署的贸易协议，印度计划采购5000亿美元美国商品，这只是一种采购意向，而非具有约束力的承诺。这一表态与华盛顿方面对协议的描述有所不同。戈亚尔在迈阿密多拉尔对记者表示，新德里表达了采购美国商品的意向，但实际采购将“完全取决于商业条款和供应情况”。（新浪财经）",
+"published": 1797336728.0
+},
+{
+"source": "36氪",
+"title": "Meta遭法国重罚2.75亿欧元，欧洲反垄断风暴剑指广告与AI两大增长引擎",
+"link": "https://36kr.com/newsflashes/4113426075338248?f=rss",
+"summary": "欧洲监管机构正持续收紧对Facebook母公司Meta数字广告及人工智能生态系统的反垄断审查。法国竞争管理局周二宣布，因Meta滥用社交媒体广告市场支配地位，对其处以2.75亿欧元罚款。就在此前一天，英国监管机构责令Meta向竞争对手的AI智能体开放WhatsApp。（财联社）",
+"published": 1797336317.0
+},
+{
+"source": "TechCrunch",
+"title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+"link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+"summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+"published": 1797336000.0
+},
+{
+"source": "The Verge",
+"title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+"link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+"summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally be…",
+"published": 1797336000.0
+},
+{
+"source": "The Verge",
+"title": "In 2026, AI entertainment was still too sloppy for its own good",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+"summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects t…",
+"published": 1797336000.0
+},
+{
+"source": "36氪",
+"title": "比亚迪辅助驾驶车型保有量超441万辆",
+"link": "https://36kr.com/newsflashes/4113429093811718?f=rss",
+"summary": "36氪获悉，据比亚迪汽车消息，比亚迪辅助驾驶车型保有量超441万辆，其中11月销售221683辆。",
+"published": 1797335787.0
+},
+{
+"source": "36氪",
+"title": "佳发教育：拟9094.37万元取得英思嘉9.75%股权",
+"link": "https://36kr.com/newsflashes/4113428131792641?f=rss",
+"summary": "36氪获悉，佳发教育公告，公司拟以自有或自筹资金9094.37万元，通过认缴新增注册资本及受让老股的组合方式，投资持有成都英思嘉半导体技术有限公司（简称“英思嘉”）9.75%的股权。英思嘉专注于10Gbps至1.6Tbps速率的Driver（驱动器）、TIA（跨阻放大器）、CDR（时钟数据恢复芯片）等光通信电芯片及光通信OSA（光组件）的研发、设计与销售，并已就LPO、NPO新互联架构相关电芯片产品开展布局，部分产品已实现出货。",
+"published": 1797335728.0
+},
+{
+"source": "36氪",
+"title": "协鑫集成：公司、控股股东和实控人涉嫌信息披露违法违规被证监会立案",
+"link": "https://36kr.com/newsflashes/4113424600827656?f=rss",
+"summary": "36氪获悉，协鑫集成公告，公司、控股股东协鑫集团及实际控制人朱共山于2026年12月15日收到证监会下发的《立案告知书》。因涉嫌信息披露违法违规，证监会决定对公司、协鑫集团及朱共山立案。目前公司尚未收到最终调查结论。目前，公司及控股股东各项生产经营活动均正常开展，上述事项不会对公司及控股股东的正常生产经营活动产生影响。",
+"published": 1797335513.0
+},
+{
+"source": "36氪",
+"title": "辉瑞预计2027年营收最高610亿美元，调整后每股收益指引降至2.70至2.90美元",
+"link": "https://36kr.com/newsflashes/4113422054999553?f=rss",
+"summary": "辉瑞公布2027年全年业绩指引，预计营收为580亿至610亿美元，调整后摊薄每股收益为2.70至2.90美元。公司预计，部分产品专利及监管保护到期、仿制药和生物类似药竞争将造成约50亿美元营收负面影响；新上市及收购产品营收预计实现约20%的同比增长，但不足以抵消上述影响。辉瑞同时维持2026年全年营收620亿至640亿美元、调整后摊薄每股收益2.95至3.05美元的指引。（财联社）",
+"published": 1797335357.0
+},
+{
+"source": "Solidot",
+"title": "减少娱乐性质的屏幕使用有助于改善心理健康",
+"link": "https://www.solidot.org/story?sid=86172",
+"summary": "数字设备已成为日常生活中的一部分，但过度使用屏幕可能会对心理健康产生负面影响。沙特 Sattam bin Abdulaziz 王子大学的研究人员对本校的本科生展开了一项减少娱乐屏幕使用的实验。80 名学生被随机分配到实验组和对照组。实验组的学生在两周内将非学习类的屏幕使用时间减少 50%，对照组不变。结果显示，实验组参与者的感知压力和负面情绪相比对照组显著降低。研究结果表明，有目的地暂时减少非学习类屏幕使用时间，有助于提升心理健康水平。",
+"published": 1797335278.0
+},
+{
+"source": "36氪",
+"title": "美国工业合伙公司完成最新基金募集，规模达80亿美元",
+"link": "https://36kr.com/newsflashes/4113414224807429?f=rss",
+"summary": "美国工业合伙公司完成最新基金募集，规模达80亿美元。（财联社）",
+"published": 1797334879.0
+},
+{
+"source": "36氪",
+"title": "海光发布国产高端GPU深算四号（DCU-4G）",
+"link": "https://36kr.com/newsflashes/4113409743291913?f=rss",
+"summary": "36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯片深算四号（DCU-4G）。面向前沿大模型训练、高通量推理及多智能体协作，深算四号延续对FP16及FP8计算能力的原生支持，同时新增MXFP4和NVFP4计算能力，整体AI计算性能实现大幅提升。",
+"published": 1797334606.0
+},
+{
+"source": "36氪",
+"title": "OpenAI拟推动设立美国联邦及国际人工智能监管机构",
+"link": "https://36kr.com/newsflashes/4113405008054019?f=rss",
+"summary": "12月15日，据报道，OpenAI首席执行官山姆·奥特曼和总裁格雷格·布罗克曼将赴华盛顿，向美国国会及特朗普政府提议设立专门的联邦人工智能监管机构，并推动成立配套国际机构。OpenAI称，联邦机构将负责制定先进人工智能系统能力限制、安全审查标准，并监督企业人工智能研发活动，要求未达标企业先解决相关风险。OpenAI还表示，将在联邦立法出台前与加利福尼亚州等州政府合作推进监管。（界面）",
+"published": 1797334317.0
+},
+{
+"source": "The Verge",
+"title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+"link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+"summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify spe…",
+"published": 1797334259.0
+},
+{
+"source": "36氪",
+"title": "行云科技：董事长提议以2亿元—3亿元回购股份",
+"link": "https://36kr.com/newsflashes/4113398996207361?f=rss",
+"summary": "36氪获悉，行云科技公告，公司董事长、总经理张文提议公司以2亿元—3亿元回购股份，用于维护公司价值及股东权益或员工持股计划、股权激励。",
+"published": 1797333950.0
+},
+{
+"source": "Solidot",
+"title": "猴子使用类似算法的方法解决背包问题",
+"link": "https://www.solidot.org/story?sid=86171",
+"summary": "打包行李或平衡预算之类的任务旨在规定限制内选出最优的组合。这种任务被称为背包问题，属于 NP 完全问题，也就是随着选项的增加，组合数会呈指数级增长。一项对猴子神经元活动的研究发现，猴子会使用类似算法的方法解决背包问题。人类依赖算术去解决背包问题，但猴子显然不会算术。对猴子的背包问题实验发现，大部分情况，猴子采用的是所谓的“贪心算法（greedy algorithm）”，也就是先选价值最高的，接着选下一个，依此类推。但在 30% 的试验中，猴子的选择符合更复杂的算法逻辑，构建并…",
+"published": 1797333655.0
+},
+{
+"source": "36氪",
+"title": "广田集团：拟6000万元—1.2亿元回购股份",
+"link": "https://36kr.com/newsflashes/4113392791897605?f=rss",
+"summary": "36氪获悉，广田集团披露2026年第二期回购股份方案，公司拟以6000万元—1.2亿元回购股份，用于维护公司价值及股东权益。回购价格不超过1.50元/股。",
+"published": 1797333571.0
+},
+{
+"source": "36氪",
+"title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
+"link": "https://36kr.com/p/4113309167879683?f=rss",
+"summary": "文丨二几 12月15日，IEG（腾讯互娱）发文，公布国内发行线组织架构调整和干部任免。 组织架构方面，原V3产品部更名为A3，负责射击、主机等高潜战场的产品战略合作、产品研发和发行运营；V6产品部从原来的国潮方向扩展至国潮、沙盒、MMO、融合等多元化战场，并提出强化厂商合作、完善研发管线和探索AI创新发行。 与此同时，V7产品部被撤销。原下辖修仙产品中心职责不变，迁至国内发行线直属，其余业务与团队整合至V6。K3合作部则进一步明确围绕DNF IP系列开展战略合作与长青经营。 …",
+"published": 1797332550.0
+},
+{
+"source": "TechCrunch",
+"title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+"link": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+"summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+"published": 1797332400.0
+},
+{
+"source": "36氪",
+"title": "AI原生公司长啥样？他们造了个Agent，也造了一种新公司",
+"link": "https://36kr.com/p/4113273202165510?f=rss",
+"summary": "5周内，他们如何做出了一个新的Agent产品，并完成了组织改造？ 撰文 | 刘思洁 张薇 编辑 | 张薇 封面来源 | Cola 安全的，不安全的 2026年1月底，北京。吃完午饭，像往常一样，冯雷和徐文健，一个CEO和一个CTO，在公司附近的公园散步。 那时，他们的公司火星电波成立了1年2个月，刚刚拿到新一笔200万美元融资。ListenHub——他们打造的一款AI驱动的音频内容生成工具，已经做到300万美元ARR，并实现了月度盈亏平衡。且，ListenHub仍在增长。按照…",
+"published": 1797329747.0
+},
+{
+"source": "36氪",
+"title": "他离开大厂后想做的第一件事：帮每个人重建自己的「第一大脑」",
+"link": "https://36kr.com/p/4113243722876417?f=rss",
+"summary": "当AI做制作，人类才真正开始做创意 在算法主导的信息时代，我们是否还具有深度表达自己的能力？ YouMind创始人玉伯与《AI局内人》进行了一场关于AI、创意与人的自主权的讨论。玉伯认为AI写作应该分为两部分：你提供灵魂，AI完成生产。 玉伯曾任职淘宝、支付宝，主导开发KISSY、Ant Design、语雀等核心产品，曾被誉为“阿里前端第一人”。2023年离开蚂蚁集团后曾任字节跳动飞书开放平台负责人。2024年，玉伯创立思维天空科技，推出AI办公产品YouMind。 他观察到…",
+"published": 1797329660.0
+},
+{
+"source": "36氪",
+"title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」",
+"link": "https://36kr.com/p/4113239216129792?f=rss",
+"summary": "“科技春节”的新打开姿势。 撰文 | 许嘉婧 编辑 | 巴芮 封面图源 | AI生成 集五福，就像过年必备的节目。不知从哪一年起，这项“祝福仪式”逐渐变成了一项标准化流程——除夕前，举着手机或是对着家里的“福”字或是对着网上搜罗来的不同形态的“福”字，反复对焦、扫描、挨个识别……但对曾经”一福难求“的敬业福的期待似乎在这一年又一年的重复操作中，悄悄降低了一些。 但今年的集福场景，开始不一样了。支付宝集福要给我们来点儿不一样的玩法，更轻盈，也更未来感和科技范儿——用AI眼镜“扫…",
+"published": 1797329587.0
+},
+{
+"source": "36氪",
+"title": "当「老二次元」下场AI创业：我要做个会说话的智能「痛包」",
+"link": "https://36kr.com/p/4113230711178758?f=rss",
+"summary": "不做娃，就做娃包。 撰文 | 许嘉婧、蒋天健 编辑 | 巴芮 封面图源 | AI生成 创业者郭轶捷做了个“智能娃包”。 这是一款高度垂直于二次元人群的产品，在二次元语境里，“娃”不仅是毛绒玩具，更是他们喜爱的虚拟角色在现实世界的化身。二次元用户有着迫切的、让纸片人能打破次元壁出现在现实中陪伴自己的渴望。 传统娃包其实就是一个装娃的背包，包面上有一块透明区域可以展示里面装的娃，有些看上去与猫包类似。 但郭轶捷做的Neurobo娃包集成了摄像头、麦克风及GPS传感器，以及手机端的…",
+"published": 1797329497.0
+},
+{
+"source": "36氪",
+"title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+"link": "https://36kr.com/p/4113227299129093?f=rss",
+"summary": "智人对他者的排斥是刻骨铭心的。 撰文 | 谭寅亮 中欧国际工商学院决策科学与管理信息系统教授 2026年2月2日，特斯拉宣布第三代Optimus即将亮相，并抛出“年产百万台”的量产目标；马斯克进一步确认将以德克萨斯州为核心推进规模化制造，同时直言中国已成为最主要的竞争对手。 这类表态很容易点燃市场想象：继智能手机、新能源汽车之后，人形机器人会不会成为下一个“万亿级终端”？ 在大洋彼岸，不仅有宇树科技、智元机器人（Agibot）等独角兽的快速崛起，更依托于珠三角与长三角强大的硬…",
+"published": 1797329282.0
+},
+{
+"source": "36氪",
+"title": "字节系创业者，想用AI做个游戏界的「抖音」",
+"link": "https://36kr.com/p/4113224328201993?f=rss",
+"summary": "别笑，你也过不了第2关。 撰文 | 许嘉婧 编辑 | 巴芮 封面图源 | 受访者提供 游戏行业有个共识，做引擎（游戏创作工具）的都不赚钱。 但90后连续创业者张阳不信邪，偏要在这个领域试试水。 这是一位经验丰富的产品经理——2014年开始在澳洲做互联网创业，回国后分别在小米和字节做国际化出海，都做出过从0到千万级DAU的增长。也是锦秋基金投资人看中的“少数几位做什么成什么的创业者”。 他做了一款名为Wanaka Games的AI游戏引擎和社交平台。引擎尚未开放，但前端的社交A…",
+"published": 1797329172.0
+},
+{
+"source": "36氪",
+"title": "装了又卸的「龙虾」，和热锅上的你",
+"link": "https://36kr.com/p/4113220743497472?f=rss",
+"summary": "从付费安装到付费卸载，只隔了一个周末 撰文 | 冰点 编辑 | 巴芮 封面图源 | 视觉中国 马年一开年，OpenClaw这只“龙虾”像一场风暴从AI的极客论坛涌向大众视野。犹如三年前的ChatGPT和一年前的DeepSeek。 它的名字不断出现在50岁出租车司机的车载电台里、饭桌上东北大哥懵懂的质疑声中——“哦，那龙虾搁电脑里养啊？”以及每一个自认为“还算懂点科技”的年轻人和大厂打工人的焦虑里。 这种貌似全民狂欢的盛景在3月的第一个周末达到巅峰——Mac mini被抢到全网…",
+"published": 1797328643.0
+},
+{
+"source": "36氪",
+"title": "程序员交出C位，文科生正在「接管」AI黑客松",
+"link": "https://36kr.com/p/4113216420267528?f=rss",
+"summary": "现在一个月的黑客松数量，抵得上过去一年。 撰文 | 刘思洁 编辑 | 巴芮 封面图源 | AI生成 “现在一个月去当评委的黑客松数量，抵得上此前一年。”博主“AI异类弗兰克”（下文称Frank）是一家AI出海加速器公司的创始人，从2023年开始频繁担任各类AI黑客松赛事的评委。最近两个月，他赶场的频率明显增加。“过去一年大概参加10场，现在一个月就能参加8场。” 最夸张的一天是在3月中旬：上午赶去清华大学参加一场OpenClaw主题的黑客松，下午和晚上还要紧接着给两场线上黑客…",
+"published": 1797328547.0
+},
+{
+"source": "爱范儿",
+"title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+"link": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "终于来了！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797325937.0
+},
+{
+"source": "少数派",
+"title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+"link": "https://sspai.com/post/120727",
+"summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+"published": 1797325380.0
+},
+{
+"source": "Solidot",
+"title": "针对微软 IIS 漏洞的攻击在扩大",
+"link": "https://www.solidot.org/story?sid=86170",
+"summary": "微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。安全公司 ESET 周一报告称发现了一种蠕虫病毒，其设计目的旨在对互联网进行详尽扫描，搜寻存在 NemesIIS 漏洞的服务器，在发现后对其发动攻击。受攻击影响的美国政府机构包括 NASA、能源部、专利局、国家公园管理局，以及橡树岭国家实验室和内…",
+"published": 1797325346.0
+},
+{
+"source": "Solidot",
+"title": "AI 如何影响哈佛的 Math 55 课",
+"link": "https://www.solidot.org/story?sid=86169",
+"summary": "Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称，它包括了 Studies in Algebra and Group Theory (Math 55a)和 Studies in Real and Complex Analysis(Math 55b)。比尔盖茨大一曾选修过 Math 55，最后拿到了 B+ 的成绩，他可能意识到自己的数学天赋并不那么出众，大二他创办了微软。另一位选修过 Math 55 的是最近因为 AI 证明黎曼猜想而引发广泛关注的数…",
+"published": 1797322452.0
+},
+{
+"source": "少数派",
+"title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+"link": "https://sspai.com/post/120587",
+"summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...查看全文",
+"published": 1797320265.0
+},
+{
+"source": "Solidot",
+"title": "微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒",
+"link": "https://www.solidot.org/story?sid=86168",
+"summary": "微软内部团队用 Rust 语言重写了 Xbox app，将启动时间减少到 1.7 秒。Xbox 业务 CEO Asha Sharma 称，重写后的应用启动时间不到两秒，且内存占用降低了 70%。相比下，目前的 Xbox app 启动需要 10.7 秒，而即将推出的新版本启动时间为 4.6 秒，但暂时不清楚用 Rust 开发的版本何时会推出。Discord 公司最近也在用 Rust 语言重构其桌面和移动客户端，与微软的结果类似，早期测试显示大幅降低了内存占用和减少了启动时间。",
+"published": 1797319456.0
+},
+{
+"source": "Solidot",
+"title": "维基媒体的硬件成本自 2025 年 12 月以来增至三倍",
+"link": "https://www.solidot.org/story?sid=86166",
+"summary": "维基媒体基金会表示自 2025 年 12 月以来硬件成本增至三倍，年度支出从 400-500 万美元增至 1300 万美元。原因众所周知，AI 热下大量建造数据中心，导致全球内存芯片、处理器和数据存储组件短缺。维基媒体基金会管理着大约 2500 台自己的服务器，除了硬件成本，它还面临机器人和数据抓取程序流量激增带来的基础设施压力。基金会警告不断上涨的成本可能会对其未来几年的预算产生深远影响。基金会称其总预算的半数用于支持维基百科运行所需的技术及相关技术人员。维基媒体基金会还计…",
+"published": 1797318595.0
+},
+{
+"source": "爱范儿",
+"title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+"link": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797318374.0
+},
+{
+"source": "爱范儿",
+"title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+"link": "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "成也隐私，败也隐私#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797318037.0
+},
+{
+"source": "少数派",
+"title": "这个跨年夜，来贵阳和科技一起过节",
+"link": "https://sspai.com/post/120730",
+"summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...查看全文",
+"published": 1797307038.0
+},
+{
+"source": "爱范儿",
+"title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+"link": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "LLM is all you need.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797303412.0
+},
+{
+"source": "爱范儿",
+"title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+"link": "https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "饭入愁肠愁更愁#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797302898.0
+},
+{
+"source": "少数派",
+"title": "国行 Apple 智能正式发布：这些功能已经准备好",
+"link": "https://sspai.com/post/118404",
+"summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。查看全文",
+"published": 1797302702.0
+},
+{
+"source": "爱范儿",
+"title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+"link": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "少洗一次澡，多聊三千年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797302163.0
+},
+{
+"source": "爱范儿",
+"title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+"link": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "坚持理念，也要提速#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797302157.0
+},
+{
+"source": "TechCrunch",
+"title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+"link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+"summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+"published": 1797296802.0
+},
+{
+"source": "爱范儿",
+"title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
+"link": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "当 45 秒变成及格线之后，AI 视频迈入「成片时代」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797296671.0
+},
+{
+"source": "爱范儿",
+"title": "《时代》年度人物的事，能叫偷书吗？",
+"link": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "他们对于智能的理解走得太远，对于人的理解却没跟上脚步#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797296424.0
+},
+{
+"source": "TechCrunch",
+"title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+"link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+"summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+"published": 1797295607.0
+},
+{
+"source": "少数派",
+"title": "派早报：vivo 发布 vivo S70 系列新机等",
+"link": "https://sspai.com/post/120722",
+"summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ...查看全文",
+"published": 1797294030.0
+},
+{
+"source": "爱范儿",
+"title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
+"link": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· 法拉第未来拟整体出售汽车业务，贾跃亭称辜负了投资人的信任 · 豆包手机助手将下线系统级智能体服务，努比亚客服回应两款手机补偿方案 · 希捷未来四个季度的机械硬盘产能已售罄#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797293075.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
+"link": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
+"summary": "Ask Ian Huang, the co-founder and chief executive of AI startup Aesona, what the biggest problem with artificial intelligence is today and he does not mince his words. It’s crushing the diversity of human thought, and that’s not a good dire…",
+"published": 1797346801.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI startup Kaldune launches Laura to deliver finished professional services work",
+"link": "https://siliconangle.com/2026/12/15/ai-startup-kaldune-launches-laura-to-deliver-finished-professional-services-work/",
+"summary": "Artificial intelligence startup Kaldune today launched Laura, an AI creative director that works with a team of specialist agents to deliver finished professional services work to businesses of any size. Once a customer describes a job in p…",
+"published": 1797343473.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+"link": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+"summary": "Waste-sorting robotics startup Grip Robotics Sàrl, which builds artificial intelligence-powered robots designed to pull plastic contamination out of organic waste, today announced that it has raised $3 million in new funding. Based in Zuric…",
+"published": 1797343242.0
+},
+{
+"source": "SiliconANGLE",
+"title": "After almost folding, Freebuff gets a second lease on life with $13.3M in funding",
+"link": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/",
+"summary": "Few developers are still writing their own code these days. With the arrivals of artificial intelligence coding tools such as Claude Code and Cursor, most developers simply “vibe code” their applications instead. But the problem with this n…",
+"published": 1797343239.0
+},
+{
+"source": "SiliconANGLE",
+"title": "RZR’s Radar Suite puts a dollar figure on app customers about to drift away",
+"link": "https://siliconangle.com/2026/12/15/rzrs-radar-suite-puts-a-dollar-figure-on-app-customers-about-to-drift-away/",
+"summary": "Mobile advertising technology company RZR Global Inc. today launched RZR Radar Suite, a set of retargeting products that puts a dollar figure on the revenue at risk when app customers start to drift away. The suite is intended to steer reta…",
+"published": 1797343225.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations",
+"link": "https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/",
+"summary": "Creatio Inc., maker of an artificial intelligence-powered customer relationship management and workflow automation platform, today introduced a set of AI agents designed to automate much of the work involved in implementing enterprise softw…",
+"published": 1797339601.0
+},
+{
+"source": "Crunchbase",
+"title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+"link": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+"summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger o…",
+"published": 1797336050.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
+"link": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+"summary": "Huma Therapeutics Ltd., the U.K.-based digital health unicorn that’s building a regulated operating system for artificial intelligence healthcare tools, is pivoting to robotics after making a sizable investment in the United Arab Emirates p…",
+"published": 1797330637.0
+},
+{
+"source": "SiliconANGLE",
+"title": "360Learning acquires Simbel to automate the administration of in-person training",
+"link": "https://siliconangle.com/2026/12/15/360learning-acquires-simbel-to-automate-the-administration-of-in-person-training/",
+"summary": "Enterprise learning management system provider 360Learning SA today announced that it has acquired Paris-based training management startup Simbel SAS for an undisclosed sum. Founded in 2021, Simbel offers an artificial intelligence-native t…",
+"published": 1797318002.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
+"link": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+"summary": "The artificial intelligence search engine Perplexity AI Inc.’s bold bet on autonomous agents appears to be paying off, as the company revealed a bumper funding round today and some impressive revenue numbers too. In a post that was shared o…",
+"published": 1797298467.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+"link": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+"summary": "NetBox Labs Inc., a provider of open-source software for managing data center networks, today disclosed that it has raised $85 million in funding. Databricks Inc. investor Lead Edge Capital led the Series C round. It was joined by a consort…",
+"published": 1797298160.0
+}
+]
+}
+}

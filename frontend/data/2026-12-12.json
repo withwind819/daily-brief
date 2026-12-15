@@ -1,8 +1,15 @@
 {
 "date": "2026-12-12",
-"total": 68,
+"total": 69,
 "categories": {
 "AI": [
+{
+"source": "HN AI 热门",
+"title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+"link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+"summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 701 # Comments: 262",
+"published": 1797110318.0
+},
 {
 "source": "The Decoder",
 "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",

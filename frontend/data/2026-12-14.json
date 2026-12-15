@@ -1,14 +1,91 @@
 {
 "date": "2026-12-14",
-"total": 59,
+"total": 119,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+"link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+"summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers…",
+"published": 1797278912.0
+},
+{
+"source": "OpenAI 博客",
+"title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+"link": "https://openai.com/index/norad-tracks-santa-2026",
+"summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+"published": 1797278400.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+"link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+"summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGP…",
+"published": 1797277699.0
+},
+{
+"source": "The Decoder",
+"title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+"link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+"summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being…",
+"published": 1797274369.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+"link": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797273505.0
+},
+{
+"source": "HN AI 热门",
+"title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+"link": "https://twitter.com/paulg/status/2132515722815316160",
+"summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 281 # Comments: 438",
+"published": 1797272733.0
+},
+{
+"source": "The Decoder",
+"title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+"link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+"summary": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually edi…",
+"published": 1797271874.0
+},
+{
+"source": "MIT科技评论 AI",
+"title": "We might be easier to clone than we think",
+"link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+"summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (t…",
+"published": 1797271669.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Meet Skydive",
+"link": "https://openai.com/index/meet-skydive",
+"summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+"published": 1797271200.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Is insurance the answer?",
+"link": "https://openai.com/index/is-insurance-the-answer",
+"summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+"published": 1797271200.0
+},
 {
 "source": "InfoQ 中国",
 "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
 "link": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797265913.0
+},
+{
+"source": "HN AI 热门",
+"title": "LLM Memory Calculator",
+"link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+"summary": "Article URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/ Comments URL: https://news.ycombinator.com/item?id=50891904 Points: 145 # Comments: 27",
+"published": 1797264078.0
 },
 {
 "source": "InfoQ 中国",
@@ -46,6 +123,13 @@
 "published": 1797260400.0
 },
 {
+"source": "HN AI 热门",
+"title": "Ask HN: How do you deal with AI anxiety?",
+"link": "https://news.ycombinator.com/item?id=50890747",
+"summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too bi…",
+"published": 1797259812.0
+},
+{
 "source": "InfoQ 中国",
 "title": "90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段",
 "link": "https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&utm_medium=article",
@@ -78,6 +162,13 @@
 "title": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
 "link": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
+"published": 1797249600.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Preserving human understanding in the age of superintelligence",
+"link": "https://openai.com/index/preserving-human-understanding",
+"summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
 "published": 1797249600.0
 },
 {
@@ -121,9 +212,254 @@
 "link": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797242400.0
+},
+{
+"source": "量子位",
+"title": "2万+大学生涌入CANN开源社区搞开发",
+"link": "https://www.qbitai.com/2026/12/517230.html",
+"summary": "调库侠的尽头是手搓算子",
+"published": 1797236965.0
+},
+{
+"source": "量子位",
+"title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+"link": "https://www.qbitai.com/2026/12/517224.html",
+"summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+"published": 1797233900.0
+},
+{
+"source": "量子位",
+"title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+"link": "https://www.qbitai.com/2026/12/517194.html",
+"summary": "“智效比”是模型落地的关键",
+"published": 1797233309.0
+},
+{
+"source": "量子位",
+"title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+"link": "https://www.qbitai.com/2026/12/517193.html",
+"summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+"published": 1797233270.0
+},
+{
+"source": "量子位",
+"title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+"link": "https://www.qbitai.com/2026/12/517161.html",
+"summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+"published": 1797232858.0
+},
+{
+"source": "量子位",
+"title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+"link": "https://www.qbitai.com/2026/12/517135.html",
+"summary": "Infra要从GPU Maxxing转向Token Maxxing",
+"published": 1797232212.0
+},
+{
+"source": "HN AI 热门",
+"title": "How AI is impacting Math 55 at Harvard",
+"link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+"summary": "https://archive.is/pTXxN Comments URL: https://news.ycombinator.com/item?id=50886353 Points: 102 # Comments: 117",
+"published": 1797231148.0
+},
+{
+"source": "量子位",
+"title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+"link": "https://www.qbitai.com/2026/12/517110.html",
+"summary": "告别Session牢笼",
+"published": 1797230407.0
+},
+{
+"source": "量子位",
+"title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+"link": "https://www.qbitai.com/2026/12/517059.html",
+"summary": "新车国内直接挂“尊界”标",
+"published": 1797228651.0
+},
+{
+"source": "量子位",
+"title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+"link": "https://www.qbitai.com/2026/12/517036.html",
+"summary": "让Agent主动适应人的习惯",
+"published": 1797223909.0
+},
+{
+"source": "量子位",
+"title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+"link": "https://www.qbitai.com/2026/12/517024.html",
+"summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
+"published": 1797222992.0
+},
+{
+"source": "HN AI 热门",
+"title": "Young viewers are losing interest in AI-made content",
+"link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+"summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 579 # Comments: 809",
+"published": 1797212248.0
+},
+{
+"source": "OpenAI 博客",
+"title": "How teams across MIXI build software with Codex",
+"link": "https://openai.com/business/customer-stories/mixi-codex",
+"summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+"published": 1797206400.0
+},
+{
+"source": "OpenAI 博客",
+"title": "At CodeRabbit, a designer turns ideas into software with Codex",
+"link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+"summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+"published": 1797206400.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+"link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+"summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+"published": 1797206400.0
 }
 ],
 "科技": [
+{
+"source": "The Verge",
+"title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+"link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+"summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys genera…",
+"published": 1797290952.0
+},
+{
+"source": "TechCrunch",
+"title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+"link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+"summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+"published": 1797290008.0
+},
+{
+"source": "爱范儿",
+"title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+"link": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797288777.0
+},
+{
+"source": "The Verge",
+"title": "Kodiak launches daily driverless freight runs in Texas",
+"link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+"summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, cappin…",
+"published": 1797285600.0
+},
+{
+"source": "TechCrunch",
+"title": "Perplexity raises at $35B valuation with participation from Nvidia",
+"link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+"summary": "Perplexity's pivot to enterprise AI is working.",
+"published": 1797280912.0
+},
+{
+"source": "TechCrunch",
+"title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+"link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+"summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+"published": 1797277091.0
+},
+{
+"source": "TechCrunch",
+"title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+"link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+"summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+"published": 1797276748.0
+},
+{
+"source": "TechCrunch",
+"title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+"link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+"summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+"published": 1797276057.0
+},
+{
+"source": "TechCrunch",
+"title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+"link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+"summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+"published": 1797275627.0
+},
+{
+"source": "TechCrunch",
+"title": "Disney+ will soon include TikTok videos from fans and creators",
+"link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+"summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+"published": 1797272273.0
+},
+{
+"source": "TechCrunch",
+"title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+"link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+"summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+"published": 1797270543.0
+},
+{
+"source": "TechCrunch",
+"title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+"link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+"summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+"published": 1797267600.0
+},
+{
+"source": "Solidot",
+"title": "一亿年前北美出现过一种猫咪大小的鳄鱼",
+"link": "https://www.solidot.org/story?sid=86165",
+"summary": "一亿年前北美大陆曾出现过一种家猫大小的鳄鱼。这种鳄鱼主要栖息在陆地，以小动物为食，与今天生活在沼泽或湿地的现代鳄鱼截然不同。这种家猫大小的鳄鱼属于已灭绝的戈壁鳄科（Gobiosuchidae），体长略超 1 米，是一种长腿、活跃且类似猫的捕食者。此前仅在中国、蒙古和西班牙发现过类似的标本。研究人员在爱达荷州东南部的 Bonneville 县和 Caribou 县的粉砂岩和砾岩地层中发现了两个标本，其中一种为类家猫鳄鱼，另外一种鳄鱼标本则属于 Paluxysuchidae 科，…",
+"published": 1797261799.0
+},
+{
+"source": "Solidot",
+"title": "科学家培育大肠杆菌 6 万代",
+"link": "https://www.solidot.org/story?sid=86164",
+"summary": "一个持续生长了 6 万代的细菌群落进化出了更快的分裂速度，并获得了一些出人意料的适应快节奏生长的特性。研究人员想让细菌生长超过 100 万代，以探明生命最基本功能之一 ——生长和复制背后的生物学因素。这项实验是受长期进化实验（LTEE）启发。LTEE 由密歇根州立大学的进化生物学家 Richard Lenski 团队开展，自 1988 年以来一直在培养 12 个大肠杆菌种群，是有史以来运行时间最长的进化实验之一。这项新实验选择利用机器，通过连续数万代恒定供应生长培养基让大肠杆…",
+"published": 1797260795.0
+},
+{
+"source": "Solidot",
+"title": "新织物材料能在热浪下使皮肤降温最高 12 C",
+"link": "https://www.solidot.org/story?sid=86163",
+"summary": "沙特阿卜杜拉国王科技大学的研究人员研发出一种新织物材料 Anti-B。通过氢键作用将生物质来源的壳聚糖与聚甲醛相结合，这种新纺织材料不仅能在极端高温环境下帮助降低皮肤温度，还能缓解汗液带来的不适，并抑制细菌滋生。领导该项研究的材料科学与应用物理学教授 Qiaoqiang Gan 表示：“随着热浪发生的频率和强度不断增加，如何保护人们免受极端高温的影响变得日益重要。人们通常将关注重点放在建筑物的降温上，但穿着同样至关重要。我们的研究旨在开发一种新型织物，使其在炎热环境下帮助保持…",
+"published": 1797260279.0
+},
+{
+"source": "爱范儿",
+"title": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+"link": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "百万输入 Token 只要 1 元#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797257509.0
+},
+{
+"source": "Solidot",
+"title": "印度要求消息应用新账户绑定手机卡",
+"link": "https://www.solidot.org/story?sid=86162",
+"summary": "印度宣布从 2027 年 1 月 1 日起 WhatsApp 等消息应用在新用户注册时必须绑定手机 SIM 卡。印度政府原计划现有用户也需要强制绑定手机卡，但在遭到强烈反对之后暂时放弃了这一要求。印度政府的理由是此举有助于遏制网络诈骗。印度是 WhatsApp 最大的市场，有逾五亿用户。印度政府仍然要求 WhatsApp 引导现有用户绑定手机卡，如果在多次提醒后未完成绑定将被强制登出账户，但这一要求没有设定最后期限。新规加剧了 Meta 在印度所面临的困境。",
+"published": 1797255635.0
+},
+{
+"source": "爱范儿",
+"title": "玛莎拉蒂换标尊界，究竟是谁高攀了谁？",
+"link": "https://www.ifanr.com/1701143?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "生意，不过是各取所需。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797251841.0
+},
+{
+"source": "Solidot",
+"title": "比特币的知名投资者纷纷退出",
+"link": "https://www.solidot.org/story?sid=86161",
+"summary": "在经历 14 个月的熊市之后，比特币的知名投资者选择了退出。他们决定退出的理由并不相同。《富爸爸穷爸爸(Rich Dad Poor Dad)》作者 Robert Kiyosaki 是在目睹 AI 技术足够先进到能破解加密技术后决定退出。虽然 NSA 强调 AI 目前还不会构成直接威胁，尽管如此数天内有很多多年来一直没有移动的比特币进行了转移，其中包括 2009 年的比特币。库班（Mark Cuban）接受采访时表示，他是在 2020 年左右首次买入比特币，将其视为一种容易转移…",
+"published": 1797251295.0
+},
+{
+"source": "爱范儿",
+"title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
+"link": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "别再问哪个 AI 视频模型最强了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797248590.0
+},
 {
 "source": "36氪",
 "title": "万华化学：拟3亿元—5亿元回购股份",
@@ -200,6 +536,13 @@
 "link": "https://36kr.com/newsflashes/4111883433444869?f=rss",
 "summary": "36氪获悉，2连板航锦科技发布股票交易异常波动公告称，针对市场关注公司为“DeepSeek概念股”的情况，公司主营业务涉及智算算力、电子和化工三大板块，与杭州深度求索人工智能基础技术研究有限公司（简称“深度求索”）无任何业务往来，也未持有深度求索的股权。敬请广大投资者注意投资风险。",
 "published": 1797241447.0
+},
+{
+"source": "少数派",
+"title": "派评 | 近期值得关注的 App",
+"link": "https://sspai.com/post/120675",
+"summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+"published": 1797241250.0
 },
 {
 "source": "36氪",
@@ -417,6 +760,85 @@
 "link": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
 "summary": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
 "published": 1797206483.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Google releases new Gemini agent, major Gemini Live upgrade",
+"link": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+"summary": "Google LLC today started rolling out a major update to its Gemini artificial intelligence app for consumers. The release introduces an AI agent that users can access through a new “Agent” tab. Additionally, Google has upgraded the app’s Gem…",
+"published": 1797291782.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+"link": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+"summary": "Cloud infrastructure and database giant Oracle Corp. beat expectations on earnings and revenue in its latest quarterly financial results and its guidance was fairly strong too, pushing its stock higher in late trading today. The company rep…",
+"published": 1797291373.0
+},
+{
+"source": "SiliconANGLE",
+"title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+"link": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+"summary": "ChatGPT developer OpenAI Group PBC today launched Skydive, a new interface in its ChatGPT desktop app for macOS designed to operate a user’s computer in real time. Speed is the main selling point. According to OpenAI, Skydive works more tha…",
+"published": 1797287273.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+"link": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+"summary": "ClickHouse Inc., the developer of a popular open-source relational database, today announced that it has raised $500 million in late-stage funding. The Series E funding is the third nine-figure round that the company has closed in the past …",
+"published": 1797282328.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Elastic’s SPARK program bets AI will push security partners up the value chain",
+"link": "https://siliconangle.com/2026/12/14/elastics-spark-program-bets-ai-will-push-security-partners-up-the-value-chain/",
+"summary": "In tech news, everyone loves the shiny new toys, and changes to partner programs rarely make headlines, but they are among the most reliable signals of where a vendor expects its growth to come from. You don’t often see companies change par…",
+"published": 1797277169.0
+},
+{
+"source": "SiliconANGLE",
+"title": "From unsung engineers to AI powerhouses: GSA’s Jodi Shelton tells the stories behind the chips",
+"link": "https://siliconangle.com/2026/12/14/gsa-semiconductor-aifactoriesdatacenters/",
+"summary": "Semiconductors are playing an increasingly prominent role in the artificial intelligence era. After years of doing the steady, sometimes thankless work of connecting the enterprise ecosystem, semiconductor companies are now the “popular kid…",
+"published": 1797276456.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Dell built the AI factory. The real battle is over who runs it",
+"link": "https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/",
+"summary": "When I sat down with Dell Technologies Inc.’s senior vice president of product marketing, Jon Siegal, at Dell Technologies World in Las Vegas in May, he described the personal computer as a “free token generator.” My thought, as I sat acros…",
+"published": 1797265674.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Stag raises $10.2M to simulate code changes before they cause outages",
+"link": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
+"summary": "Change simulation startup Stag, which offers a platform that predicts the side effects of code changes before they reach production, today announced that it has raised $10.2 million in new funding. Based in Orlando, Florida, Stag is targeti…",
+"published": 1797258628.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Huskeys launches Alignment CAPTCHA to stop AI agents from breaking website policies",
+"link": "https://siliconangle.com/2026/12/14/huskeys-launches-alignment-captcha-to-stop-ai-agents-from-breaking-website-policies/",
+"summary": "Edge security startup Huskeys Security Ltd. today launched Alignment CAPTCHA, a patent-pending technology on its platform designed to stop third-party artificial intelligence agents from taking actions that break a website’s policies. In a …",
+"published": 1797256853.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI agents now run more than half of shell commands on enterprise endpoints, Bloom finds",
+"link": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+"summary": "A new report out today from endpoint security startup Bloom Security Inc. finds that artificial intelligence agents now account for more than half of all shell commands run on the enterprise endpoints Bloom protects. Titled “Bloom’s Atlas: …",
+"published": 1797256803.0
+},
+{
+"source": "Crunchbase",
+"title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+"link": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+"summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 8…",
+"published": 1797249645.0
 }
 ]
 }

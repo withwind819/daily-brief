@@ -1,0 +1,439 @@
+{
+"date": "2026-12-16",
+"total": 61,
+"categories": {
+"AI": [
+{
+"source": "InfoQ 中国",
+"title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+"link": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797430657.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+"link": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797429600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+"link": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797429600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+"link": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797426000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Chrome 154 原生支持响应式 iframe，但开发者还不能删掉旧代码",
+"link": "https://www.infoq.cn/article/TmI1FHLEsoTdqBrGLrJN?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797422400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
+"link": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797420600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "JDK 28 让 ZGC 自己调堆大小，但得手动开启",
+"link": "https://www.infoq.cn/article/0iHS9q9vAdFteeeEvsN9?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797418800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京",
+"link": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797417773.0
+},
+{
+"source": "InfoQ 中国",
+"title": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
+"link": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797416841.0
+},
+{
+"source": "InfoQ 中国",
+"title": "对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？",
+"link": "https://www.infoq.cn/article/pG6UL6wEqzoM5h2E3yy5?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797416333.0
+},
+{
+"source": "InfoQ 中国",
+"title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
+"link": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797416191.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Java 近期资讯：JDK 28 进入稳定阶段，JDK 29 专家组成立，MicroProfile、JobRunr 和 JHipster 更新",
+"link": "https://www.infoq.cn/article/O0Yd1Dw1RZ6Ak4M9NIfC?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797415200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "预约开启｜华为审核专家 1v1 深度交流，12月23-24日不见不散",
+"link": "https://www.infoq.cn/article/Z88gIMTaqL8N0EA6z5ec?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797413453.0
+},
+{
+"source": "The Decoder",
+"title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+"link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+"summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs…",
+"published": 1797412110.0
+},
+{
+"source": "InfoQ 中国",
+"title": "不只是Memory：Ontology如何让Coding Agent越用越懂项目？",
+"link": "https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797411600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "血糖 App 换了单位却没显示，后来用户进了医院：测试人员如何发现被漏掉的缺陷",
+"link": "https://www.infoq.cn/article/zjB4KO6aHiiIaDxpy66w?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797408000.0
+}
+],
+"科技": [
+{
+"source": "36氪",
+"title": "盈富基金获南向资金净买入17.01亿港元",
+"link": "https://36kr.com/newsflashes/4114728847836935?f=rss",
+"summary": "南向资金净买入65.07亿港元，盈富基金、建设银行、MINIMAX-W净买入额位列前三，分别获净买入17.01亿港元、6.50亿港元、3.21亿港元。净卖出方面，阿里巴巴-W、中芯国际、腾讯控股分别遭净卖出2.20亿港元、0.57亿港元、0.47亿港元。（第一财经）",
+"published": 1797415118.0
+},
+{
+"source": "36氪",
+"title": "Anthropic联合创始人称明年AI带来的冲击感将是今年的十倍",
+"link": "https://36kr.com/newsflashes/4114720157320707?f=rss",
+"summary": "Anthropic联创Jack Clark预计，明年AI带来的冲击感或将十倍于今年，科研和机器人领域将迎剧变。他认为，AI自行研发下一代AI的“递归自我改进”或于2027年成为可能，较其此前预测提前。（财联社）",
+"published": 1797414973.0
+},
+{
+"source": "36氪",
+"title": "数字政通：上游设备供应紧张，终止5.76亿元服务器采购合同",
+"link": "https://36kr.com/newsflashes/4114716807202312?f=rss",
+"summary": "36氪获悉，数字政通公告，公司全资二级子公司政通智算与A公司签署《终止协议》，终止此前签订的服务器采购合同。原合同采购金额预计为5.76亿元，因A公司受上游设备供应紧张影响无法按期供货。政通智算已恢复对首笔预付款2880万元的自主支配权。",
+"published": 1797414798.0
+},
+{
+"source": "36氪",
+"title": "源杰科技：12月21日15.96万股股权激励股份解除限售",
+"link": "https://36kr.com/newsflashes/4114717120546563?f=rss",
+"summary": "36氪获悉，源杰科技公告，公司2025年限制性股票激励计划首次授予部分第一个归属期归属结果暨股票上市，本次归属限制性股票数量为17.94万股，其中1.98万股来源于公司从二级市场回购的A股普通股股票，15.96万股来源于公司向激励对象定向发行的A股普通股股票。本次归属的激励对象人数为318人，上市流通日为2026年12月21日，上市流通数量为15.96万股。本次归属未导致公司控股股东及实际控制人发生变更。",
+"published": 1797414402.0
+},
+{
+"source": "36氪",
+"title": "充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读",
+"link": "https://36kr.com/newsflashes/4114711759980297?f=rss",
+"summary": "近日，民航局发布《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，引发公众关注。旧的还能上飞机吗？相关专家对此进行了解读。民航现阶段执行政策不变。在正式规定发布生效前，机场安检仍按现行规定执行；只要充电宝CCC标识清晰、不属于被召回型号批次、额定能量等符合现行要求，目前乘坐境内航班仍可正常随身携带。（央视新闻）",
+"published": 1797414075.0
+},
+{
+"source": "36氪",
+"title": "上交所上市委：胜华波首发获通过",
+"link": "https://36kr.com/newsflashes/4114706173969920?f=rss",
+"summary": "36氪获悉，上交所上市委公告，浙江胜华波电器股份有限公司首发获通过。",
+"published": 1797413734.0
+},
+{
+"source": "爱范儿",
+"title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+"link": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "AI 时代需要一朵安全云#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797413495.0
+},
+{
+"source": "36氪",
+"title": "英国首相称英国家庭每户将缴纳150英镑用于资助BBC",
+"link": "https://36kr.com/newsflashes/4114696768751365?f=rss",
+"summary": "英国首相安迪·伯纳姆表示，英国每户家庭将缴纳150英镑，用于资助英国广播公司（BBC）。伯纳姆在G20峰会尾声受访时称这项调整对大多数民众而言是一则好消息，150英镑的收费相比原先180英镑的收视费下调了两成。他确认，文化大臣莉萨·南迪将于今日晚些时候在下议院发表声明，公布更多细节。（新浪财经）",
+"published": 1797413160.0
+},
+{
+"source": "36氪",
+"title": "爱奇艺计划实施美国存托股比例调整",
+"link": "https://36kr.com/newsflashes/4114684308194820?f=rss",
+"summary": "36氪获悉，12月16日，爱奇艺宣布计划将其美国存托股（ADS）与A类普通股（每股面值0.00001美元）的转换比例，由目前的1份ADS代表7股A类普通股，调整为1份ADS代表140股A类普通股，预计于美国东部时间2027年1月20日前后生效。对于公司ADS持有人而言，本次ADS比例调整的效果相当于1拆20的反向ADS拆股。生效日当天，每20股​现有ADS将自动置换为1股​新ADS。公司ADS将继续在纳斯达克以股票代码“IQ”​交易。",
+"published": 1797412399.0
+},
+{
+"source": "36氪",
+"title": "针对连锁加盟行业用工合规问题，名创优品启动专项排查",
+"link": "https://36kr.com/newsflashes/4114681508382209?f=rss",
+"summary": "36氪获悉，名创优品就加盟门店员工社保缴纳及“自费凑单”情况发布声明，对公司管理监督中的不足致歉，并启动加盟商用工合规专项排查。受加盟门店经营主体多元、用工形式多样、管理水平差异较大等因素，连锁加盟、餐饮、外卖及快递行业在社保合规管理方面都面临一定挑战。名创优品表示，公司正加大协调和督促力度，推动相关加盟商妥善处理；对于员工自费凑单及不当负激励等情况，公司明确禁止，已加强门店巡查与监督，推动整改落实。",
+"published": 1797412228.0
+},
+{
+"source": "36氪",
+"title": "美图视频世界模型MiracleVision V6-World登顶WBench榜单",
+"link": "https://36kr.com/newsflashes/4114675950290697?f=rss",
+"summary": "36氪获悉，WBench发布核心榜单Navi，美图自研视频世界模型MiracleVisionV6-World 以85.7高分登顶，在场景与主体设定准确性维度位居第一。未来MiracleVision V6-World还将通过自然语言理解、创作规划、空间生成及镜头调度等优势能力与美图AI Agent进一步协同。据了解，这项技术有望广泛应用于影视拍摄、游戏开发、虚拟制片及沉浸式体验，让创作者能够边拍摄、边修改场景。",
+"published": 1797411889.0
+},
+{
+"source": "36氪",
+"title": "科大讯飞发布招采智能体平台3.0",
+"link": "https://36kr.com/newsflashes/4114664666203913?f=rss",
+"summary": "36氪获悉，12月16日，科大讯飞正式发布招采智能体平台3.0，打造供应链全链路智能体平台，依托枢链本体、APA、AgentApp三大技术突破，实现从“招采全流程”向“供应链全链路”的能力跨越，一个本体贯通需求统筹、寻源比价、招标评审、合同签订、穿透式监管等全链路环节，让AI从“会答题”变成“懂业务、能干活”，重塑招标投标与供应链智能范式。",
+"published": 1797411200.0
+},
+{
+"source": "36氪",
+"title": "兆易创新：股东朱一明增持172.08万股，持股比例增至7.02%",
+"link": "https://36kr.com/newsflashes/4114664180844289?f=rss",
+"summary": "36氪获悉，兆易创新公告，股东朱一明于2026年12月14日至2026年12月16日期间通过集中竞价交易方式累计增持公司股份172.08万股，占公司总股本的0.24%。本次权益变动后，朱一明及其一致行动人香港赢富得有限公司合计持有公司股份比例由6.78%增加至7.02%，权益变动触及1%刻度线。本次增持为履行此前披露的股份增持计划，截至公告披露日该计划尚未实施完毕。",
+"published": 1797411171.0
+},
+{
+"source": "36氪",
+"title": "意法半导体同亚马逊云科技达成数十亿美元供应协议",
+"link": "https://36kr.com/newsflashes/4114656325191172?f=rss",
+"summary": "意法半导体12月16日宣布与亚马逊云科技（AWS）进一步扩大合作，达成第二项多年期、价值数十亿美元的商业协议，旨在支持AWS的光互连技术平台。声明称，意法半导体将开发并大规模供应适用于AI数据中心光互连的磷化铟（InP）连续波（CW）激光器产品。（界面）",
+"published": 1797410691.0
+},
+{
+"source": "36氪",
+"title": "WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+"link": "https://36kr.com/newsflashes/4114645756626696?f=rss",
+"summary": "36氪获悉，12月16日，WorkBuddy企业版上线 AICC（机密计算）系列模型，首批包括GLM-5.3 AICC、GLM-5.2 AICC与DeepSeek-V4.1-Flash AICC。这批模型已内置于WorkBuddy的模型列表里，企业用户可以一键切换，也可由企业管理员在管理端为相应团队指定机密模型处理敏感数据。目前，WorkBuddy企业专享版（VPC）已上线该能力，旗舰版企业可按需申请开通。",
+"published": 1797410046.0
+},
+{
+"source": "36氪",
+"title": "泰嘉股份：董事长兼总裁拟增持不低于1000万元且不超过2000万元",
+"link": "https://36kr.com/newsflashes/4114644550845956?f=rss",
+"summary": "36氪获悉，泰嘉股份公告，公司董事长兼总裁谢映波基于对公司未来发展前景的信心和长期价值的认可，计划自公告披露之日起6个月内，使用自有资金或自筹资金增持公司股票，增持金额不低于1000万元且不超过2000万元。本次增持计划不设价格区间，将依法依规择机实施。",
+"published": 1797409973.0
+},
+{
+"source": "36氪",
+"title": "艾森股份：股东科创半导体ETF华夏12月14日至15日增持126.33万股，持股比例增至6.03%",
+"link": "https://36kr.com/newsflashes/4114640133211911?f=rss",
+"summary": "36氪获悉，艾森股份公告，公司持股5%以上股东华夏基金管理有限公司（代表华夏上证科创板半导体材料设备主题交易型开放式指数证券投资基金）于2026年12月14日至15日通过集中竞价方式增持公司股份126.3349万股，增持比例1.03%。本次变动后，该基金持股数量为739.5249万股，占公司总股本比例由5.00%增至6.03%。本次权益变动未触及要约收购，不会导致公司控股股东发生变化。",
+"published": 1797409703.0
+},
+{
+"source": "36氪",
+"title": "乘联分会：12月1-13日全国乘用车市场新能源车零售43.8万辆，同比增长1%",
+"link": "https://36kr.com/newsflashes/4114626112407298?f=rss",
+"summary": "36氪获悉，乘联分会数据显示，12月1-13日，全国乘用车市场新能源车零售43.8万辆，同比去年12月同期增长1%，较上月同期增长15%，今年累计零售1055.9万辆，同比下降12%。12月1-13日，全国乘用车厂商新能源批发49.0万辆，同比去年12月同期增长17%，较上月同期下降2%，今年累计批发1561.5万辆，同比增长10%。",
+"published": 1797408847.0
+},
+{
+"source": "36氪",
+"title": "乘联分会：12月1-13日全国乘用车市场零售59.8万辆，同比下降14%",
+"link": "https://36kr.com/newsflashes/4114625650181633?f=rss",
+"summary": "36氪获悉，乘联分会数据显示，12月1-13日，全国乘用车市场零售59.8万辆，同比去年12月同期下降14%，较上月同期增长15%，今年累计零售1729.8万辆，同比下降22%；12月1-13日，全国乘用车厂商批发59.9万辆，同比去年12月同期下降11%，较上月同期下降2%，今年累计批发2567.7万辆，同比下降7%。",
+"published": 1797408819.0
+},
+{
+"source": "36氪",
+"title": "恒指收跌0.77%，恒生科技指数跌1.1%",
+"link": "https://36kr.com/newsflashes/4114622842963458?f=rss",
+"summary": "36氪获悉，恒指收跌0.77%，恒生科技指数跌1.1%；光模块、GEO概念领涨，剑桥科技涨超7%，中际旭创、长飞光纤光缆、MINIMAX-W涨超5%，智谱涨近3%；消费、汽车股走弱，名创优品跌超5%，比亚迪股份跌超4%，理想汽车、蔚来跌超3%，老铺黄金、蜜雪集团跌超2%；南向资金净买入65.07亿港元。",
+"published": 1797408648.0
+},
+{
+"source": "36氪",
+"title": "微软Copilot周活跃用户突破8000万",
+"link": "https://36kr.com/newsflashes/4114609357801219?f=rss",
+"summary": "据与会人士透露，微软执行副总裁雅各布·安德烈乌（Jacob Andreou）周二向员工表示，微软旗下与ChatGPT和Claude竞争的AI工具Copilot过去一年的周活跃用户数量增长了一倍以上，目前已超过8000万。（新浪财经）",
+"published": 1797407825.0
+},
+{
+"source": "Solidot",
+"title": "香港日语测试 40 人疑因集体作弊被取消考试资格",
+"link": "https://www.solidot.org/story?sid=86182",
+"summary": "负责在香港举行日本语能力测试（JLPT）的香港日本语教育研究会 15 日发布消息称，已取消在本月 6 日考试中违规使用接收设备（耳机）或使用嫌疑较大的 40 名考生的应试资格。JLPT是外国人取得日本的在留资格和在日就业的必要条件。6 日的考试中发生疑似利用微型耳机从外部接收答案信息的集体作弊情况。小红书上曾发现有商家兜售 JLPT 作弊服务，包括微型耳机在内，整套售价为 3 万元人民币。该研究会还取消了另外 6 名考生的应试资格——4 人在考试期间使用手机，另外 2 人不遵…",
+"published": 1797407036.0
+},
+{
+"source": "Solidot",
+"title": "研究证实有健康的胖子",
+"link": "https://www.solidot.org/story?sid=86181",
+"summary": "长期以来，判断一个人是否肥胖，最常用的是身体质量指数（BMI），即体重除以身高的平方。这个指标方便直观，但无法区分多出来的是脂肪还是肌肉，也不能说明脂肪是否已损害身体健康。《柳叶刀-糖尿病与内分泌学》临床肥胖诊断标准委员会在 2025 年发表一项报告，提出一个新的肥胖诊断框架：先通过 BMI、腰围、腰高比等指标确认体脂是否过多，再评估脂肪是否造成器官功能损害，以此重新定义“临床肥胖”。研究人员通过对全球超过 84 万个样本的量化分析，验证了上述新框架的科学性和适用性。在新框架…",
+"published": 1797406632.0
+},
+{
+"source": "Solidot",
+"title": "好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁",
+"link": "https://www.solidot.org/story?sid=86180",
+"summary": "美国演员、武术家和特技演员艾伯特·梁(Al Leong)于 12 月 10 日因中风并发症去世，享年 74 岁。梁以武术身手、蓄长卷发及醒目的傅满洲式胡须为人熟知。尽管很少在荧幕上开口，但作为 80、90 年代好莱坞动作大片中的常客，他逐渐成为影迷喜爱的邪典人物。他所饰演的角色多为被好莱坞巨星击败的反派手下或恐怖分子。他曾与梅尔吉布森、布鲁斯威利斯、施瓦辛格、道恩强森、基努里维斯等好莱坞明星合作过。根据 IMDb 的记录，他出演的作品超过 75 部。由于不断饰演下场凄惨的反派…",
+"published": 1797406299.0
+},
+{
+"source": "少数派",
+"title": "有关后量子加密，你值得了解的这些事",
+"link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+"summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+"published": 1797405781.0
+},
+{
+"source": "少数派",
+"title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+"link": "https://sspai.com/post/94969",
+"summary": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文",
+"published": 1797403650.0
+},
+{
+"source": "TechCrunch",
+"title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+"link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+"summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+"published": 1797403518.0
+},
+{
+"source": "Solidot",
+"title": "趋势科技成为正在进行的 IIS 漏洞攻击的受害者",
+"link": "https://www.solidot.org/story?sid=86179",
+"summary": "安全公司也成为了正在进行的 IIS 漏洞攻击的受害者。在微软上周释出补丁修复名为 NemesIIS 的 Microsoft IIS 高危漏洞之后，黑客组织就开始利用自动化工具攻击未及时打上补丁的 IIS 服务器。而安全公司趋势科技的 IIS 服务器在这一波攻击中遭到入侵，导致用户信息泄露。趋势科技日本公司周二发表声明，一台面向日本市场的资源服务器遭到入侵，逾 5 万项资产可能受到影响。泄露的数据涉及公司的合作伙伴门户，具体包括姓名、公司名称、电子邮件地址、用户名以及合作伙伴门…",
+"published": 1797402500.0
+},
+{
+"source": "爱范儿",
+"title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+"link": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "依旧是视频生成 Top 1#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797401814.0
+},
+{
+"source": "Solidot",
+"title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
+"link": "https://www.solidot.org/story?sid=86178",
+"summary": "微软官方博客宣布，从 2027 年 1 月起 Windows Insider Preview 版本将只支持 UEFI 固件不再支持旧的 BIOS 固件。使用 BIOS 固件——其中包括第一代 Hyper-V 虚拟机——设备将不会收到新版本的推送，而新版本也将无法在这些设备上启动。微软此前已声明将停止支持 BIOS，Windows Server 2028 也将不支持 BIOS。从 BIOS 到 UEFI 的过渡已经持续了二十多年，微软现在认为完全停止支持 BIOS 的时机已经成…",
+"published": 1797401254.0
+},
+{
+"source": "36氪",
+"title": "「玮航科技」完成超亿元B轮融资，百米高度持续喷水量超30L/s，要做“空中消防车”｜融资首发",
+"link": "https://36kr.com/p/4114385090119173?f=rss",
+"summary": "文 | 阿至 载人eVTOL的主流叙事之外，一条更快的落地路径正在被验证。 36氪获悉，涵道风扇及eVTOL方案提供商北京玮航科技有限公司（以下简称“玮航科技”）已完成超亿元B轮融资，由盛世投资领投，清控银杏、雅榕创投等机构跟投。本轮资金将主要用于既有产品的性能迭代与附加功能升级、实战战术战法的持续优化、飞行器自动灭火智能化系统开发、批量交付产能与售后服务体系建设，以及面向狭窄巷道、石油化工等细分场景的新型号产品研发。 玮航科技成立于2018年，创始团队来自清华大学车辆与运载…",
+"published": 1797394241.0
+},
+{
+"source": "TechCrunch",
+"title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+"link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+"summary": "Muse app will be available only on iOS in India at launch",
+"published": 1797392520.0
+},
+{
+"source": "36氪",
+"title": "如何发现并推荐优质创业项目？36氪项目推荐投资人使用指南",
+"link": "https://36kr.com/p/4114341211768323?f=rss",
+"summary": "发现优质项目，让好项目更早被看见。 如何持续发现值得关注的创业项目？发现优质项目后，如何向36氪推荐？已经推荐的项目又该如何查看审核进度？ 对于投资人而言，优质项目的发现不仅来自主动寻找，也来自行业交流、资源积累和持续的信息获取。如何让有潜力的创业项目进入更广泛的行业视野，同样是投资生态中重要的一环。 36氪项目推荐面向VC/PE、天使投资人、产业投资人、FA等投资生态参与者开放。投资人既可以通过平台浏览不同行业的创业项目，关注项目新势榜、项目开麦等内容栏目，也可以向36氪推…",
+"published": 1797391536.0
+},
+{
+"source": "36氪",
+"title": "创业项目如何获得36氪曝光？36氪项目推荐平台使用指南",
+"link": "https://36kr.com/p/4114281175533321?f=rss",
+"summary": "让好项目，更早被看见。 项目如何获得更多展示机会？如何让更多投资人、产业资源和行业用户了解自己的项目？ 36氪项目推荐面向创业项目开放，提供项目提交、审核及展示渠道。项目方可以自主提交项目信息，通过审核后，有机会获得36氪内容报道、项目展示及相关传播资源，让项目获得更多曝光机会，进一步触达潜在投资人与行业资源。 为了帮助创业者更好地使用平台，我们整理了这份项目方使用指南，围绕项目提交、资料准备、审核进度、信息修改及项目展示等常见问题，介绍平台功能与操作流程。 Q1：什么是36…",
+"published": 1797391180.0
+},
+{
+"source": "少数派",
+"title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+"link": "https://sspai.com/post/118379",
+"summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文",
+"published": 1797390503.0
+},
+{
+"source": "36氪",
+"title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
+"link": "https://36kr.com/p/4114288714925576?f=rss",
+"summary": "作者 | 邱晓芬、邓咏仪 编辑 | 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士告诉硬氪，施云峰正在筹备创业，方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施云峰正在与投资人接洽。 施云峰是字节自研芯片业务的核心参与者之一。据知情人士透露，施云峰于2009年从北京大学毕业，2018年加入字节跳动，早期负责芯片方向的研究，此后负责AI芯片、DPU两大…",
+"published": 1797388318.0
+},
+{
+"source": "少数派",
+"title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+"link": "https://sspai.com/post/120800",
+"summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。查看全文",
+"published": 1797384635.0
+},
+{
+"source": "36氪",
+"title": "36氪首发丨前智源具身模型中心负责人创业物理AI，高瓴创投领投，红杉、光源跟投",
+"link": "https://36kr.com/p/4113246622615299?f=rss",
+"summary": "硬氪获悉，通用物理AI公司子午线光年（下称“子午线”）近日完成亿元级种子轮融资。公司首轮融资由高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光源资本担任独家财务顾问。本轮融资将主要用于技术迭代、团队建设与商业化落地。 与融资同步亮相的，是一支从智源研究院走出的成建制创业团队。子午线创始团队曾主导多项具有国际影响力的具身智能及世界模型研究，核心成员拥有AAAI最佳论文奖、CVPR最佳学生论文荣誉提名等国际顶级学术荣誉。 子午线创始团队合照 子午线成立于2026年6月，面向具…",
+"published": 1797384607.0
+},
+{
+"source": "The Verge",
+"title": "Sky blue is the future of LG’s RGB LED TVs",
+"link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+"summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, an…",
+"published": 1797382800.0
+},
+{
+"source": "TechCrunch",
+"title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+"link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+"summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+"published": 1797381000.0
+},
+{
+"source": "TechCrunch",
+"title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+"link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+"summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+"published": 1797380920.0
+},
+{
+"source": "爱范儿",
+"title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+"link": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日停止维修 · 问界新 M7 上市，增程版 28.98 万元起#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797380335.0
+},
+{
+"source": "36氪",
+"title": "8点1氪丨巴菲特把员工写进遗嘱，每人至少10万美元；新国标充电宝部分售价达400元；三只羊电商公司拟注销",
+"link": "https://36kr.com/p/4114152385136134?f=rss",
+"summary": "今日热点导览 OpenAI推出新功能：动嘴就能让AI操控电脑 苹果回应“256G的iPhone慎开国行AI” 韦氏词典公布2026年度词汇：agency 无线充电器遭欧洲8国禁售，安克创新回应 澳大利亚央行抛售近一半黄金 TOP3大新闻 巴菲特遗嘱曝光：伯克希尔总部员工每人至少获10万美元 据外媒报道，沃伦·巴菲特（Warren Buffett）的遗嘱显示，其妻子将获得1亿美元，三个子女每人将获得2000万美元。同时，他还专门留出了一笔资金，用于奖励伯克希尔·哈撒韦公司（Be…",
+"published": 1797379947.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Aurascape nabs $55M to secure enterprise AI applications",
+"link": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+"summary": "Artificial intelligence security startup Aurascape Inc. today announced that it has closed a $55 million investment led by Seligman Ventures and Mayfield. The firms were joined by Menlo Ventures, Celesta and CrossPoint Capital. The Series B…",
+"published": 1797387346.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior",
+"link": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
+"summary": "Goodfire AI Inc., a startup working to advance artificial intelligence safety by reverse engineering large language models to explain how they work, said today it has raised $200 million in a Series C funding. The round was led by NEA and s…",
+"published": 1797381806.0
+}
+]
+}
+}

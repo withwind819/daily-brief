@@ -1,6 +1,6 @@
 {
 "date": "2026-12-15",
-"total": 112,
+"total": 160,
 "categories": {
 "AI": [
 {
@@ -25,6 +25,13 @@
 "published": 1797366290.0
 },
 {
+"source": "The Decoder",
+"title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+"link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+"summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most…",
+"published": 1797364595.0
+},
+{
 "source": "InfoQ 中国",
 "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
 "link": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
@@ -37,6 +44,20 @@
 "link": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797363000.0
+},
+{
+"source": "The Decoder",
+"title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+"link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+"summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share…",
+"published": 1797362867.0
+},
+{
+"source": "The Decoder",
+"title": "Google opens background Computer Use to free Gemini Mac users",
+"link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+"summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows …",
+"published": 1797362413.0
 },
 {
 "source": "InfoQ 中国",
@@ -60,11 +81,39 @@
 "published": 1797361092.0
 },
 {
+"source": "The Decoder",
+"title": "Deepseek's newest model beat rivals on hacking performance and price",
+"link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+"summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking…",
+"published": 1797360450.0
+},
+{
 "source": "InfoQ 中国",
 "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
 "link": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797358493.0
+},
+{
+"source": "OpenAI 博客",
+"title": "The judgement bubble",
+"link": "https://openai.com/index/the-judgement-bubble",
+"summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+"published": 1797357600.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Dynamic Weird Machine Programming",
+"link": "https://openai.com/index/dynamic-weird-machine-programming",
+"summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+"published": 1797357600.0
+},
+{
+"source": "The Decoder",
+"title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+"link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+"summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launche…",
+"published": 1797355898.0
 },
 {
 "source": "InfoQ 中国",
@@ -116,6 +165,13 @@
 "published": 1797340437.0
 },
 {
+"source": "量子位",
+"title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+"link": "https://www.qbitai.com/2026/12/517454.html",
+"summary": "商汤SenseNova 6.9 Flash",
+"published": 1797339962.0
+},
+{
 "source": "InfoQ 中国",
 "title": "AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台",
 "link": "https://www.infoq.cn/article/SwNNoNWJYP9vhbD8xSyW?utm_source=rss&utm_medium=article",
@@ -165,11 +221,46 @@
 "published": 1797334634.0
 },
 {
+"source": "量子位",
+"title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+"link": "https://www.qbitai.com/2026/12/517395.html",
+"summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+"published": 1797332705.0
+},
+{
 "source": "InfoQ 中国",
 "title": "PgBouncer、HAProxy、Envoy 各管一段，Datadog 决定自己造一个 PostgreSQL 代理",
 "link": "https://www.infoq.cn/article/02XW3tgmkgrTXFYEdIsL?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797332400.0
+},
+{
+"source": "量子位",
+"title": "国产超节点，“旗舰”来了！",
+"link": "https://www.qbitai.com/2026/12/517388.html",
+"summary": "单柜192卡全互连",
+"published": 1797332390.0
+},
+{
+"source": "量子位",
+"title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+"link": "https://www.qbitai.com/2026/12/517377.html",
+"summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+"published": 1797327705.0
+},
+{
+"source": "量子位",
+"title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+"link": "https://www.qbitai.com/2026/12/517350.html",
+"summary": "",
+"published": 1797324561.0
+},
+{
+"source": "量子位",
+"title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+"link": "https://www.qbitai.com/2026/12/517336.html",
+"summary": "真机闭环决策迈入亚秒级",
+"published": 1797323413.0
 },
 {
 "source": "MIT科技评论 AI",
@@ -180,10 +271,45 @@
 },
 {
 "source": "OpenAI 博客",
+"title": "How Meesho lets AI clear low-risk pull requests",
+"link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+"summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+"published": 1797321600.0
+},
+{
+"source": "量子位",
+"title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+"link": "https://www.qbitai.com/2026/12/517316.html",
+"summary": "刚官宣超亿元融资就交卷",
+"published": 1797320200.0
+},
+{
+"source": "OpenAI 博客",
 "title": "AI use is accelerating. So is the gap between companies.",
 "link": "https://openai.com/index/enterprise-ai-in-2027",
 "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
 "published": 1797314400.0
+},
+{
+"source": "量子位",
+"title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+"link": "https://www.qbitai.com/2026/12/517305.html",
+"summary": "给出AI走出手机的新方向",
+"published": 1797314337.0
+},
+{
+"source": "量子位",
+"title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+"link": "https://www.qbitai.com/2026/12/517293.html",
+"summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+"published": 1797308221.0
+},
+{
+"source": "量子位",
+"title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+"link": "https://www.qbitai.com/2026/12/517263.html",
+"summary": "AI动作戏迈入专业影视级",
+"published": 1797299895.0
 },
 {
 "source": "HN AI 热门",
@@ -203,10 +329,164 @@
 "科技": [
 {
 "source": "TechCrunch",
+"title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+"link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+"summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+"published": 1797378521.0
+},
+{
+"source": "TechCrunch",
+"title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+"link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+"summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+"published": 1797377700.0
+},
+{
+"source": "The Verge",
+"title": "Gemini’s computer use is now free on Mac",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+"summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for t…",
+"published": 1797371114.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+"link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+"summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+"published": 1797370450.0
+},
+{
+"source": "The Verge",
+"title": "The New York Times reaches AI licensing deal with Google",
+"link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+"summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of th…",
+"published": 1797368989.0
+},
+{
+"source": "TechCrunch",
+"title": "A new kind of cyberattack is targeting coding agents",
+"link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+"summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+"published": 1797367787.0
+},
+{
+"source": "The Verge",
+"title": "Skylight’s latest smart calendars have returned to their best price of the year",
+"link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+"summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99…",
+"published": 1797366600.0
+},
+{
+"source": "TechCrunch",
+"title": "Will a cuter robot get physical AI into homes faster?",
+"link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+"summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+"published": 1797366525.0
+},
+{
+"source": "TechCrunch",
+"title": "AI agents are running into a busywork problem",
+"link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+"summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+"published": 1797364131.0
+},
+{
+"source": "The Verge",
+"title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+"link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+"summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital c…",
+"published": 1797363185.0
+},
+{
+"source": "The Verge",
+"title": "Bluesky gets an edit button",
+"link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+"summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the po…",
+"published": 1797362136.0
+},
+{
+"source": "The Verge",
+"title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+"link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+"summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless ea…",
+"published": 1797361476.0
+},
+{
+"source": "The Verge",
+"title": "Of course the Avengers sat down with Kai Cenat",
+"link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+"summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been…",
+"published": 1797361200.0
+},
+{
+"source": "The Verge",
+"title": "AI is getting smarter — and better at hiding what it’s up to",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+"summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI ag…",
+"published": 1797361200.0
+},
+{
+"source": "TechCrunch",
+"title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+"link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+"summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+"published": 1797360914.0
+},
+{
+"source": "The Verge",
+"title": "Muse AI now has a Windows app",
+"link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+"summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months…",
+"published": 1797360385.0
+},
+{
+"source": "TechCrunch",
+"title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+"link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+"summary": "The fund will value Stripe at $159 billion.",
+"published": 1797360244.0
+},
+{
+"source": "TechCrunch",
+"title": "Tesla gets green light to sell its assisted-driving software across the EU",
+"link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+"summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+"published": 1797355556.0
+},
+{
+"source": "TechCrunch",
+"title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+"link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+"summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+"published": 1797353453.0
+},
+{
+"source": "Solidot",
+"title": "死亡星系周围仍然有大量气体",
+"link": "https://www.solidot.org/story?sid=86177",
+"summary": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变…",
+"published": 1797353422.0
+},
+{
+"source": "Solidot",
+"title": "超强厄尔尼诺对中国 2027 年的气候意味着什么",
+"link": "https://www.solidot.org/story?sid=86176",
+"summary": "正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次年出现。对于中国而言，需要关注 2026 年冬季的气温，由于冬季风减弱使得南部地区水汽输送条件改善，在寒潮天气来临时，可能会导致冰冻雨雪灾害。而更大的风险是 2…",
+"published": 1797353114.0
+},
+{
+"source": "TechCrunch",
 "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
 "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
 "summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
 "published": 1797350867.0
+},
+{
+"source": "Solidot",
+"title": "韩国全民 AI 服务启用第一天故障频发",
+"link": "https://www.solidot.org/story?sid=86175",
+"summary": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
+"published": 1797350814.0
 },
 {
 "source": "The Verge",
@@ -496,6 +776,13 @@
 "published": 1797333571.0
 },
 {
+"source": "爱范儿",
+"title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+"link": "https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "还是那辆 M7，但又不是那辆 M7。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797333121.0
+},
+{
 "source": "36氪",
 "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
 "link": "https://36kr.com/p/4113309167879683?f=rss",
@@ -714,6 +1001,55 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "AI safety specialist Irregular closes $200M investment",
+"link": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+"summary": "Irregular Inc., a startup that helps artificial intelligence labs secure their models, has raised $200 million in funding. The company stated today that Greenoaks led the Series B investment. It was joined by Thrive Capital, Sequoia Capital…",
+"published": 1797377721.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+"link": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+"summary": "Social engineering defense startup Doppel Inc. today announced that it has raised $150 million in new funding at a $1.25 billion valuation to expand its platform for protecting people and artificial intelligence agents from phishing, impers…",
+"published": 1797375095.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+"link": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+"summary": "Google LLC today launched Lyria 4, a new version of its artificial intelligence music generation model designed to plan out an entire song before producing any audio. The release is aimed at a shortcoming of earlier AI music models, in whic…",
+"published": 1797373490.0
+},
+{
+"source": "SiliconANGLE",
+"title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+"link": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+"summary": "The semiconductor industry arrived at the GSA Awards Celebration 2026 with record results from a year of relentless AI buildout. Memory makers, connectivity specialists and inference startups alike reported revenue doubling or tripling, as …",
+"published": 1797369321.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+"link": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+"summary": "Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The mo…",
+"published": 1797368772.0
+},
+{
+"source": "SiliconANGLE",
+"title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
+"link": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
+"summary": "As the year is coming to an end, much of the artificial intelligence discussion has been in gigawatts. Every few weeks, another data center announcement came, each bigger than the last. Those projects matter for frontier AI, but they do not…",
+"published": 1797362187.0
+},
+{
+"source": "Crunchbase",
+"title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+"link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+"summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled …",
+"published": 1797361740.0
+},
 {
 "source": "SiliconANGLE",
 "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",

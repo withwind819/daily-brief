@@ -1,8 +1,15 @@
 {
 "date": "2026-12-18",
-"total": 130,
+"total": 135,
 "categories": {
 "AI": [
+{
+"source": "HN AI 热门",
+"title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+"link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+"summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 156 # Comments: 249",
+"published": 1797625837.0
+},
 {
 "source": "The Decoder",
 "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
@@ -18,11 +25,32 @@
 "published": 1797618869.0
 },
 {
+"source": "HN AI 热门",
+"title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+"link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+"summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 121 # Comments: 64",
+"published": 1797617817.0
+},
+{
 "source": "The Decoder",
 "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
 "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
 "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developer…",
 "published": 1797615817.0
+},
+{
+"source": "HN AI 热门",
+"title": "Ask HN: What is the point of LICENCE in the AI age?",
+"link": "https://news.ycombinator.com/item?id=50954030",
+"summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society and legal standpoint, why should anyone respect…",
+"published": 1797613172.0
+},
+{
+"source": "HN AI 热门",
+"title": "GPT‑Live‑1.2 with full-duplex video",
+"link": "https://openai.com/index/introducing-gpt-live-1-2/",
+"summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 471 # Comments: 208",
+"published": 1797609879.0
 },
 {
 "source": "InfoQ 中国",
@@ -163,6 +191,13 @@
 "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
 "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web inter…",
 "published": 1797584123.0
+},
+{
+"source": "HN AI 热门",
+"title": "Lies, damned lies, and AI benchmarks",
+"link": "https://hamel.dev/blog/posts/benchmarks/",
+"summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 544 # Comments: 191",
+"published": 1797583447.0
 },
 {
 "source": "OpenAI 博客",

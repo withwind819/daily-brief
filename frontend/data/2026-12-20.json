@@ -1,8 +1,262 @@
 {
 "date": "2026-12-20",
-"total": 9,
+"total": 48,
 "categories": {
+"AI": [
+{
+"source": "The Decoder",
+"title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+"link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+"summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to …",
+"published": 1797784696.0
+},
+{
+"source": "The Decoder",
+"title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+"link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+"summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is re…",
+"published": 1797782617.0
+},
+{
+"source": "The Decoder",
+"title": "Tech companies are using terms of service to block independent AI tests",
+"link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+"summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, a…",
+"published": 1797782063.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+"link": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797780822.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+"link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+"summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output genera…",
+"published": 1797775085.0
+},
+{
+"source": "The Decoder",
+"title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+"link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+"summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new M…",
+"published": 1797773880.0
+},
+{
+"source": "量子位",
+"title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+"link": "https://www.qbitai.com/2026/12/518200.html",
+"summary": "模型与硬件的协同边界，正在被重新定义",
+"published": 1797772875.0
+},
+{
+"source": "The Decoder",
+"title": "Maybe your AI setup doesn't need a whole team of agents after all",
+"link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+"summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typic…",
+"published": 1797772542.0
+},
+{
+"source": "量子位",
+"title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+"link": "https://www.qbitai.com/2026/12/518186.html",
+"summary": "从算得更少转向硬件代价最小",
+"published": 1797772209.0
+},
+{
+"source": "量子位",
+"title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+"link": "https://www.qbitai.com/2026/12/518072.html",
+"summary": "俄罗斯方块专治顶级AI",
+"published": 1797771221.0
+},
+{
+"source": "量子位",
+"title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+"link": "https://www.qbitai.com/2026/12/518024.html",
+"summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+"published": 1797770862.0
+},
+{
+"source": "The Decoder",
+"title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+"link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+"summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, educa…",
+"published": 1797767771.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+"link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+"summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof ar…",
+"published": 1797765308.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Uber 通过模块化架构和隔离式集群重构广告市场",
+"link": "https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797764400.0
+},
+{
+"source": "The Decoder",
+"title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+"link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+"summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ec…",
+"published": 1797762953.0
+},
+{
+"source": "The Decoder",
+"title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+"link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+"summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kern…",
+"published": 1797760820.0
+},
+{
+"source": "InfoQ 中国",
+"title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+"link": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797760800.0
+},
+{
+"source": "量子位",
+"title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+"link": "https://www.qbitai.com/2026/12/518027.html",
+"summary": "科学大模型正在突破人类感知极限",
+"published": 1797758638.0
+},
+{
+"source": "量子位",
+"title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+"link": "https://www.qbitai.com/2026/12/518025.html",
+"summary": "一方客厅养一方机器人，专治买完吃灰",
+"published": 1797758399.0
+},
+{
+"source": "量子位",
+"title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+"link": "https://www.qbitai.com/2026/12/518022.html",
+"summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+"published": 1797750706.0
+},
+{
+"source": "量子位",
+"title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+"link": "https://www.qbitai.com/2026/12/518015.html",
+"summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+"published": 1797750265.0
+},
+{
+"source": "量子位",
+"title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+"link": "https://www.qbitai.com/2026/12/518018.html",
+"summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+"published": 1797750156.0
+}
+],
 "科技": [
+{
+"source": "少数派",
+"title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+"link": "https://sspai.com/post/121121",
+"summary": "Anthropic 宣布扩大 Claude 安全限制尊界制动踏板支架断裂事件通报调查结果，厂商启动召回OpenAI 融资受阻谷歌限制未登录用户查看前三页搜索结果1Password 被假面试者植入恶意代码导致数据泄漏苹果对中国大陆账号换区施加频率限制看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
+"published": 1797808300.0
+},
+{
+"source": "TechCrunch",
+"title": "‘Dune’ director says ‘there’s no AI in the film’",
+"link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+"summary": "\"If it replaces human creativity, then there's a problem.\"",
+"published": 1797803322.0
+},
+{
+"source": "TechCrunch",
+"title": "US Senate passes new chip export controls",
+"link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+"summary": "The House could take up the bill on Monday.",
+"published": 1797800706.0
+},
+{
+"source": "TechCrunch",
+"title": "The underrated pleasures of an internet radio",
+"link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+"summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+"published": 1797791640.0
+},
+{
+"source": "TechCrunch",
+"title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+"link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+"summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+"published": 1797787594.0
+},
+{
+"source": "TechCrunch",
+"title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+"link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+"summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+"published": 1797786300.0
+},
+{
+"source": "TechCrunch",
+"title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+"link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+"summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+"published": 1797783000.0
+},
+{
+"source": "Solidot",
+"title": "越来越多的欧美男性终身未婚",
+"link": "https://www.solidot.org/story?sid=86216",
+"summary": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距在不断扩大。在大多数西方国家，女性完成高等教育的比例超过了男性，而以前男性通常比女性有更高的教育水平和社会经济地位。伴随着更高的教育水平，经济独立程度的提高，女…",
+"published": 1797781651.0
+},
+{
+"source": "The Verge",
+"title": "Sonos’ original Ace headphones are a great buy at $120 off",
+"link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+"summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers i…",
+"published": 1797775200.0
+},
+{
+"source": "Solidot",
+"title": "伊朗以暴力和裸露为由禁售 GTA 6",
+"link": "https://www.solidot.org/story?sid=86215",
+"summary": "伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。伊拉克也于 12 月 9 日禁售了 GTA 6，理由是含有有悖公共道德的内容。约旦也计划以保护儿童的名义禁售 GTA 6。这不是伊朗第一次禁止游戏。 2011 年伊朗禁售了《战地 3》，因为游戏的一个战斗场景发生在德黑兰。GTA 6 于 11 月 19 日发售，首日销售额就高达 38 亿美元，创下历史纪录，为史上收入最高的娱乐产品发布。伊朗的…",
+"published": 1797774928.0
+},
+{
+"source": "The Verge",
+"title": "The US is supercharging car dependency",
+"link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+"summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in …",
+"published": 1797771600.0
+},
+{
+"source": "Solidot",
+"title": "大部分 985 高校研究生新生人数超过本科",
+"link": "https://www.solidot.org/story?sid=86214",
+"summary": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人，研本比约 2.11 比 1；南京大学和北京航空航天大学的研究生新生人数，也分别是本科新生的约 2.16 倍和 2.32 倍。本研倒挂并非 2026 年特有的现象，但今年的不同之处在于：倒挂走出了研究型大学的小圈子，蔓延到了本科招生万人规模…",
+"published": 1797769458.0
+},
+{
+"source": "The Verge",
+"title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+"summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achiev…",
+"published": 1797767955.0
+},
+{
+"source": "爱范儿",
+"title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+"link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "数学进入了一个新纪元。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797736268.0
+},
 {
 "source": "36氪",
 "title": "机构：中国AI核心产业规模将达2.1万亿元",
@@ -65,6 +319,29 @@
 "link": "https://36kr.com/newsflashes/4119826550001920?f=rss",
 "summary": "36氪获悉，据灯塔专业版发布的实时数据，截至12月20日0时0分，影片《复仇者联盟5》票房突破7亿。​​​",
 "published": 1797726257.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+"link": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+"summary": "OpenAI Group PBC is reportedly having a much tougher time with lenders as it seeks further capital to fuel its ambitious artificial intelligence infrastructure bailout, with credit providers asking for stronger protections to front up any m…",
+"published": 1797809111.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling",
+"link": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+"summary": "The U.S. Senate passed a package of artificial intelligence chip export control bills by unanimous consent early today, sending the legislation to the House after weeks of hearings on the smuggling of Nvidia Corp. chips to China. Introduced…",
+"published": 1797805868.0
+},
+{
+"source": "SiliconANGLE",
+"title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
+"link": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/",
+"summary": "A rumor said artificial intelligence cracked RSA encryption. It didn’t. What took the dent was the replacement, and the dent was reported to one government first. Meanwhile, every lock on the internet gets changed this decade, and most buye…",
+"published": 1797789098.0
 }
 ]
 }

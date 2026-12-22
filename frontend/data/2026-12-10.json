@@ -1,6 +1,6 @@
 {
 "date": "2026-12-10",
-"total": 144,
+"total": 145,
 "categories": {
 "AI": [
 {
@@ -303,6 +303,13 @@
 "link": "https://www.qbitai.com/2026/12/516244.html",
 "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
 "published": 1796875001.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Firmware Vulnerability Research With Codex",
+"link": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+"summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+"published": 1796860800.0
 }
 ],
 "科技": [

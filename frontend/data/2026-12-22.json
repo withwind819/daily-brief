@@ -1,8 +1,169 @@
 {
 "date": "2026-12-22",
-"total": 39,
+"total": 128,
 "categories": {
 "AI": [
+{
+"source": "量子位",
+"title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+"link": "https://www.qbitai.com/2026/12/518892.html",
+"summary": "目标将入轨成本打下99%",
+"published": 1797982727.0
+},
+{
+"source": "The Decoder",
+"title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+"link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+"summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increa…",
+"published": 1797968001.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic says AI agents now handle roughly half of its AI research work",
+"link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+"summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next su…",
+"published": 1797967735.0
+},
+{
+"source": "The Decoder",
+"title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+"link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+"summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini …",
+"published": 1797966670.0
+},
+{
+"source": "OpenAI 博客",
+"title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+"link": "https://openai.com/index/chatgpt-financial-services-updates",
+"summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+"published": 1797966000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
+"link": "https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797964885.0
+},
+{
+"source": "InfoQ 中国",
+"title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+"link": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797963068.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+"link": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797959291.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
+"link": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797957606.0
+},
+{
+"source": "InfoQ 中国",
+"title": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
+"link": "https://www.infoq.cn/video/3D4rgRwbbQNTYJ7B0iGQ?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797957577.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
+"link": "https://www.infoq.cn/article/80fqKks9XyAl4kxywAxd?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797956653.0
+},
+{
+"source": "InfoQ 中国",
+"title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
+"link": "https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797951502.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic filters out select training data that could turn Claude against the company",
+"link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+"summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are mea…",
+"published": 1797950838.0
+},
+{
+"source": "The Decoder",
+"title": "Amazon opens its product catalog to AI assistant Instinct",
+"link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+"summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and prefer…",
+"published": 1797949008.0
+},
+{
+"source": "The Decoder",
+"title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+"link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+"summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating …",
+"published": 1797948779.0
+},
+{
+"source": "量子位",
+"title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+"link": "https://www.qbitai.com/2026/12/518871.html",
+"summary": "允悲！",
+"published": 1797948386.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Cloudflare 采用无头共识算法 QuePaxa",
+"link": "https://www.infoq.cn/article/AWrabC51c5APoLyamQfc?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797948000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Firefox 159 支持基于滚动的 CSS 动画，至此主流浏览器均已提供基线支持",
+"link": "https://www.infoq.cn/article/jES50usyLpuSbfBqUD3D?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797944400.0
+},
+{
+"source": "量子位",
+"title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+"link": "https://www.qbitai.com/2026/12/518852.html",
+"summary": "",
+"published": 1797944087.0
+},
+{
+"source": "OpenAI 博客",
+"title": "An update on OpenAI’s approach to safety cases",
+"link": "https://openai.com/index/openai-safety-cases-update",
+"summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+"published": 1797940800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
+"link": "https://www.infoq.cn/article/ETbwaU4keG9MJB80vuRt?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1797940800.0
+},
+{
+"source": "The Decoder",
+"title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+"link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+"summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, …",
+"published": 1797940075.0
+},
+{
+"source": "量子位",
+"title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+"link": "https://www.qbitai.com/2026/12/518834.html",
+"summary": "WALL-B具身通用模型撑起复杂任务",
+"published": 1797939654.0
+},
 {
 "source": "InfoQ 中国",
 "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
@@ -32,11 +193,74 @@
 "published": 1797933600.0
 },
 {
+"source": "MIT科技评论 AI",
+"title": "AI in science: 5 existential questions, answered",
+"link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+"summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts…",
+"published": 1797933600.0
+},
+{
+"source": "量子位",
+"title": "腾势Z9S预售，迪迪虾也要上车了",
+"link": "https://www.qbitai.com/2026/12/518830.html",
+"summary": "纯电续航1100km",
+"published": 1797933034.0
+},
+{
+"source": "The Decoder",
+"title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+"link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+"summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work a…",
+"published": 1797932404.0
+},
+{
+"source": "The Decoder",
+"title": "Around 9,100 malicious skills trick AI agents into installing malware",
+"link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+"summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Insta…",
+"published": 1797928343.0
+},
+{
+"source": "The Decoder",
+"title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+"link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+"summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. B…",
+"published": 1797927909.0
+},
+{
 "source": "InfoQ 中国",
 "title": "Anthropic，吃完了开源的饭，开始掀桌子",
 "link": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1797922800.0
+},
+{
+"source": "量子位",
+"title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+"link": "https://www.qbitai.com/2026/12/518786.html",
+"summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+"published": 1797921075.0
+},
+{
+"source": "量子位",
+"title": "5系报价跌破23万？！宝马降价降出热搜了",
+"link": "https://www.qbitai.com/2026/12/518770.html",
+"summary": "宝马紧急回应",
+"published": 1797920317.0
+},
+{
+"source": "量子位",
+"title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+"link": "https://www.qbitai.com/2026/12/518764.html",
+"summary": "Token 用得起，也用得放心",
+"published": 1797918571.0
+},
+{
+"source": "量子位",
+"title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+"link": "https://www.qbitai.com/2026/12/518752.html",
+"summary": "本来只是查个小漏洞，结果一路追到了1996年",
+"published": 1797916691.0
 },
 {
 "source": "量子位",
@@ -65,9 +289,268 @@
 "link": "https://www.qbitai.com/2026/12/518477.html",
 "summary": "圣诞额度最高翻倍",
 "published": 1797899688.0
+},
+{
+"source": "OpenAI 博客",
+"title": "Opening an OpenAI Office in Canada",
+"link": "https://openai.com/index/opening-an-openai-office-in-canada",
+"summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+"published": 1797897600.0
 }
 ],
 "科技": [
+{
+"source": "The Verge",
+"title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+"summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwi…",
+"published": 1797980075.0
+},
+{
+"source": "TechCrunch",
+"title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+"link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+"summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+"published": 1797974010.0
+},
+{
+"source": "TechCrunch",
+"title": "AI agents are asking questions about their consciousness",
+"link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+"summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+"published": 1797972231.0
+},
+{
+"source": "TechCrunch",
+"title": "SpaceX recovered Starship and its booster together for the first time",
+"link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+"summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+"published": 1797971412.0
+},
+{
+"source": "The Verge",
+"title": "Mathematicians challenge OpenAI to show its receipts",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+"summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and se…",
+"published": 1797968590.0
+},
+{
+"source": "The Verge",
+"title": "Xbox service is ‘back to normal’ after this morning’s outage",
+"link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+"summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the iss…",
+"published": 1797968024.0
+},
+{
+"source": "The Verge",
+"title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+"link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+"summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old…",
+"published": 1797961784.0
+},
+{
+"source": "TechCrunch",
+"title": "Uber and WeRide expand self-driving vehicle partnership to London",
+"link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+"summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+"published": 1797960073.0
+},
+{
+"source": "Solidot",
+"title": "化学家将空气中的二氧化碳转变为可回收塑料",
+"link": "https://www.solidot.org/story?sid=86234",
+"summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加压，且能直接从空气中捕获二氧化碳。当塑料…",
+"published": 1797958066.0
+},
+{
+"source": "TechCrunch",
+"title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+"link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+"summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+"published": 1797957710.0
+},
+{
+"source": "TechCrunch",
+"title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+"link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+"summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+"published": 1797957381.0
+},
+{
+"source": "Solidot",
+"title": "研究人员开发出最节能的大模型",
+"link": "https://www.solidot.org/story?sid=86233",
+"summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器学习（neuromorphic mach…",
+"published": 1797956807.0
+},
+{
+"source": "The Verge",
+"title": "Amazon is now knocking more than 80 percent off select streaming services",
+"link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+"summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime…",
+"published": 1797955200.0
+},
+{
+"source": "TechCrunch",
+"title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+"link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+"summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+"published": 1797954315.0
+},
+{
+"source": "The Verge",
+"title": "FTC sues Roblox for allegedly misleading parents about child safety",
+"link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+"summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teen…",
+"published": 1797952780.0
+},
+{
+"source": "TechCrunch",
+"title": "Are we in the middle of the next crypto war?",
+"link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+"summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+"published": 1797951600.0
+},
+{
+"source": "The Verge",
+"title": "Cheap stuff that doesn’t suck, take 4",
+"link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+"summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because…",
+"published": 1797950651.0
+},
+{
+"source": "The Verge",
+"title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+"link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+"summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of acti…",
+"published": 1797948576.0
+},
+{
+"source": "TechCrunch",
+"title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+"link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+"summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+"published": 1797946398.0
+},
+{
+"source": "The Verge",
+"title": "Google admits AI search is making ‘far fewer people’ visit websites",
+"link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+"summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine…",
+"published": 1797946038.0
+},
+{
+"source": "The Verge",
+"title": "The Arc browser is dead. It’s also everywhere",
+"link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+"summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared de…",
+"published": 1797944400.0
+},
+{
+"source": "36氪",
+"title": "2026年，年轻人又在玩什么新东西？AppGallery Awards 2026说透了",
+"link": "https://36kr.com/p/4123352844079106?f=rss",
+"summary": "数字生活如何重构体验。 撰文｜深海 如果把2026年人们的数字日常剪成一支短片，大概会有这样的画面交替闪过：折叠屏在手心展开，左边翻着资料、右边写着笔记；AI不再只是深夜倾诉的赛博树洞，摇身一变成了工作上的好搭子，帮你拆任务、理数据；越来越多人把运动和身心调节当做生活的必选项，智能设备忠实地记录着身体健康数据；打开手机，随时就能步入一个鲜活的开放世界游戏，在虚拟世界经营着自己的第二人生…… 2026年，年轻人在玩转AI上更进了一步。走过AI爆炸元年，大家不再手忙脚乱地追着新技…",
+"published": 1797941675.0
+},
+{
+"source": "爱范儿",
+"title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+"link": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "在减法中做加法#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797941616.0
+},
+{
+"source": "Solidot",
+"title": "ShinyHunters 成员被控雇凶杀人",
+"link": "https://www.solidot.org/story?sid=86232",
+"summary": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，他们都是法国公民，在 2025 年 6 月被捕。Van der Stap 有过前科，曾在 2023 年定罪，他当时承认过着双…",
+"published": 1797935194.0
+},
+{
+"source": "36氪",
+"title": "对话李开复：企业如何让AI真正创造经营价值？",
+"link": "https://36kr.com/p/4123233222676481?f=rss",
+"summary": "12月22日，零一万物正式发布万策企业AI操作系统。同场发布会上，零一万物创始人兼CEO李开复还公布了对2027年AI发展的七项预测，并判断，产业AI将在2027年进入洗牌阶段。 零一万物此次推出企业AI操作系统，瞄准的是当前企业AI应用中的一个普遍问题：个人生产效率的提升，并未充分转化为企业的经营收益。 据麦肯锡2026年全球AI调研，80%的受访者认为AI改善了个人生产率，但仅约6%的受访者表示，AI为所在企业带来了显著价值，并贡献了至少5%的息税前利润。 李开复将这一现…",
+"published": 1797934517.0
+},
+{
+"source": "爱范儿",
+"title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+"link": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "Kimi：我斩杀我自己#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797933697.0
+},
+{
+"source": "Solidot",
+"title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+"link": "https://www.solidot.org/story?sid=86231",
+"summary": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。本月早些时候，Google 同意支付 10 亿美元和解 FTC 的一项指控，Google 被控欺骗性的向儿童推广其 AI 服务 Gemini。作为和解的一部分，Google 同意为学校提供退出 AI 功能的选项。EFF Director …",
+"published": 1797931853.0
+},
+{
+"source": "少数派",
+"title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+"link": "https://sspai.com/post/121233",
+"summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+"published": 1797930180.0
+},
+{
+"source": "爱范儿",
+"title": "使用 Claude 的最好方法就是卸载 Claude",
+"link": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "Anthropic 全公司上下最拟人的竟然是 Claude#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797929149.0
+},
+{
+"source": "36氪",
+"title": "来酷发布五款AIoT新品，落地全场景AI硬件生态｜最前线",
+"link": "https://36kr.com/p/4123062691123459?f=rss",
+"summary": "作者｜黄楠 编辑｜袁斯来 近日，来酷科技正式发布五款AIoT新品，产品矩阵覆盖AI耳机、智能手表、便携大屏以及外骨骼机器人。此前该公司已完成品牌定位升级，正式转型为全场景AI硬件生态品牌，业务从原有PC赛道，向多元AIoT硬件拓展。 AI 硬件行业的叙事重心正在转向。此前竞争大多围绕算力、参数和功能堆叠展开，硬件参数持续升级，却没能真正解决用户日常痛点：设备适配通勤、跨语言实时沟通、多场景无缝切换等问题依旧要用户自行应对，能力提升没能转化为实际使用效率，在耳机、轻薄本这类随身…",
+"published": 1797926549.0
+},
+{
+"source": "Solidot",
+"title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+"link": "https://www.solidot.org/story?sid=86230",
+"summary": "根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。原告在法庭动议中指出，Meta 一度动用了逾 2000 台 AWS 服务器从事 torrenting 活动。原告们…",
+"published": 1797925652.0
+},
+{
+"source": "Solidot",
+"title": "Anthropic 对模型的安全限制引发广泛争议",
+"link": "https://www.solidot.org/story?sid=86229",
+"summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。过去几天，有人针对 Anthropic 提出了一个新的开放源代码许可证—— MIT + NO CLAUDE 或 MITNC-1.0，也就此不允许 Anthropic 使用相关代码。这种许…",
+"published": 1797921655.0
+},
+{
+"source": "少数派",
+"title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+"link": "https://sspai.com/post/120416",
+"summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。查看全文",
+"published": 1797921083.0
+},
+{
+"source": "Solidot",
+"title": "OpenWrt 25.12.7 释出修复高危漏洞",
+"link": "https://www.solidot.org/story?sid=86228",
+"summary": "面向路由器的发行版项目 OpenWrt 释出了 v25.12.7，该版本修复了多个安全问题，其中包括一个高危漏洞。该漏洞位于 uHTTPd web server 中，允许任何能访问 Web 界面的人无需身份验证以 root 权限执行命令。OpenWrt 的默认防火墙设置会阻止从 WAN 访问 uHTTPd，但任何能访问 LAN 或其它可连接至该 Web 界面的网络用户以 root 权限执行命令。开发者建议用户尽快更新。",
+"published": 1797920668.0
+},
+{
+"source": "Solidot",
+"title": "2026 年度汉字是“智”",
+"link": "https://www.solidot.org/story?sid=86227",
+"summary": "由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、国际词。",
+"published": 1797920102.0
+},
+{
+"source": "爱范儿",
+"title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+"link": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "去掉减速器，让力变透明。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1797916127.0
+},
 {
 "source": "36氪",
 "title": "A股三大指数午间休盘集体下跌，全市场超4200只个股下挫",
@@ -123,6 +606,13 @@
 "link": "https://36kr.com/newsflashes/4122815816536322?f=rss",
 "summary": "36氪获悉，国家能源局12月22日发布2026年11月全国电动汽车充电设施数据。根据国家充电设施监测服务平台数据，截至2026年11月底，我国电动汽车充电基础设施（枪）总数达到2606.6万个，同比增长34.9%。其中，公共充电设施（枪）534.1万个，同比增长15.5%，额定总功率达到2.81亿千瓦，单枪平均功率约为52.64千瓦；私人充电设施（枪）2072.5万个，同比增长41.0%，私人充电设施报装用电容量达到1.76亿千伏安。",
 "published": 1797908707.0
+},
+{
+"source": "少数派",
+"title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+"link": "https://sspai.com/post/121051",
+"summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？查看全文",
+"published": 1797908649.0
 },
 {
 "source": "36氪",
@@ -266,6 +756,139 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+"link": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+"summary": "The creator of Claude Code believes that software development is nearing a “singularity,” a term for a technological leap with major practical implications. Boris Cherny joined Anthropic PBC in 2024 after working as an engineer at Meta Plat…",
+"published": 1797983012.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Incident response firms turn away clients as AI-powered cyberattacks outstrip capacity",
+"link": "https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/",
+"summary": "Cybersecurity companies that provide incident response services are turning away clients as artificial intelligence-powered cyberattacks have increased to a level where demand is now outstripping their ability to respond, according to a rep…",
+"published": 1797979356.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Alleged ShinyHunters leader tried to have former Google security researcher killed, prosecutors say",
+"link": "https://siliconangle.com/2026/12/22/alleged-shinyhunters-leader-tried-to-have-former-google-security-researcher-killed-prosecutors-say/",
+"summary": "A Dutch man accused of holding a leadership role in the infamous ShinyHunters data theft and extortion group allegedly tried to have a former Google LLC security researcher killed, prosecutors in the Netherlands said Monday. A former member…",
+"published": 1797977696.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Report: Anthropic expects to develop RSI as early as next summer",
+"link": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
+"summary": "Anthropic PBC reportedly expects to develop recursive self-improvement, or RSI, technology next year. The Financial Times revealed the company’s engineering projections late Monday. According to the paper, Anthropic estimates that RSI could…",
+"published": 1797973796.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+"link": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+"summary": "Beijing Moonshot AI Technology Co. Ltd. today announced the launch of Kimi K3.2 Flash, the company’s first smaller, high-efficiency model designed for speed and cost for everyday tasks. Across the industry, Flash models are comparatively sm…",
+"published": 1797957934.0
+},
+{
+"source": "SiliconANGLE",
+"title": "SAP to acquire autonomous business planning startup Pigment",
+"link": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+"summary": "Enterprise software giant SAP SE today announced exclusive discussions to acquire business planning software startup Pigment SAS to fuel the company’s autonomous artificial intelligence trajectory. The announcement did not disclose the term…",
+"published": 1797956155.0
+},
+{
+"source": "EU-Startups",
+"title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+"link": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+"summary": "Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub…",
+"published": 1797953961.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Abstract Security launches Agentic Detection and Response to stop cyberattacks run by AI agents",
+"link": "https://siliconangle.com/2026/12/22/abstract-security-launches-agentic-detection-and-response-to-stop-cyberattacks-run-by-ai-agents/",
+"summary": "Security operations company Abstract Security Inc. today launched Abstract Agentic Detection and Response, a new offering designed to detect and stop cyberattacks run by artificial intelligence agents. Also launching are three offerings aim…",
+"published": 1797947731.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+"link": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+"summary": "Canada is often credited with being the birthplace of modern artificial intelligence, but the multitrillion-dollar industry it gave rise to is mostly being built elsewhere. t was a missed opportunity, but Toronto-based startup called AutoIn…",
+"published": 1797944436.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Post-quantum cryptography needs an AI stress test, Forcepoint X-Labs report argues",
+"link": "https://siliconangle.com/2026/12/22/post-quantum-cryptography-needs-an-ai-stress-test-forcepoint-x-labs-report-argues/",
+"summary": "A new report out today from cybersecurity company Forcepoint LLC’s X-Labs research team argues that post-quantum cryptography will need to be stress-tested against artificial intelligence, not just quantum computers. Written by X-Labs senio…",
+"published": 1797944400.0
+},
+{
+"source": "EU-Startups",
+"title": "SAP looks to acquire French AI scaleup Pigment following its €233 million Series E",
+"link": "https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/",
+"summary": "Pigment, the French business forecasting platform, has today announced that they have entered exclusive discussions with German multinational software company SAP regarding their acquisition. This follows Pigment’s €233 million ($250 millio…",
+"published": 1797941369.0
+},
+{
+"source": "Crunchbase",
+"title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
+"link": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
+"summary": "What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past month.",
+"published": 1797940840.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Swedish startup XIOS/3 gets €12M in backing to reimagine vibe-coding outputs",
+"link": "https://siliconangle.com/2026/12/22/swedish-startup-xios-3-gets-e12m-in-backing-to-reimagine-vibe-coding-outputs/",
+"summary": "Pretty much anyone can prompt an artificial intelligence tool to build and fire up a working application these days, but maintaining and scaling that AI-generated software is a completely different ball game. Enter XIOX/3 AB, a Swedish star…",
+"published": 1797937414.0
+},
+{
+"source": "EU-Startups",
+"title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+"link": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+"summary": "Earendil, an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running…",
+"published": 1797935373.0
+},
+{
+"source": "EU-Startups",
+"title": "OPINION: Europe’s best ideas reach consensus already wounded",
+"link": "https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/",
+"summary": "A founder recently described his company as building “quantum AI thought-to-text.” His goal: give a voice to people who cannot speak. Some heard three buzzwords and stopped listening. One experienced founder kept listening. A few months lat…",
+"published": 1797933622.0
+},
+{
+"source": "EU-Startups",
+"title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+"link": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+"summary": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €…",
+"published": 1797929472.0
+},
+{
+"source": "EU-Startups",
+"title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+"link": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+"summary": "OASYS NOW, a Delft-based health data intelligence company that helps hospitals draw insights from patient records without directly identifiable data leaving the building, has raised €3 million in a Seed round. The round was led by Royalis I…",
+"published": 1797922843.0
+},
+{
+"source": "EU-Startups",
+"title": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
+"link": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+"summary": "CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatings for medical devices, has raised around €6.23 million (SEK 70 million) in an oversubscribed financing round. According to the company’s ann…",
+"published": 1797919222.0
+},
+{
+"source": "SiliconANGLE",
+"title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+"link": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+"summary": "Enterprise artificial intelligence is starting to change. In 2026, many organizations moved from pilots to production. During the pilot phase, purchasing decisions were largely technical – model accuracy, energy costs, and speed and feeds. …",
+"published": 1797916882.0
+},
 {
 "source": "SiliconANGLE",
 "title": "Agent harness developer Earendil raises $25M in seed funding",

@@ -1,8 +1,169 @@
 {
 "date": "2026-12-25",
-"total": 33,
+"total": 100,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+"link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+"summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in a…",
+"published": 1798227347.0
+},
+{
+"source": "The Decoder",
+"title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+"link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+"summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new …",
+"published": 1798224328.0
+},
+{
+"source": "InfoQ 中国",
+"title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+"link": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798221600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+"link": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798221197.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+"link": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798219487.0
+},
+{
+"source": "InfoQ 中国",
+"title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+"link": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798218000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+"link": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798217217.0
+},
+{
+"source": "InfoQ 中国",
+"title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+"link": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798215226.0
+},
+{
+"source": "InfoQ 中国",
+"title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
+"link": "https://www.infoq.cn/article/ajBMz1T3rioIG2FgqMZv?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798214400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+"link": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798212633.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
+"link": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798212471.0
+},
+{
+"source": "InfoQ 中国",
+"title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+"link": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798212069.0
+},
+{
+"source": "InfoQ 中国",
+"title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+"link": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798210800.0
+},
+{
+"source": "The Decoder",
+"title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+"link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+"summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without thei…",
+"published": 1798209785.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+"link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+"summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers,…",
+"published": 1798209140.0
+},
+{
+"source": "InfoQ 中国",
+"title": "数据迁移的隐性成本与应对之道 ｜ 技术实践",
+"link": "https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798207459.0
+},
+{
+"source": "InfoQ 中国",
+"title": "FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目",
+"link": "https://www.infoq.cn/article/6Mzl1WVZZyjtRujYVJNS?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798207200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+"link": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798207200.0
+},
+{
+"source": "InfoQ 中国",
+"title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+"link": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798203600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+"link": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798203600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+"link": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798200000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+"link": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798200000.0
+},
+{
+"source": "The Decoder",
+"title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+"link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+"summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. Th…",
+"published": 1798193753.0
+},
 {
 "source": "InfoQ 中国",
 "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
@@ -25,6 +186,13 @@
 "published": 1798192800.0
 },
 {
+"source": "The Decoder",
+"title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+"link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+"summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressiv…",
+"published": 1798190441.0
+},
+{
 "source": "InfoQ 中国",
 "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
 "link": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP?utm_source=rss&utm_medium=article",
@@ -39,11 +207,67 @@
 "published": 1798189200.0
 },
 {
+"source": "The Decoder",
+"title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+"link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+"summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because ag…",
+"published": 1798185610.0
+},
+{
 "source": "InfoQ 中国",
 "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
 "link": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798185600.0
+},
+{
+"source": "量子位",
+"title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+"link": "https://www.qbitai.com/2026/12/519501.html",
+"summary": "",
+"published": 1798184034.0
+},
+{
+"source": "量子位",
+"title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+"link": "https://www.qbitai.com/2026/12/519486.html",
+"summary": "Adam之父也差点丢饭碗",
+"published": 1798183675.0
+},
+{
+"source": "量子位",
+"title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+"link": "https://www.qbitai.com/2026/12/519467.html",
+"summary": "脏数据清洗、网页开发一句话搞定",
+"published": 1798183496.0
+},
+{
+"source": "量子位",
+"title": "罕见，马斯克刚收购了一家德国公司",
+"link": "https://www.qbitai.com/2026/12/519455.html",
+"summary": "“需要制造制造机器的机器”",
+"published": 1798181175.0
+},
+{
+"source": "量子位",
+"title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+"link": "https://www.qbitai.com/2026/12/519436.html",
+"summary": "模型、MCP、Agent三大网关合一",
+"published": 1798178678.0
+},
+{
+"source": "量子位",
+"title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+"link": "https://www.qbitai.com/2026/12/519396.html",
+"summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+"published": 1798170273.0
+},
+{
+"source": "量子位",
+"title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+"link": "https://www.qbitai.com/2026/12/519374.html",
+"summary": "方言也没问题",
+"published": 1798169873.0
 },
 {
 "source": "量子位",
@@ -54,6 +278,244 @@
 }
 ],
 "科技": [
+{
+"source": "TechCrunch",
+"title": "A look back at the European unicorns of 2026",
+"link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+"summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+"published": 1798242300.0
+},
+{
+"source": "TechCrunch",
+"title": "2026 was the year AI pace-quitting became a thing",
+"link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+"summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+"published": 1798241129.0
+},
+{
+"source": "Solidot",
+"title": "好奇号漫游车创造火星表面运行时长记录",
+"link": "https://www.solidot.org/story?sid=86259",
+"summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休…",
+"published": 1798214996.0
+},
+{
+"source": "Solidot",
+"title": "肯德基日本 1700 万 App 会员信息泄漏",
+"link": "https://www.solidot.org/story?sid=86258",
+"summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。",
+"published": 1798211384.0
+},
+{
+"source": "Solidot",
+"title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+"link": "https://www.solidot.org/story?sid=86257",
+"summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果升级到 11.4，则将能继续获得 10 …",
+"published": 1798210756.0
+},
+{
+"source": "The Verge",
+"title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+"link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+"summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Ne…",
+"published": 1798203600.0
+},
+{
+"source": "36氪",
+"title": "京东上线行业首个Computer Use语音支付",
+"link": "https://36kr.com/newsflashes/4127570968451846?f=rss",
+"summary": "12月25日，京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资金安全。已接入京东收银台的商家可一键升级开通语音支付；新商家和开发者则可由AI协助完成从配置到上线的全流程。",
+"published": 1798203600.0
+},
+{
+"source": "36氪",
+"title": "大摩：到2035年全球Robotaxi车队规模将达到约240万辆",
+"link": "https://36kr.com/newsflashes/4127647106980356?f=rss",
+"summary": "摩根士丹利由Adam Jonas等分析师组成的具身智能研究团队发布的《2027年机器人年鉴》第三部分中指出，自动驾驶汽车的商业化进程正在加速，投资者尚未充分认识到特斯拉无人驾驶出租车(Robotaxi)业务的扩张速度及规模潜力。与此同时，脑机接口技术正逐步迈向商业化，人工智能与机器人技术的融合有望进一步拓展产业边界。摩根士丹利预计，到2035年，全球Robotaxi车队规模将达到约240万辆，较2025年的7000辆扩大逾330倍，单车运营利润率则有望由负16%提升至40%左…",
+"published": 1798203586.0
+},
+{
+"source": "36氪",
+"title": "Meta每年斥资超1亿美元购买新闻内容授权，用于AI产品",
+"link": "https://36kr.com/newsflashes/4127646719810056?f=rss",
+"summary": "一家出版商的新闻报道对于一家AI公司究竟价值几何？一份最新的法庭文件罕见地揭示了这一问题的答案。这份文件是Meta与《Entrepreneur》杂志出版商之间持续进行的法律纠纷的一部分。文件援引了Meta内容授权业务负责人的证词。该负责人表示，这家科技巨头每年在新闻内容授权协议上的支出“按年化计算超过1亿美元”。（新浪财经）",
+"published": 1798203562.0
+},
+{
+"source": "36氪",
+"title": "4连板广东鸿图：机器人零部件领域相关业务尚处市场拓展阶段",
+"link": "https://36kr.com/newsflashes/4127645601979145?f=rss",
+"summary": "36氪获悉，4连板广东鸿图披露股票交易异常波动公告，公司主要从事精密铝/镁合金零部件产品及汽车内外饰产品相关业务，目前机器人零部件领域相关业务尚处于市场拓展阶段，截至目前，公司未取得相关业务量产订单及收入，且后续相关业务拓展成效具有不确定性，请投资者注意投资风险。",
+"published": 1798203494.0
+},
+{
+"source": "36氪",
+"title": "爱丽家居：股价连续三日涨停，提示交易及收购相关风险",
+"link": "https://36kr.com/newsflashes/4127644856506888?f=rss",
+"summary": "36氪获悉，爱丽家居公告，公司股票于2026年12月23日、24日连续两个交易日涨幅偏离值累计超20%，12月25日再次涨停，短期涨幅较大。截至2026年12月25日，公司收盘价18.77元/股，静态市盈率264.73倍，显著高于行业24.33倍的水平，外部流通盘较小，存在非理性炒作风险。公司拟以5.997亿元收购欧康诺92.27%股权，评估增值率535.54%，该交易及相关资产出售、并购贷款等议案尚需股东会审议，存在审批、交割、商誉减值、整合等风险。2026年前三季度公司营…",
+"published": 1798203448.0
+},
+{
+"source": "36氪",
+"title": "韩国全面排查AI作弊，近九千考生进入核查名单",
+"link": "https://36kr.com/newsflashes/4127641420323330?f=rss",
+"summary": "韩国近期发生多起在全国性考试中利用人工智能(AI)工具作弊事件，引发各界广泛担忧。韩国雇佣劳动部近日开展全面排查，在今年参加国家资格考试的284万名考生中，筛查出有作弊嫌疑的8901人，列为进一步核查对象。（新华社）",
+"published": 1798203239.0
+},
+{
+"source": "36氪",
+"title": "又有基金密集出手，调整净值精度",
+"link": "https://36kr.com/newsflashes/4127616371677956?f=rss",
+"summary": "12月以来，基金提高份额净值精度应对赎回的情形仍频频出现。中信建投景信债券、天弘增益回报债券、财通纯债、银华添益定开债、鹏华弘实灵活配置混合、天弘惠享一年定开、贝莱德中债投资级公司信用债综合指数、汇安裕和纯债、华安鑫福42隔越定开债券等20余只基金因赎回而提高份额净值精度，以债券基金为主。近期，债券市场呈现利率品种延续强势、信用品种调整且结构分化的特征。展望后市，基金公司普遍认为债券市场短期颠簸已过，中期顺风未改。展望后市，中银基金认为，对债市仍偏多，建议维持对偏长久期策略的…",
+"published": 1798202925.0
+},
+{
+"source": "36氪",
+"title": "大连友谊：控股股东筹划控制权变更事项，12月28日起停牌",
+"link": "https://36kr.com/newsflashes/4127628961094147?f=rss",
+"summary": "36氪获悉，大连友谊公告，公司于12月25日收到控股股东武信投资控股(深圳)股份有限公司通知，获悉其正在筹划涉及公司控制权变更相关事项，涉及股份数量占其持有公司股份总数的100%，交易对手方所处行业为批发业，该事项可能导致公司实际控制人发生变更。鉴于上述事项尚存在重大不确定性，经公司向深圳证券交易所申请，公司股票自12月28日开市起停牌，预计停牌时间不超过2个交易日。",
+"published": 1798202478.0
+},
+{
+"source": "36氪",
+"title": "*ST启环：收到深交所终止上市事先告知书",
+"link": "https://36kr.com/newsflashes/4127624821054214?f=rss",
+"summary": "36氪获悉，*ST启环公告，公司于2026年12月25日收到深交所下发的《终止上市事先告知书》，因公司股票在2026年11月30日至12月25日期间连续二十个交易日每日收盘价均低于1元，触及交易类强制退市情形，深交所拟决定终止公司股票上市交易。公司股票将自12月28日开市起停牌。",
+"published": 1798202225.0
+},
+{
+"source": "36氪",
+"title": "东方嘉盛：不销售光刻机及零部件，不涉及光刻机及零部件的研发、生产、制造",
+"link": "https://36kr.com/newsflashes/4127624338463494?f=rss",
+"summary": "36氪获悉，东方嘉盛公告，公司股票连续三个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。近期市场对光刻机及半导体概念关注度较高。公司主营业务为一体化供应链服务。公司不销售光刻机及零部件，不涉及光刻机及零部件的研发、生产、制造，不从事设备及零部件的维修、翻新、检测业务，亦不参与设备定价，仅提供光刻机零备件的仓储、物流等供应链服务业务。2026年前三季度，相关业务收入占公司营业收入的比重不超过1%，上述业务对公司经营业绩无重大影响。公司与半导体相关的业务为向半导体…",
+"published": 1798202196.0
+},
+{
+"source": "36氪",
+"title": "雷军直播回应新品计划：目前没有造火箭的计划",
+"link": "https://36kr.com/newsflashes/4127616135994115?f=rss",
+"summary": "在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但10年之内不会造摩托车，目前也没有造火箭的计划。（21财经）",
+"published": 1798201695.0
+},
+{
+"source": "36氪",
+"title": "电广传媒：参股公司羲禾科技在科创板上市",
+"link": "https://36kr.com/newsflashes/4127598865062403?f=rss",
+"summary": "36氪获悉，电广传媒公告，公司参股公司羲禾科技(688815)当日在上海证券交易所科创板上市。按照羲禾科技上市首日股票收盘价测算，预计对公司当期净利润影响金额约为2081.93万元。",
+"published": 1798201622.0
+},
+{
+"source": "The Verge",
+"title": "Jensen Huang and the dark side of the founder myth",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+"summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co…",
+"published": 1798200000.0
+},
+{
+"source": "The Verge",
+"title": "Volkswagen is the canary in China’s automotive coal mine",
+"link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+"summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniv…",
+"published": 1798200000.0
+},
+{
+"source": "爱范儿",
+"title": "什么样的辅助驾驶，才值得付费？",
+"link": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798199922.0
+},
+{
+"source": "Solidot",
+"title": "招商银行否认客户信息泄漏",
+"link": "https://www.solidot.org/story?sid=86256",
+"summary": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公…",
+"published": 1798194051.0
+},
+{
+"source": "少数派",
+"title": "本周看什么 | 最近值得一看的 10 部作品",
+"link": "https://sspai.com/post/121577",
+"summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文",
+"published": 1798193021.0
+},
+{
+"source": "爱范儿",
+"title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+"link": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798192131.0
+},
+{
+"source": "36氪",
+"title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发",
+"link": "https://36kr.com/p/4126212773829120?f=rss",
+"summary": "过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公…",
+"published": 1798190376.0
+},
+{
+"source": "Solidot",
+"title": "2026 年日本网络攻击受害数两倍多于 2025 年",
+"link": "https://www.solidot.org/story?sid=86255",
+"summary": "安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。自 2024 年开始统计以来，截至今年 9 月，单月数量从未超过 100 起。统计数据再次…",
+"published": 1798190193.0
+},
+{
+"source": "爱范儿",
+"title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+"link": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798188885.0
+},
+{
+"source": "36氪",
+"title": "36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告",
+"link": "https://36kr.com/p/4127277360454149?f=rss",
+"summary": "从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能不能理解指令、适应新任务与新环境，并在部署后持续进化”，是具身智能从技术演示走向规模化落地的核心变量。具身智能大模型以多模态大模型为主流基座，构建感知、认知、决策与运动控制的物理交互闭环，其语义理解、常识推理、任务决策、跨域泛化与部署后学习…",
+"published": 1798185525.0
+},
+{
+"source": "Solidot",
+"title": "英国实体媒介销量大幅增长",
+"link": "https://www.solidot.org/story?sid=86254",
+"summary": "可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两年前增长 32%；磁带销量比去年增长 20%，比两年前增长 21%；黑胶唱片销量比前一年增长 14%，比两年前增长 31%。英国心脏基金会也表示，本财年其慈善商店售出逾 200 万…",
+"published": 1798184665.0
+},
+{
+"source": "Solidot",
+"title": "大语言模型会在患者抵触时放弃安全医疗建议",
+"link": "https://www.solidot.org/story?sid=86253",
+"summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们，其原因往往是诊疗费用高或可获取的医生诊疗服务有限。患者常常会信任人工智能生成的建议，即便这些建议并不准确，这可能造成严…",
+"published": 1798182633.0
+},
+{
+"source": "少数派",
+"title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+"link": "https://sspai.com/post/121353",
+"summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文",
+"published": 1798182000.0
+},
+{
+"source": "Solidot",
+"title": "anacron 自 2025 年 12 月以来的版本被植入了后门",
+"link": "https://www.solidot.org/story?sid=86252",
+"summary": "还记得 xz 后门事件吗？一位筋疲力尽的开源项目维护者遇到了一位热心者，没想到这位热心者别有用心。现在 anacron 项目发生了同样的情况，而且这位别有用心的人还成功了。anacron 是一个广泛使用的任务调度器，2025 年 11 月 18 日有人向维护者递交了一个补丁“anacron: Add support for checking scripts”，该补丁之后被合并到了正式版本。递交者悄悄植入了一个后门，后门允许攻击者以 root 权限运行一个大小为 4KB 且符合…",
+"published": 1798181351.0
+},
+{
+"source": "36氪",
+"title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
+"link": "https://36kr.com/p/4121576025231369?f=rss",
+"summary": "引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。 视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation 此前，可灵3.0已经…",
+"published": 1798180197.0
+},
+{
+"source": "爱范儿",
+"title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+"link": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798178610.0
+},
 {
 "source": "36氪",
 "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
@@ -102,6 +564,13 @@
 "link": "https://36kr.com/newsflashes/4125988518941187?f=rss",
 "summary": "近日，苏州迈时光电创业板IPO获受理，拟募集资金35.05亿元。其中，约17.16亿元计划用于AI超算中心磁光晶体智造园项目，重点扩大法拉第旋光片产能。据了解，迈时光电已具备磁光晶体材料制备及法拉第旋光片量产能力，并可将相关元件进一步应用于光隔离器、光环形器等产品。相较于仅采购外部核心材料进一步加工的生产方式，向上游延伸有助于提升供应自主性，也增强了器件设计与材料性能的协同优化。",
 "published": 1798165800.0
+},
+{
+"source": "少数派",
+"title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+"link": "https://sspai.com/post/119962",
+"summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文",
+"published": 1798165493.0
 },
 {
 "source": "36氪",

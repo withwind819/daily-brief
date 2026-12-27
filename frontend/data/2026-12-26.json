@@ -1,8 +1,57 @@
 {
 "date": "2026-12-26",
-"total": 15,
+"total": 62,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+"link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+"summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. …",
+"published": 1798312236.0
+},
+{
+"source": "InfoQ 中国",
+"title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+"link": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798307683.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+"link": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798299751.0
+},
+{
+"source": "The Decoder",
+"title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+"link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+"summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from …",
+"published": 1798292184.0
+},
+{
+"source": "The Decoder",
+"title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+"link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+"summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields cl…",
+"published": 1798284770.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+"link": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798282800.0
+},
+{
+"source": "The Decoder",
+"title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+"link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+"summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voi…",
+"published": 1798280376.0
+},
 {
 "source": "InfoQ 中国",
 "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
@@ -16,6 +65,62 @@
 "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798279200.0
+},
+{
+"source": "The Decoder",
+"title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+"link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+"summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.",
+"published": 1798278523.0
+},
+{
+"source": "The Decoder",
+"title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+"link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+"summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He als…",
+"published": 1798277672.0
+},
+{
+"source": "The Decoder",
+"title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+"link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+"summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The D…",
+"published": 1798277653.0
+},
+{
+"source": "The Decoder",
+"title": "Researchers test AI agents on cloning popular open-source software without source code",
+"link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+"summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close…",
+"published": 1798272753.0
+},
+{
+"source": "The Decoder",
+"title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+"link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+"summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve …",
+"published": 1798272006.0
+},
+{
+"source": "量子位",
+"title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+"link": "https://www.qbitai.com/2026/12/519664.html",
+"summary": "从精准归因到能力演进",
+"published": 1798266711.0
+},
+{
+"source": "量子位",
+"title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+"link": "https://www.qbitai.com/2026/12/519644.html",
+"summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+"published": 1798266313.0
+},
+{
+"source": "量子位",
+"title": "千次才5元！DeepSeek开放图片搜索API",
+"link": "https://www.qbitai.com/2026/12/519626.html",
+"summary": "支持以文搜图、以图搜图及局部区域搜索。",
+"published": 1798265669.0
 },
 {
 "source": "量子位",
@@ -40,6 +145,216 @@
 }
 ],
 "科技": [
+{
+"source": "TechCrunch",
+"title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+"link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+"summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+"published": 1798320632.0
+},
+{
+"source": "TechCrunch",
+"title": "It’s a tough time for influencers",
+"link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+"summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+"published": 1798318598.0
+},
+{
+"source": "TechCrunch",
+"title": "Study finds AI chatbots abandon safe medical advice when users push back",
+"link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+"summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+"published": 1798309512.0
+},
+{
+"source": "TechCrunch",
+"title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+"link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+"published": 1798300800.0
+},
+{
+"source": "TechCrunch",
+"title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+"link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+"published": 1798297200.0
+},
+{
+"source": "Solidot",
+"title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+"link": "https://www.solidot.org/story?sid=86264",
+"summary": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各界都能免费使用，一生致力于汉字与电脑科技…",
+"published": 1798292515.0
+},
+{
+"source": "Solidot",
+"title": "科学家发现幽门螺杆菌天然抗体",
+"link": "https://www.solidot.org/story?sid=86263",
+"summary": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特定…",
+"published": 1798290101.0
+},
+{
+"source": "The Verge",
+"title": "One company says Congress just gave it a green light for deep-sea mining",
+"link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+"summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump ad…",
+"published": 1798290000.0
+},
+{
+"source": "The Verge",
+"title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+"link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+"summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I…",
+"published": 1798286400.0
+},
+{
+"source": "36氪",
+"title": "科氪 | 海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级，主打动态真彩",
+"link": "https://36kr.com/p/4128989116311297?f=rss",
+"summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起。 官方图片 从E8N、E8Q到E8S，海信E8系列连续三代引领影游体验升级，持续收获市场满分好评。来到E8系列的第十年，海信再次向自己发起挑战。这一次，海信原生真彩RGB-Mini LED迎来全面进化，玲珑真彩背光2…",
+"published": 1798285534.0
+},
+{
+"source": "36氪",
+"title": "科氪 | 华为nova阔直板释放阔屏新体验，四大场景重新定义手机使用方式",
+"link": "https://36kr.com/p/4128986043196933?f=rss",
+"summary": "12月25日，华为终端围绕华为阔家族新成员nova 17 View发布了一组「阔」字创意海报，将手机融入文字设计，通过阅读、追剧、办公、游戏四大场景，直观呈现阔直板的产品价值。一个简单的“阔”字，既是对产品形态的概括，也传递出华为对于手机使用体验的另一种思考：屏幕不仅要大，更要让日常使用变得舒展自在。 官方图片 对于习惯使用手机阅读的用户而言，屏幕比例带来的体验差异十分直观。无论是品读长篇小说、浏览新闻资讯，或是翻看漫画、查阅学习资料，屏幕承载的信息越丰富，阅读的过程便越连贯…",
+"published": 1798285314.0
+},
+{
+"source": "36氪",
+"title": "年产6万片晶圆，星钥光子8英寸硅光量产线通线",
+"link": "https://36kr.com/newsflashes/4128784037521152?f=rss",
+"summary": "12月26日，太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线在江苏苏州通线，填补了国内高端硅光集成制造量产缺口，有望突破传统电互连的带宽瓶颈，支撑更大规模、更低功耗的算力调度，为光子产业实现自主可控提供关键支撑。一期规划年产能6万片晶圆。（央视新闻）",
+"published": 1798281202.0
+},
+{
+"source": "36氪",
+"title": "我国锂电池储能柜首次实现铁路运输",
+"link": "https://36kr.com/newsflashes/4128782024861449?f=rss",
+"summary": "12月26日上午，一列搭载两台锂电池储能柜的列车从重庆长寿区渝巴铁路专用线驶往厦门，再换装海轮发往中东地区，这是锂电池储能柜首次在我国实现铁路运输。（央视新闻）",
+"published": 1798280106.0
+},
+{
+"source": "36氪",
+"title": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发",
+"link": "https://36kr.com/p/4125824482087425?f=rss",
+"summary": "作��｜黄楠 编辑｜袁斯来 硬氪获悉，水域具身智能公司「海舶无人船」近日宣布完成数千万元A+轮融资，本轮由泥藕资本所管理的池州兴池创业投资基金领投。资金将主要用于核心技术研发，提升无人船开放水域自主能力，完善水域数据闭环与物理 AI 仿真平台，迭代船端算力与控制系统；同时升级海洋产品线、夯实产业化能力，加速市场拓展。 海舶成立于2019年，是国家级专精特新“小巨人”企业、北京市专精特新中小企业、国家高新技术企业。公司以智能无人船为核心载体，长期聚焦具身智能与物理AI在水域场景…",
+"published": 1798279230.0
+},
+{
+"source": "36氪",
+"title": "中信证券：2027年餐饮行业竞争格局将逐步改善 部分龙头盈利有望率先修复",
+"link": "https://36kr.com/newsflashes/4128765190285061?f=rss",
+"summary": "展望2027年，中信证券认为餐饮行业供给边际出清、竞争格局逐步改善，需求端虽仍有不确定性，但部分龙头凭借品类扩张、经营提效及市场份额提升，有望率先实现盈利修复。成本方面，预计原材料价格波动影响整体可控，若温和通胀伴随需求回暖，板块有望迎来盈利及估值双重修复。政策方面，服务消费有望成为扩内需的重要抓手，餐饮板块具备较强受益弹性。但考虑到内需修复的节奏仍有不确定性，中信证券建议自下而上精选个股，以业绩确定性与股东回报为先，兼顾盈利增长与预期差的标的。（人民财讯）",
+"published": 1798279123.0
+},
+{
+"source": "Solidot",
+"title": "孟加拉国麻疹疫情致 1468 人死亡",
+"link": "https://www.solidot.org/story?sid=86261",
+"summary": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据《…",
+"published": 1798278456.0
+},
+{
+"source": "36氪",
+"title": "2026贺岁档总票房破16亿",
+"link": "https://36kr.com/newsflashes/4128759041910533?f=rss",
+"summary": "据灯塔专业版，截至12月26日，2026年贺岁档（11月27日—12月31日）档期总票房（含预售）突破16亿，《复仇者联盟5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三。",
+"published": 1798277622.0
+},
+{
+"source": "36氪",
+"title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
+"link": "https://36kr.com/newsflashes/4128842112280071?f=rss",
+"summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。该产品以华熙生物自主研发的L-麦角硫因为核心，复配透明质酸钠、鱼胶原三肽、弹性蛋白肽等七种成分。2025年3月，华熙生物与中国计量科学研究院共同研制的L-麦角硫因纯度标准物质获国家二级标准物质。 2026年11月23日，国家卫生健康委正式批准L-麦角硫因为新食品原料。11月24日，华熙生物取得国内首张L-麦角硫因食品生产许可证。从新食品原料获批到自主研发的终端食品正式上市，华熙…",
+"published": 1798276523.0
+},
+{
+"source": "36氪",
+"title": "我国日均词元调用量超1200万亿",
+"link": "https://36kr.com/newsflashes/4128757740136200?f=rss",
+"summary": "从国家数据局获悉，截至2026年11月底，我国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。（新华网）",
+"published": 1798276066.0
+},
+{
+"source": "36氪",
+"title": "2026年我国人形机器人出货量占全球九成以上",
+"link": "https://36kr.com/newsflashes/4128752051955461?f=rss",
+"summary": "从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。中国电子信息产业发展研究院发布的《2027年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026年上半年，我国人形机器人整机产品已突破了400款，产量超过4万台，预计全年产量将突破10万台。伺服电机、精密减速器、传感器等具身智能关键零部件加速国产化。产品出口方面，今年前9个月，智能仿生机器人出口近1.7万台，价值14.17亿元。专家指出，2027年随着…",
+"published": 1798274411.0
+},
+{
+"source": "36氪",
+"title": "娃哈哈集团发布通知：下沙基地将于12月28日复工复产",
+"link": "https://36kr.com/newsflashes/4128748527363842?f=rss",
+"summary": "12月26日消息，杭州娃哈哈集团有限公司、杭州娃哈哈饮料有限公司等五家公司联合发布《关于下沙基地复工复产及员工返岗的通知》。通知要求，下沙基地全体员工须于2026年12月28日（星期一）到原工作地点、原岗位返岗上班。复工早班前将开展食品安全与合规条件核查，并组织不少于30分钟的安全教育。 (界面新闻)",
+"published": 1798272803.0
+},
+{
+"source": "36氪",
+"title": "中国黄金协会与三亚市政府签署战略合作协议",
+"link": "https://36kr.com/newsflashes/4128593162020609?f=rss",
+"summary": "近日，三亚市黄金产业发展研讨会举行。会上，中国黄金协会与三亚市政府签署战略合作协议，双方将围绕产业交流、行业组织建设、招商引资、政策研究及人才培养引进等领域深化合作，推动行业资源与自贸港政策优势有效衔接，为会员企业搭建高水平对外开放发展平台，助力三亚黄金珠宝产业高质量发展和国际旅游消费中心建设。（财联社）",
+"published": 1798271330.0
+},
+{
+"source": "36氪",
+"title": "华为云通过国家首批智算云服务安全评估试点",
+"link": "https://36kr.com/newsflashes/4128590234215945?f=rss",
+"summary": "据华为云消息，近日，由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开，华为云试点通过首批智算云服务安全评估。",
+"published": 1798269689.0
+},
+{
+"source": "36氪",
+"title": "厄尔尼诺冲击可可产量 南非巧克力制造商承压",
+"link": "https://36kr.com/newsflashes/4128586577651201?f=rss",
+"summary": "近日，世界气象组织发布报告称，当前强厄尔尼诺现象预计将持续至2027年第一季度，非洲多国面临强降雨、洪涝和干旱等极端天气带来的挑战。世界银行数据显示，受市场对厄尔尼诺现象可能冲击可可主要产区的担忧影响，今年第三季度国际可可价格环比上涨46%。极端天气的影响正从上游农业生产端向下游食品加工和消费端传导。（央视新闻）",
+"published": 1798268041.0
+},
+{
+"source": "36氪",
+"title": "阿里B2B将进一步打通1688和阿里国际站",
+"link": "https://36kr.com/newsflashes/4128543501281024?f=rss",
+"summary": "12月26日消息，阿里巴巴全球B2B总裁张阔宣布，加大1688和阿里国际站协同出海力度，新年将推出1688跨境半托管模式，未来1688聚焦亚太、国际站聚焦欧美，符合准入条件的1688商家可“一店双开”，同时打通两平台商品供给，1688货源可以成为国际站商家代销选品池。（界面新闻）",
+"published": 1798266439.0
+},
+{
+"source": "Solidot",
+"title": "Freenet 1.0 释出",
+"link": "https://www.solidot.org/story?sid=86260",
+"summary": "诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。Freenet 在 2023 年宣布了它的新计划，创建 Web 的完整去中心化替代，从共享硬盘转变成共享计算机，开发中心化…",
+"published": 1798266406.0
+},
+{
+"source": "36氪",
+"title": "12月份沪牌拍卖结果公布：平均成交价为93784元",
+"link": "https://36kr.com/newsflashes/4128541029180933?f=rss",
+"summary": "“上海发布”消息，12月沪牌拍卖结果刚刚出炉：个人额度合计拍卖总数5198个，参加拍卖人数17738人，中标率29.3%。最低成交价93700元，平均成交价为93784元，比上个月93779元增加了5元。",
+"published": 1798264841.0
+},
+{
+"source": "36氪",
+"title": "工信部：积极推进6G创新发展建设超大规模智算集群",
+"link": "https://36kr.com/newsflashes/4128539175167752?f=rss",
+"summary": "12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，要持续推进信息通信业高质量发展。加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群。制定“人工智能+平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”，开展电信资费方案清理规范专项，深化骚扰电话整治。加大电信网络诈骗防范治理力度。强化网络和数据安全保障，筑牢电磁空间安全屏障。",
+"published": 1798263601.0
+},
+{
+"source": "爱范儿",
+"title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+"link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "复古，也可以很潮#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798258449.0
+},
+{
+"source": "少数派",
+"title": "99 元，给新的一年留一点惊喜",
+"link": "https://sspai.com/post/121563",
+"summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
+"published": 1798257668.0
+},
 {
 "source": "36氪",
 "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术",
@@ -109,6 +424,22 @@
 "link": "https://36kr.com/p/4128351926904585?f=rss",
 "summary": "今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同…",
 "published": 1798246617.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Your security budget shouldn’t be set by the people who feel safest",
+"link": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
+"summary": "Threat actors are launching artificial intelligence-enabled cyberattacks faster and more broadly than ever, and shadow AI is proliferating across the enterprise, but one of the most overlooked cybersecurity gaps lies between executives and …",
+"published": 1798300847.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+"link": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+"summary": "The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became more efficient and Britain’s coal consumptio…",
+"published": 1798300820.0
 }
 ]
 }

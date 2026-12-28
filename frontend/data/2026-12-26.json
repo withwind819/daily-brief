@@ -1,6 +1,6 @@
 {
 "date": "2026-12-26",
-"total": 62,
+"total": 66,
 "categories": {
 "AI": [
 {
@@ -25,11 +25,25 @@
 "published": 1798299751.0
 },
 {
+"source": "量子位",
+"title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+"link": "https://www.qbitai.com/2026/12/519737.html",
+"summary": "一场AI之外的创业潮，已悄然展开",
+"published": 1798293045.0
+},
+{
 "source": "The Decoder",
 "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
 "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
 "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from …",
 "published": 1798292184.0
+},
+{
+"source": "量子位",
+"title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+"link": "https://www.qbitai.com/2026/12/519715.html",
+"summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+"published": 1798285290.0
 },
 {
 "source": "The Decoder",
@@ -100,6 +114,20 @@
 "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
 "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve …",
 "published": 1798272006.0
+},
+{
+"source": "量子位",
+"title": "OpenAI要办学校了，年薪270万招六边形校长",
+"link": "https://www.qbitai.com/2026/12/519708.html",
+"summary": "OpenAI要办学校了。",
+"published": 1798267411.0
+},
+{
+"source": "量子位",
+"title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+"link": "https://www.qbitai.com/2026/12/519693.html",
+"summary": "AI的数据供给，也要拼工业化",
+"published": 1798267241.0
 },
 {
 "source": "量子位",

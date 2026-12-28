@@ -1,17 +1,248 @@
 {
 "date": "2026-12-27",
-"total": 7,
+"total": 44,
 "categories": {
 "AI": [
+{
+"source": "InfoQ 中国",
+"title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+"link": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798403161.0
+},
+{
+"source": "InfoQ 中国",
+"title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+"link": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798402903.0
+},
+{
+"source": "The Decoder",
+"title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+"link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+"summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA hav…",
+"published": 1798396503.0
+},
+{
+"source": "The Decoder",
+"title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+"link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+"summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, G…",
+"published": 1798384184.0
+},
+{
+"source": "The Decoder",
+"title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+"link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+"summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the …",
+"published": 1798381157.0
+},
+{
+"source": "InfoQ 中国",
+"title": "终极剧透！2026 龙蜥操作系统大会全议程硬核来袭",
+"link": "https://xie.infoq.cn/article/55f9b44ae28d9c4e8cabe762f?utm_source=rss&utm_medium=article",
+"summary": "全议程公布。点击查看原文>",
+"published": 1798379575.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+"link": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798369200.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+"link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+"summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI…",
+"published": 1798368324.0
+},
 {
 "source": "InfoQ 中国",
 "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
 "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798365600.0
+},
+{
+"source": "The Decoder",
+"title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+"link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+"summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its …",
+"published": 1798365250.0
+},
+{
+"source": "The Decoder",
+"title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+"link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+"summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passe…",
+"published": 1798365042.0
+},
+{
+"source": "量子位",
+"title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+"link": "https://www.qbitai.com/2026/12/519794.html",
+"summary": "AI正式进入许愿创作时代",
+"published": 1798346102.0
+},
+{
+"source": "量子位",
+"title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+"link": "https://www.qbitai.com/2026/12/519778.html",
+"summary": "神经网络只是通向AGI的「脚手架」吗？",
+"published": 1798345958.0
+},
+{
+"source": "量子位",
+"title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+"link": "https://www.qbitai.com/2026/12/519770.html",
+"summary": "终极目标是亲手下架Claude Code",
+"published": 1798338008.0
+},
+{
+"source": "量子位",
+"title": "原来OpenAI找到了数学猜想的万能钥匙！",
+"link": "https://www.qbitai.com/2026/12/519757.html",
+"summary": "张量的欧几里得几何",
+"published": 1798337714.0
 }
 ],
 "科技": [
+{
+"source": "少数派",
+"title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+"link": "https://sspai.com/post/121734",
+"summary": "国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
+"published": 1798413669.0
+},
+{
+"source": "TechCrunch",
+"title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+"link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+"summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+"published": 1798409700.0
+},
+{
+"source": "TechCrunch",
+"title": "Tired of doomscrolling? Try these apps instead",
+"link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+"summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+"published": 1798408800.0
+},
+{
+"source": "TechCrunch",
+"title": "Elizabeth Holmes has a new legal team",
+"link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+"summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+"published": 1798404397.0
+},
+{
+"source": "TechCrunch",
+"title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+"link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+"summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+"published": 1798399942.0
+},
+{
+"source": "TechCrunch",
+"title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+"link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+"summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+"published": 1798391929.0
+},
+{
+"source": "TechCrunch",
+"title": "Asia-Pacific ends 2026 on high cyber alert",
+"link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+"summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+"published": 1798390800.0
+},
+{
+"source": "TechCrunch",
+"title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+"link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+"published": 1798387200.0
+},
+{
+"source": "TechCrunch",
+"title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+"link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+"published": 1798383600.0
+},
+{
+"source": "The Verge",
+"title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+"link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+"summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generatio…",
+"published": 1798380000.0
+},
+{
+"source": "Solidot",
+"title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+"link": "https://www.solidot.org/story?sid=86270",
+"summary": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低…",
+"published": 1798376772.0
+},
+{
+"source": "Solidot",
+"title": "三省堂年度词是被 AI 超越的 Gyurareru",
+"link": "https://www.solidot.org/story?sid=86269",
+"summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动…",
+"published": 1798373249.0
+},
+{
+"source": "The Verge",
+"title": "How China’s EVs became an existential threat to the US",
+"link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+"summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouf…",
+"published": 1798372800.0
+},
+{
+"source": "Solidot",
+"title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+"link": "https://www.solidot.org/story?sid=86267",
+"summary": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 21 日，股价跌至 0.76 美元。到 2026 年 12 月 23 日，施乐的股价涨至 1.27 美元。",
+"published": 1798367586.0
+},
+{
+"source": "Solidot",
+"title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+"link": "https://www.solidot.org/story?sid=86266",
+"summary": "流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。目前尚不清楚这第二个文件的具体用途。大部分安全软件目前尚未能正确识别该 .zip 文件为恶意程序。EZTV 不是近期唯一遭到攻击的…",
+"published": 1798364873.0
+},
+{
+"source": "36氪",
+"title": "鸿蒙生态搭台，共建者造下一幕",
+"link": "https://36kr.com/p/4130271647999750?f=rss",
+"summary": "当技术跟得上想象力，普通人也能成为创造者。 撰文｜大倪 如果最近你随手打开CCTV-1，可能会怀疑自己切错了台。 舞台上，梵高和高更这两位后印象派画家，时隔一百多年，居然跨界当了一回歌手。 古琴和流行金曲玩起了混搭，火遍全网的“狗熊哆嗦毛”登上舞台，2000多架无人机在城市天际线间铺开流动的图案…… 乍一看，这像是一场各种流行文化元素集合的“很会玩”的年末盛会。但说起来，这场晚会的举办背景，和娱乐圈还真没多大关系。 这场2026鸿蒙星光盛典由中央广播电视总台与广东省人民政府联…",
+"published": 1798363808.0
+},
+{
+"source": "少数派",
+"title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+"link": "https://sspai.com/post/121442",
+"summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文",
+"published": 1798356607.0
+},
+{
+"source": "爱范儿",
+"title": "鸿蒙的第一个 1 亿，属于谁？",
+"link": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "一个操作系统的生长，千千万万人的接力#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798340443.0
+},
+{
+"source": "36氪",
+"title": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发",
+"link": "https://36kr.com/p/4128879541675783?f=rss",
+"summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，全倾转eVTOL企业「蜻蜓翼行」近日完成Pre-A+轮数千万元融资，本轮由中关村资本、航投集团、顺德科创联合出手。Maple Pledge 枫承资本出任私募股权融资顾问。资金将主要用于技术研发投入、加快团队人才引进，推进QT2000样机迭代与关键科目试飞，完善适航验证体系，加速型号取证。 此前，公司已获得普华资本、祥峰投资、梅花创投等头部机构的多轮投资。 蜻蜓翼行成立于2024年，聚焦全倾转构型eVTOL飞行器，布局未来空中立体交通赛道。团…",
+"published": 1798340400.0
+},
 {
 "source": "36氪",
 "title": "中国智能穿戴消费升温，前11月AI眼镜网上零售额同比增83.3%",
@@ -53,6 +284,36 @@
 "link": "https://36kr.com/newsflashes/4129751131383304?f=rss",
 "summary": "美国知名投行高盛最新发布报告说，今年强劲的市场需求推动全球存储芯片价格上涨约300%，到2028年，芯片价格将迎来周期性下跌，对通胀的影响也将减弱。这份报告由高盛首席美国经济学家大卫·梅里克团队撰写。梅里克团队指出，受人工智能数据中心的爆发式需求推动，今年全球存储芯片价格涨幅达到约300%。涨价潮还持续向消费电子终端传导，受存储成本飙升推动，预计到2027年底，电脑和智能手机价格仍将分别上涨10%和5%。（央视财经）",
 "published": 1798333200.0
+}
+],
+"创投": [
+{
+"source": "SiliconANGLE",
+"title": "Trump flip-flops on chip export bill, says he won’t sign it after all, but will allow it to become law",
+"link": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
+"summary": "U.S. President Donald Trump said on Sunday he won’t sign a bill cutting off China’s access to America’s most advanced semiconductors after all. But he doesn’t plan to veto the bill either, which means it’s still on track to become law Jan. …",
+"published": 1798414503.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Once a Premium+ perk, X’s long-form Articles are now free for anyone to publish",
+"link": "https://siliconangle.com/2026/12/27/once-a-premium-perk-xs-long-form-articles-are-now-free-for-anyone-to-publish/",
+"summary": "Social network X Corp., formerly Twitter and now part of Space Exploration Technologies Corp., has opened up its Articles feature to all users, allowing free account holders to publish long-form content on the platform for the first time. T…",
+"published": 1798414281.0
+},
+{
+"source": "SiliconANGLE",
+"title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+"link": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+"summary": "Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan. That’s according t…",
+"published": 1798412541.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+"link": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+"summary": "Google LLC today began rolling out new safeguards designed to stop its latest Gemini artificial intelligence models from being used to break widely used cryptography. Covered by the safeguards for now are Gemini 4 Carbon, the flagship model…",
+"published": 1798410797.0
 }
 ]
 }

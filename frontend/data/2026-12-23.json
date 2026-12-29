@@ -1,6 +1,6 @@
 {
 "date": "2026-12-23",
-"total": 116,
+"total": 120,
 "categories": {
 "AI": [
 {
@@ -9,6 +9,20 @@
 "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
 "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day t…",
 "published": 1798057390.0
+},
+{
+"source": "HN AI 热门",
+"title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+"link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+"summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 220 # Comments: 110",
+"published": 1798055785.0
+},
+{
+"source": "HN AI 热门",
+"title": "Open-source AI backers are organizing for a Washington fight",
+"link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+"summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2014 # Comments: 739",
+"published": 1798053465.0
 },
 {
 "source": "InfoQ 中国",
@@ -30,6 +44,13 @@
 "link": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798048466.0
+},
+{
+"source": "HN AI 热门",
+"title": "Show HN: Tracking HN sentiment on AI labs and their models",
+"link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+"summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 498 # Comments: 246",
+"published": 1798048010.0
 },
 {
 "source": "MIT科技评论 AI",
@@ -128,6 +149,13 @@
 "link": "https://www.infoq.cn/article/tVoCqV4tGGlrIfe6uobd?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798034400.0
+},
+{
+"source": "HN AI 热门",
+"title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+"link": "https://github.com/erfanzar/inferrex",
+"summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 338 # Comments: 109",
+"published": 1798033404.0
 },
 {
 "source": "InfoQ 中国",

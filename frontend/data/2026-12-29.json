@@ -1,8 +1,78 @@
 {
 "date": "2026-12-29",
-"total": 37,
+"total": 111,
 "categories": {
 "AI": [
+{
+"source": "The Decoder",
+"title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+"link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+"summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The…",
+"published": 1798571167.0
+},
+{
+"source": "The Decoder",
+"title": "Hacker steals code from two of Google's Gemini AI models",
+"link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+"summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs tha…",
+"published": 1798565723.0
+},
+{
+"source": "InfoQ 中国",
+"title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
+"link": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798564511.0
+},
+{
+"source": "InfoQ 中国",
+"title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+"link": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798560688.0
+},
+{
+"source": "InfoQ 中国",
+"title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+"link": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798555737.0
+},
+{
+"source": "InfoQ 中国",
+"title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
+"link": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798553416.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+"link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+"summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent …",
+"published": 1798552927.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列",
+"link": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798552800.0
+},
+{
+"source": "InfoQ 中国",
+"title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+"link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798549681.0
+},
+{
+"source": "InfoQ 中国",
+"title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
+"link": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798549200.0
+},
 {
 "source": "InfoQ 中国",
 "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
@@ -25,6 +95,13 @@
 "published": 1798544867.0
 },
 {
+"source": "The Decoder",
+"title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+"link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+"summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most…",
+"published": 1798542010.0
+},
+{
 "source": "InfoQ 中国",
 "title": "谷歌 ML Kit Decisions API：为 Android 带来基于文本与图像的快速决策能力",
 "link": "https://www.infoq.cn/article/b6XVwu0y7Lv1WlTaaz7d?utm_source=rss&utm_medium=article",
@@ -39,14 +116,378 @@
 "published": 1798539440.0
 },
 {
+"source": "The Decoder",
+"title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+"link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+"summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with…",
+"published": 1798539373.0
+},
+{
+"source": "The Decoder",
+"title": "Amazon's Health AI points out potential security flaws in its own code",
+"link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+"summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential…",
+"published": 1798538499.0
+},
+{
 "source": "InfoQ 中国",
 "title": "Prettier 迁移实验：迁到 Rust 后，最大的提速竟来自省掉 Node.js 启动",
 "link": "https://www.infoq.cn/article/2J6aqdlKGzGYBi9C2kmf?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798538400.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+"link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+"summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch…",
+"published": 1798536914.0
+},
+{
+"source": "量子位",
+"title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+"link": "https://www.qbitai.com/2026/12/520025.html",
+"summary": "国产算力快速适配",
+"published": 1798526856.0
+},
+{
+"source": "量子位",
+"title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+"link": "https://www.qbitai.com/2026/12/520014.html",
+"summary": "OpenAI又把编程门槛打下来了！",
+"published": 1798520162.0
+},
+{
+"source": "量子位",
+"title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+"link": "https://www.qbitai.com/2026/12/519999.html",
+"summary": "教机器人新本领，只需三步",
+"published": 1798514250.0
+},
+{
+"source": "量子位",
+"title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+"link": "https://www.qbitai.com/2026/12/519988.html",
+"summary": "“Agent一天，地上一年”",
+"published": 1798512681.0
 }
 ],
 "科技": [
+{
+"source": "少数派",
+"title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+"link": "https://sspai.com/post/121914",
+"summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文",
+"published": 1798588454.0
+},
+{
+"source": "36氪",
+"title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
+"link": "https://36kr.com/p/4133946246620680?f=rss",
+"summary": "今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面条电池，每条可供电24小时 法国财政部遭到黑客攻击 TOP 3大新闻 黄仁勋无偿捐赠93.3万股英伟达股票，总市值近9亿元人民币 当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达CEO黄仁勋于12月22日通过信托无偿捐赠93.3万股英伟达股票，其中62.2万股捐赠…",
+"published": 1798588091.0
+},
+{
+"source": "The Verge",
+"title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+"link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+"summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electri…",
+"published": 1798586685.0
+},
+{
+"source": "TechCrunch",
+"title": "We dug, we pestered, we published: our favorite scoops of 2026",
+"link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+"summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+"published": 1798586636.0
+},
+{
+"source": "The Verge",
+"title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+"summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times…",
+"published": 1798584281.0
+},
+{
+"source": "TechCrunch",
+"title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+"link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+"summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+"published": 1798575300.0
+},
+{
+"source": "TechCrunch",
+"title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+"link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+"summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings lik…",
+"published": 1798573470.0
+},
+{
+"source": "The Verge",
+"title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+"link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+"summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.…",
+"published": 1798561800.0
+},
+{
+"source": "TechCrunch",
+"title": "Why nuclear startups are supersizing their small modular reactors",
+"link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+"summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+"published": 1798561020.0
+},
+{
+"source": "TechCrunch",
+"title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+"link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+"summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+"published": 1798560300.0
+},
+{
+"source": "The Verge",
+"title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+"link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+"summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser v…",
+"published": 1798560290.0
+},
+{
+"source": "爱范儿",
+"title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
+"link": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "手机、家电即将退场，想买要趁早#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798560100.0
+},
+{
+"source": "Solidot",
+"title": "世界最大光学望远镜完成首次圆顶半圈转动",
+"link": "https://www.solidot.org/story?sid=86292",
+"summary": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是倒置的。圆顶架设在 36 辆独立的台车上…",
+"published": 1798560001.0
+},
+{
+"source": "TechCrunch",
+"title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+"link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+"published": 1798560000.0
+},
+{
+"source": "TechCrunch",
+"title": "AI will get cheaper to use, and pricier to build, in 2027",
+"link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+"summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+"published": 1798559100.0
+},
+{
+"source": "Solidot",
+"title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+"link": "https://www.solidot.org/story?sid=86291",
+"summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事…",
+"published": 1798556569.0
+},
+{
+"source": "TechCrunch",
+"title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+"link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+"summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them spe…",
+"published": 1798556400.0
+},
+{
+"source": "Solidot",
+"title": "中国在 2026 年完成 99 次发射",
+"link": "https://www.solidot.org/story?sid=86290",
+"summary": "中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载…",
+"published": 1798555510.0
+},
+{
+"source": "The Verge",
+"title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+"link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+"summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't r…",
+"published": 1798552800.0
+},
+{
+"source": "The Verge",
+"title": "A new app tries to redefine your relationship with phone calls",
+"link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+"summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time fo…",
+"published": 1798552800.0
+},
+{
+"source": "The Verge",
+"title": "PlayStation has been training AI on your personal data for months",
+"link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+"summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation…",
+"published": 1798552634.0
+},
+{
+"source": "爱范儿",
+"title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+"link": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "好开需要试过才懂，但快不需要解释。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798550943.0
+},
+{
+"source": "Solidot",
+"title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+"link": "https://www.solidot.org/story?sid=86289",
+"summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》…",
+"published": 1798550171.0
+},
+{
+"source": "The Verge",
+"title": "Claude’s office suite is a logical step toward workplace slopification",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+"summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …",
+"published": 1798549200.0
+},
+{
+"source": "The Verge",
+"title": "A guide to Congress’ big plans for Big Tech",
+"link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+"summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordabilit…",
+"published": 1798549200.0
+},
+{
+"source": "Solidot",
+"title": "拒绝退休的 NetBSD",
+"link": "https://www.solidot.org/story?sid=86288",
+"summary": "NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 386BSD 非官方补丁质量的不满以及难以将补丁合并进上游，他们因此开发了自己的版本，将架构独立性作为优先目标，NetB…",
+"published": 1798548801.0
+},
+{
+"source": "The Verge",
+"title": "The movies we couldn’t stop talking about in 2026",
+"link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+"summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, mor…",
+"published": 1798545600.0
+},
+{
+"source": "36氪",
+"title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+"link": "https://36kr.com/p/4133201263732232?f=rss",
+"summary": "访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，但要把模型训到万亿参数，所需的卡量会增加到几万张。 当时，海外高端GPU的供应限制日趋严格，要凑齐几万张同型号的卡，LongCat团队没有把握。“我们当时不是不能用英伟达的卡，但长远来看，将来要是拿不到足够的卡，训练规模就可能上不去。”蔡勋…",
+"published": 1798543486.0
+},
+{
+"source": "36氪",
+"title": "神舞科技跨地域群体同步脑电超扫描系统正式发售",
+"link": "https://36kr.com/p/4133140513679111?f=rss",
+"summary": "当一场艺术演出被全国22个地区的参与者共同观看，当不同地域的脑电信号能够被同步采集，并与实验中的视听内容关联起来，一场跨越空间的群体脑科学实验便有了实现的可能。 2026年11月14日，在清华大学第三届艺术·心理·脑科学暨神经美学大会上，一场名为「天涯共此时」的大型跨地域超扫描脑电实验开展。 实验覆盖全国22个地区。会场内50余位参与者与全国各地的参与者佩戴神舞科技脑电采集设备，共同观看舞剧《妈祖》等视听材料。 神舞科技 跨地域群体同步脑电超扫描系统 将来自全国不同地域参与者…",
+"published": 1798542431.0
+},
+{
+"source": "36氪",
+"title": "图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发",
+"link": "https://36kr.com/p/4133152528492289?f=rss",
+"summary": "文｜王欣逸 编辑｜张雨忻 “Hengshuai, I hope you are well.”这是萨顿18年前给姚恒帅发来的一封邮件的开头，彼时姚恒帅刚刚在ICML上发表了《Preconditioned Temporal Difference Learning（预条件时序差分学习）》，正着手申请北美的RL（Reinforcement Learning，强化学习）实验室。 当时RL还是个冷门方向，可选择的学校不多。在安德鲁·巴尔托（Andrew G.Barto，强化学习奠基人之一…",
+"published": 1798540257.0
+},
+{
+"source": "36氪",
+"title": "Seedance2.6 测评｜完整版比Flash贵160%，但我们实测发现文戏根本不用花这笔钱",
+"link": "https://36kr.com/p/4133103957550852?f=rss",
+"summary": "引言｜AI视频越来越能打了，钱包还撑得住吗？ 两个人物凌空跃起，在高速移动中完成近身搏斗，镜头跟随着人物翻转、推进，拳头落下的瞬间，衣物、头发甚至空气中的尘土都随之发生变化。 这样的画面，放在一年前，可能还需要创作者反复生成、逐帧筛选，再通过后期剪辑勉强拼凑出来。如今，它已经成为各家AI视频模型发布时的保留节目。 视频来源：即梦AI官网https://jimeng.jianying.com/tools/jimeng-seedance-2-6? 最近，字节跳动带着新一代视频生成…",
+"published": 1798539643.0
+},
+{
+"source": "Solidot",
+"title": "LinkedIn 变成约会平台",
+"link": "https://www.solidot.org/story?sid=86287",
+"summary": "职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 LinkedIn 在她步入婚姻过程中发挥了一定作用。",
+"published": 1798539006.0
+},
+{
+"source": "36氪",
+"title": "玩家不按剧本走，AI游戏怎么接招？",
+"link": "https://36kr.com/p/4133022027245058?f=rss",
+"summary": "最近，美国和日本的Google Play「图书与工具书」分类畅销榜上，出现了一款有点难归类的应用。用户点进去，可以带兵打仗、上恋爱综艺，还可以当一回CEO，追着客户讨货款。 这款应用叫「WorldOS」，背后的开发商是美国创业公司Entropia。WorldOS把每部作品称为一个「世界」，创作者设定人物和规则，玩家说出自己想做什么，AI负责推演后果。 据SensorTower等平台数据推算，仅上线数个月，WorldOS年化营收便已经达到了千万美元水平。其中，日本是WorldO…",
+"published": 1798537500.0
+},
+{
+"source": "Solidot",
+"title": "《城市之光》将进入公有领域",
+"link": "https://www.solidot.org/story?sid=86285",
+"summary": "每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50 年，即 1976 年去世者的作品将进入公有领域。以美国为例，卓别林的《城市之光》、Tod Browning 的《德古拉》、James Whale 的《弗兰肯斯坦》等电影、George S. Schuy…",
+"published": 1798536038.0
+},
+{
+"source": "爱范儿",
+"title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+"link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "为我而生，由我创造。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798535740.0
+},
+{
+"source": "少数派",
+"title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+"link": "https://sspai.com/post/121846",
+"summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+"published": 1798534980.0
+},
+{
+"source": "Solidot",
+"title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
+"link": "https://www.solidot.org/story?sid=86284",
+"summary": "时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，睡眠时长通常会在 24-48 小时内恢复，但 REM 睡眠需要更长时间才能恢复。如果向东旅行且跨越多个时区，REM 睡眠需要…",
+"published": 1798534299.0
+},
+{
+"source": "36氪",
+"title": "36氪「FRONTIER·2027未来生活前瞻企业100」启动",
+"link": "https://36kr.com/p/4133044748674562?f=rss",
+"summary": "1968年，3M公司的一位科学家斯宾塞·西尔弗，在实验室里试图研发一种粘性更强的胶水，却意外得到了一种粘性很弱、可以反复粘贴和揭下的胶黏剂。 在当时，这项实验似乎并没有达到预期。 这种胶水既不能牢固地粘住物品，也很难找到明确的商业用途。西尔弗尝试向公司内部介绍自己的发现，却始终没有找到合适的应用场景。 直到几年后，另一位3M员工阿特·弗莱在唱诗班排练时遇到了一个小麻烦，他夹在歌本里的书签总是容易掉出来。 他突然想到，西尔弗此前研发的那种胶水，或许可以用来固定书签，又能在需要时…",
+"published": 1798533188.0
+},
+{
+"source": "爱范儿",
+"title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
+"link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "农业的未来也需要机械化智能化。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798532678.0
+},
+{
+"source": "36氪",
+"title": "从游戏出发，AI时代的下一门生意在哪？| 年终特稿",
+"link": "https://36kr.com/p/4132926415759105?f=rss",
+"summary": "11月27日，游戏科学创始人冯骥在发表的文章《后AI时代最重要的问题》里提到，他最近密集试玩了一批用AI做出来的网页游戏，有几款好玩到让他忘了时间。作为玩家，他很“上头”，但作为《黑神话：悟空》的制作人，他又有些担心：倘若人人都能做出一款像样的游戏，往后还有多少人能靠创作谋生？ 三周后，上海的中国游戏产业年会上，我们和很多游戏厂商谈起了过去一年围绕AI的尝试。从开发者手里的制作工具到玩家身边的虚拟伙伴，AI已经进入一款游戏从制作到运营的各个环节。 年末回看，游戏行业里真正值得…",
+"published": 1798531200.0
+},
+{
+"source": "Solidot",
+"title": "MIT 工程师将塑料垃圾变成食品原料",
+"link": "https://www.solidot.org/story?sid=86283",
+"summary": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种细菌具有较强的代谢能力，常被用于生物分子…",
+"published": 1798529374.0
+},
+{
+"source": "爱范儿",
+"title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+"link": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "国产算力的新家底#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798527611.0
+},
+{
+"source": "少数派",
+"title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+"link": "https://sspai.com/post/121807",
+"summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
+"published": 1798525385.0
+},
+{
+"source": "Solidot",
+"title": "Linux Man pages 再次因缺乏资金停止维护",
+"link": "https://www.solidot.org/story?sid=86282",
+"summary": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。",
+"published": 1798524276.0
+},
+{
+"source": "Solidot",
+"title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+"link": "https://www.solidot.org/story?sid=86281",
+"summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 …",
+"published": 1798522653.0
+},
 {
 "source": "36氪",
 "title": "今年贸促会共审批出国展览计划1781项",
@@ -245,6 +686,83 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "Hackers steal code of Google’s Carbon and Hydrogen models",
+"link": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
+"summary": "Hackers have stolen the code of two large language models developed by Google LLC. Gemini 4 Carbon, one of the affected algorithms, is the company’s most advanced publicly available LLM. Google stated in its breach disclosure today that the…",
+"published": 1798586665.0
+},
+{
+"source": "SiliconANGLE",
+"title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+"link": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+"summary": "An anonymous author who reportedly used artificial intelligence today posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating back to the 1960s that is often referred to as the gr…",
+"published": 1798585852.0
+},
+{
+"source": "SiliconANGLE",
+"title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
+"link": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+"summary": "Researchers at vulnerability patching startup Wakefield today published details of a 26-year-old bug in the GNU C Library that can give a local user root access on most major Linux distributions through standard “set user identification” pr…",
+"published": 1798583287.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Israel, China reportedly doubling down on military robots",
+"link": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
+"summary": "Two recent reports have shed new light on efforts by Israel and China to procure military robots. Israeli tech publication CTech reported late Monday that the country’s military is setting up a dedicated robots branch. The group will overse…",
+"published": 1798578210.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+"link": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+"summary": "Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, late Monday announced it has raised 6 million yuan, aabout $890 million, to develop more intelligent robot “brains.” A…",
+"published": 1798564506.0
+},
+{
+"source": "EU-Startups",
+"title": "Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities",
+"link": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/",
+"summary": "IndraMind, Indra Group’s sovereign AI business, has agreed to acquire the technological assets of Graphext, a Madrid-based developer of AI-powered data analysis and visualisation tools. This is an asset deal rather than a purchase of the wh…",
+"published": 1798550558.0
+},
+{
+"source": "Crunchbase",
+"title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
+"link": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+"summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.",
+"published": 1798545623.0
+},
+{
+"source": "EU-Startups",
+"title": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
+"link": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+"summary": "MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing fi…",
+"published": 1798544585.0
+},
+{
+"source": "EU-Startups",
+"title": "Can Europe’s cloud startups win public contracts in 2027?",
+"link": "https://www.eu-startups.com/2026/12/can-europes-cloud-startups-win-public-contracts-in-2027/",
+"summary": "A first public contract can give a cloud startup a reference. The second order is the real test. If another public buyer can use the same product with less custom work, the startup has a stronger case for public procurement as a regular sou…",
+"published": 1798538451.0
+},
+{
+"source": "EU-Startups",
+"title": "Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium",
+"link": "https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/",
+"summary": "Otrium, an Amsterdam-based online fashion outlet that helps brands sell unsold collections, is set to get a new majority owner after a consortium led by Martijn Hagman (co-CEO of Omoda Brand) and company founder Milan Daniels agreed to acqu…",
+"published": 1798534924.0
+},
+{
+"source": "EU-Startups",
+"title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+"link": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+"summary": "Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 mil…",
+"published": 1798530418.0
+},
 {
 "source": "SiliconANGLE",
 "title": "OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads",

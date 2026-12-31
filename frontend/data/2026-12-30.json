@@ -1,17 +1,423 @@
 {
 "date": "2026-12-30",
-"total": 30,
+"total": 103,
 "categories": {
 "AI": [
+{
+"source": "InfoQ 中国",
+"title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+"link": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798662614.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
+"link": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798655473.0
+},
+{
+"source": "The Decoder",
+"title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+"link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge i…",
+"published": 1798654667.0
+},
+{
+"source": "InfoQ 中国",
+"title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
+"link": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798654558.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
+"link": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798654060.0
+},
+{
+"source": "The Decoder",
+"title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+"link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained,…",
+"published": 1798652115.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 说“做完了”，客户凭什么付钱？",
+"link": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798651000.0
+},
+{
+"source": "InfoQ 中国",
+"title": "一个 OPC 的难题，能变成另一个 OPC 的订单吗？",
+"link": "https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798650775.0
+},
+{
+"source": "The Decoder",
+"title": "When AI agents call, South Korea says it's OK to hang up",
+"link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The arti…",
+"published": 1798648736.0
+},
+{
+"source": "The Decoder",
+"title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+"link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early e…",
+"published": 1798641984.0
+},
+{
+"source": "InfoQ 中国",
+"title": "AI 时代，我们该如何守住人类的主体性",
+"link": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798639200.0
+},
+{
+"source": "量子位",
+"title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+"link": "https://www.qbitai.com/2026/12/520243.html",
+"summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+"published": 1798637526.0
+},
+{
+"source": "The Decoder",
+"title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+"link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent background…",
+"published": 1798637214.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+"link": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798635600.0
+},
+{
+"source": "InfoQ 中国",
+"title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+"link": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798632000.0
+},
+{
+"source": "量子位",
+"title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+"link": "https://www.qbitai.com/2026/12/520127.html",
+"summary": "10余款新品齐发，开发者突破100万",
+"published": 1798631516.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+"link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+"summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espion…",
+"published": 1798629693.0
+},
+{
+"source": "InfoQ 中国",
+"title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+"link": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798628662.0
+},
+{
+"source": "InfoQ 中国",
+"title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+"link": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798628459.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Cloudflare 针对 Workers 和 Durable Object 推出了支出限额",
+"link": "https://www.infoq.cn/article/j2qARufR74pAocOowN8q?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798628400.0
+},
+{
+"source": "量子位",
+"title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+"link": "https://www.qbitai.com/2026/12/520116.html",
+"summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+"published": 1798625608.0
+},
+{
+"source": "The Decoder",
+"title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+"link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+"summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs tha…",
+"published": 1798625303.0
+},
 {
 "source": "InfoQ 中国",
 "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
 "link": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798624800.0
+},
+{
+"source": "The Decoder",
+"title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+"link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+"summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta …",
+"published": 1798623694.0
+},
+{
+"source": "量子位",
+"title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+"link": "https://www.qbitai.com/2026/12/520106.html",
+"summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+"published": 1798618157.0
+},
+{
+"source": "量子位",
+"title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+"link": "https://www.qbitai.com/2026/12/520099.html",
+"summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+"published": 1798617129.0
+},
+{
+"source": "量子位",
+"title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+"link": "https://www.qbitai.com/2026/12/520088.html",
+"summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+"published": 1798611208.0
+},
+{
+"source": "量子位",
+"title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+"link": "https://www.qbitai.com/2026/12/520085.html",
+"summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+"published": 1798610788.0
 }
 ],
 "科技": [
+{
+"source": "The Verge",
+"title": "The EPA won’t pull the plug on its online archive just yet",
+"link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+"summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens o…",
+"published": 1798671547.0
+},
+{
+"source": "TechCrunch",
+"title": "Is Kalshi stacked against the little guy?",
+"link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+"summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+"published": 1798656586.0
+},
+{
+"source": "The Verge",
+"title": "Trump signs ban on prediction market gambling involving war and death",
+"link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+"summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. Th…",
+"published": 1798655125.0
+},
+{
+"source": "TechCrunch",
+"title": "The worst hacks, breaches, and cyberattacks of 2026",
+"link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+"summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+"published": 1798650300.0
+},
+{
+"source": "TechCrunch",
+"title": "Geothermal promises to start reshaping the grid in 2027",
+"link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+"summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+"published": 1798649100.0
+},
+{
+"source": "Solidot",
+"title": "哈勃发现一颗正被母星磁虹吸的行星",
+"link": "https://www.solidot.org/story?sid=86301",
+"summary": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层…",
+"published": 1798646487.0
+},
+{
+"source": "TechCrunch",
+"title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+"link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+"summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+"published": 1798645398.0
+},
+{
+"source": "Solidot",
+"title": "SpaceX 计划建造月球通信网络",
+"link": "https://www.solidot.org/story?sid=86300",
+"summary": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 288 颗绕月球运行的卫星以及 317 颗位于地月空间之间的卫星。申请文件未披露 Lunarlink 的预计成本或融资方案。SpaceX 表示，Lunarlink …",
+"published": 1798645232.0
+},
+{
+"source": "TechCrunch",
+"title": "How to get the AI pop-ups in your Google Docs to go away",
+"link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+"summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+"published": 1798644420.0
+},
+{
+"source": "The Verge",
+"title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+"link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+"summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on W…",
+"published": 1798644226.0
+},
+{
+"source": "TechCrunch",
+"title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+"link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+"summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+"published": 1798642800.0
+},
+{
+"source": "爱范儿",
+"title": "生活没有那么多大事，但每一件小事都值得好好拍",
+"link": "https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798642773.0
+},
+{
+"source": "The Verge",
+"title": "Google’s Gemini AI code breach is being investigated by the FBI",
+"link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+"summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is workin…",
+"published": 1798640927.0
+},
+{
+"source": "The Verge",
+"title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+"link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+"summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm…",
+"published": 1798639200.0
+},
+{
+"source": "The Verge",
+"title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+"summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested…",
+"published": 1798635600.0
+},
+{
+"source": "36氪",
+"title": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+"link": "https://36kr.com/p/4134662244574726?f=rss",
+"summary": "作者｜黄楠 编辑｜袁斯来 12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理空间数字化等场景。 原生RGB-D空间相机SC1（图源/企业） 物理AI落地长期面临一层深层约束。随着模型的空间理解与任务规划能力持续推进，但机器人在开放环境里的动态感知稳定性不足，高质量三维真值数据采集成本高、供给有限，一定程度上限制了仿…",
+"published": 1798633361.0
+},
+{
+"source": "The Verge",
+"title": "The year AI hacked it all",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+"summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecu…",
+"published": 1798632000.0
+},
+{
+"source": "The Verge",
+"title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+"link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+"summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from …",
+"published": 1798628448.0
+},
+{
+"source": "Solidot",
+"title": "监控视频拍到熊本地震断层破裂瞬间",
+"link": "https://www.solidot.org/story?sid=86299",
+"summary": "7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员拿到了当地居民的监控录像，这也是首次同时拍到地震造成的地表破裂以及伴随而来的震动，让人们能够以前所未有的视角，观察断层破裂附近地震是如何发生的。视频中可见，地表破裂造成土体水平位移约 1.5 米、垂直…",
+"published": 1798626682.0
+},
+{
+"source": "Solidot",
+"title": "自然网站恢复上线",
+"link": "https://www.solidot.org/story?sid=86298",
+"summary": "期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几天提供情况更新。其网络安全团队仍在外部专家的支持下继续调查此次事件。这次网络安全事件发生后，施普林格·自然采取了预防性措施，暂时关闭了相关系统和平台，以保护数据和科研信息安全。目前，没有证据表明科研记…",
+"published": 1798625456.0
+},
+{
+"source": "Solidot",
+"title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+"link": "https://www.solidot.org/story?sid=86297",
+"summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelligence Labs。他在会上反复强调，…",
+"published": 1798624872.0
+},
+{
+"source": "爱范儿",
+"title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+"link": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "国产实时交互 AI 又进化了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798623713.0
+},
+{
+"source": "Solidot",
+"title": "原昌宏从围棋中获得 QR 码的灵感",
+"link": "https://www.solidot.org/story?sid=86296",
+"summary": "日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码。为了能快速读取二维码，首先需要让读取设备知道二维码位于何处。他设想添加标记去指示二维码的位置，方法是寻找一种在常规印刷品…",
+"published": 1798621691.0
+},
+{
+"source": "少数派",
+"title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+"link": "https://sspai.com/post/121517",
+"summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+"published": 1798621214.0
+},
+{
+"source": "Solidot",
+"title": "AI 音乐人在 Spotify 上大量流失听众",
+"link": "https://www.solidot.org/story?sid=86295",
+"summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大，有 1 万以上听众的人类音乐人的平均降幅为 19%，只有 2 位人类音乐人的听众数流失了一半甚至更多。AI 音乐的数量…",
+"published": 1798616627.0
+},
+{
+"source": "Solidot",
+"title": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
+"link": "https://www.solidot.org/story?sid=86294",
+"summary": "广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。 问题的根源是 glibc 对环境变量 OUTPUT_CHARSET 的处理不当，组合其它缺陷，攻击者很容易就能获得 root 权限。使用 glibc 的发行版 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、SUSE 和 Arch 基本都受到影响，安全补丁已在本月初释出。",
+"published": 1798614055.0
+},
+{
+"source": "少数派",
+"title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+"link": "https://sspai.com/post/121770",
+"summary": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。查看全文",
+"published": 1798614000.0
+},
+{
+"source": "36氪",
+"title": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
+"link": "https://36kr.com/p/4127139571833353?f=rss",
+"summary": "文｜兰杰 编辑｜乔芊 36氪获悉，AI互动影视游戏公司背后工作室（Mystery Crown）近期完成了Pre-A轮融资，投资方是阅文集团。 据创始人刘亦周介绍，此轮融资主要用于拉升产能。二者的合作体现为，阅文提供IP与移动端发行渠道，背后工作室负责内容制作与Steam平台的发行、运营。对于阅文来讲，选中背后工作室，是因为后者的游戏基因，以及在互动影游30多款不同类型的项目积累。 一个判断是，强用户留存和高付费，需要更贴近传统游戏的交互形式撑起来，只是在影视内容中插入一些二选…",
+"published": 1798613450.0
+},
+{
+"source": "少数派",
+"title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+"link": "https://sspai.com/post/121876",
+"summary": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。查看全文",
+"published": 1798609874.0
+},
+{
+"source": "Solidot",
+"title": "手机平板冰箱电视等 2027 年不再有补贴",
+"link": "https://www.solidot.org/story?sid=86293",
+"summary": "中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需要更多依靠自身促销、渠道优惠和以旧换新活动维持市场需求。补贴退出之际，中国手机市场已经面临下行压力。中国信息通信研究院数…",
+"published": 1798609426.0
+},
+{
+"source": "36氪",
+"title": "谁来管管港交所",
+"link": "https://36kr.com/p/4134141213369862?f=rss",
+"summary": "作者 | 范亮 编辑 | 张帆 11月底至12月上旬，恒生科技指数一度回落至“924”行情前的低点；12月16日，恒生指数也触及2025年4月以来的低位。拉长周期来看，恒指与恒科在全球主要权益指数中均处于靠后位置。 与此同时，此前火热的赴港IPO浪潮也在退火。尽管7月港交所全面放开“非公开递表”导致大量项目转入水下，公开递表数几乎归零，8月递表有效期延长也减少了重复申报，但即便剔除这些规则扰动，7月以来的月度新受理IPO数量大概率仍较上半年有所滑坡。 新股的赚钱效应同样大幅缩…",
+"published": 1798601018.0
+},
 {
 "source": "36氪",
 "title": "组合驾驶辅助系统首项强制性国家标准将实施",
@@ -146,6 +552,13 @@
 "published": 1798597068.0
 },
 {
+"source": "少数派",
+"title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+"link": "https://sspai.com/post/121562",
+"summary": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文",
+"published": 1798596819.0
+},
+{
 "source": "36氪",
 "title": "创业板指跌超1%，下跌个股近4600只",
 "link": "https://36kr.com/newsflashes/4134086463366920?f=rss",
@@ -196,6 +609,104 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+"link": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+"summary": "SpaceX Corp. reportedly suspended its employees’ access to Anthropic’s artificial intelligence models after finding that they had breached its terms of service. The New York Times today cited sources as saying that the unauthorized use incl…",
+"published": 1798673836.0
+},
+{
+"source": "SiliconANGLE",
+"title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+"link": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+"summary": "Five U.S. government agencies today named the cryptographic algorithms they consider most at risk from mathematical discoveries made by American frontier artificial intelligence labs. Issued by the National Security Agency, the Cybersecurit…",
+"published": 1798673445.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Ladybird brings its from-scratch browser engine to Windows in first alpha",
+"link": "https://siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha/",
+"summary": "Nonprofit browser developer Ladybird Browser Initiative today released the first alpha version of its Ladybird web browser for Microsoft Corp.’s Windows, just over five weeks after alpha builds for macOS and Linux arrived on Nov. 23. Built …",
+"published": 1798671038.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Anthropic reportedly fends off intrusion attempts after Google model theft",
+"link": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
+"summary": "Anthropic PBC reportedly detected and blocked attempts to break into its systems that were similar to a model code theft disclosed by Google LLC on Tuesday. Citing a person familiar with the matter, a Reuters report today said Anthropic has…",
+"published": 1798669499.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+"link": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+"summary": "Oracle Corp. has taken out a multibillion-dollar loan from Broadcom Inc. to purchase data center equipment. The database maker didn’t specify what hardware it plans to purchase in the Tuesday regulatory filing that disclosed the deal. Accor…",
+"published": 1798664916.0
+},
+{
+"source": "EU-Startups",
+"title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+"link": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+"summary": "Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180%…",
+"published": 1798647954.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+"link": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+"summary": "To address the growing number of artificial intelligence agents, Entrust Corp., a global leader in identity-centric security, Tuesday announced it has acquired PlainID Ltd., an enterprise-scale authorization platform for policy-based access…",
+"published": 1798640703.0
+},
+{
+"source": "EU-Startups",
+"title": "“I could not ship something that I would not be willing myself to stand behind,” says Gui Wainwright, co-founder and CEO of Occam Industries",
+"link": "https://www.eu-startups.com/2026/12/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-myself-to-stand-behind-says-gui-wainwright-co-founder-and-ceo-of-occam-industries/",
+"summary": "Key points: Frontline testing reveals requirements no office environment can: value and utility are judged instantly, with no grading on a scale. A conversation with Sir Alex Younger reframed the mission and led, through his connections, to…",
+"published": 1798637528.0
+},
+{
+"source": "EU-Startups",
+"title": "Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories",
+"link": "https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/",
+"summary": "HYTING, a Wiesbaden-based hydrogen heating technology startup, has secured €1.14 million from the European Regional Development Fund (ERDF) for ProSYS, its €2.93 million development programme to commercialise its flameless, catalytic heat g…",
+"published": 1798634414.0
+},
+{
+"source": "Crunchbase",
+"title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+"link": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+"summary": "Through mid-December, 73 venture-backed private companies worldwide had agreed to be acquired this year at valuations of $1 billion or more, per Crunchbase data.",
+"published": 1798632035.0
+},
+{
+"source": "EU-Startups",
+"title": "Italy’s Space Factory raises €2.4 million to develop its satellite programme",
+"link": "https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/",
+"summary": "Naples-based SpaceTech company Space Factory, which specialises in atmospheric reentry technologies and preclinical experimentation in microgravity, has completed the first close of a €2.4 million capital increase to support its upcoming or…",
+"published": 1798630284.0
+},
+{
+"source": "EU-Startups",
+"title": "Prague-based Orbit Capital reaches final close for Growth Debt Fund II at its hard cap of €120 million",
+"link": "https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/",
+"summary": "Orbit Capital, a Prague-based growth-stage investor backing scaling companies through venture debt and growth equity, has announced the final close of Orbit Growth Debt II at €120 million. The €120 million close, according to the firm, is t…",
+"published": 1798625392.0
+},
+{
+"source": "EU-Startups",
+"title": "German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic",
+"link": "https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/",
+"summary": "KSB, the Frankenthal-based pump and valve manufacturer, has acquired full ownership of ai-omatic solutions, a Hamburg-based AI startup working on predictive maintenance. The deal makes KSB the sole owner, following KSB’s initial investment …",
+"published": 1798618439.0
+},
+{
+"source": "EU-Startups",
+"title": "UK-based System C brings in Carlyle as investor, with CVC keeping majority stake",
+"link": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
+"summary": "System C, a UK-based provider of health and social care software, has added global investment firm Carlyle as an investor. According to a company statement, Carlyle will provide both debt and equity to support System C’s growth strategy, wh…",
+"published": 1798615732.0
+},
 {
 "source": "SiliconANGLE",
 "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",

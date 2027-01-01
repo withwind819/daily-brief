@@ -1,8 +1,141 @@
 {
 "date": "2026-12-31",
-"total": 36,
+"total": 114,
 "categories": {
 "AI": [
+{
+"source": "InfoQ 中国",
+"title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+"link": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798757626.0
+},
+{
+"source": "InfoQ 中国",
+"title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+"link": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798757074.0
+},
+{
+"source": "InfoQ 中国",
+"title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+"link": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798744723.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+"link": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798744704.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+"link": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798743871.0
+},
+{
+"source": "InfoQ 中国",
+"title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+"link": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798740997.0
+},
+{
+"source": "InfoQ 中国",
+"title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+"link": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798740495.0
+},
+{
+"source": "InfoQ 中国",
+"title": "一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布",
+"link": "https://www.infoq.cn/video/YMwpz8oZa6auBxYfZC7i?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798739652.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
+"link": "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798737830.0
+},
+{
+"source": "InfoQ 中国",
+"title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+"link": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798734643.0
+},
+{
+"source": "InfoQ 中国",
+"title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
+"link": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798728537.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+"link": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798725600.0
+},
+{
+"source": "The Decoder",
+"title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+"link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+"summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #…",
+"published": 1798725596.0
+},
+{
+"source": "The Decoder",
+"title": "Claude made a biology problem more complicated than it needed to be, critics say",
+"link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+"summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build…",
+"published": 1798723872.0
+},
+{
+"source": "InfoQ 中国",
+"title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+"link": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798722000.0
+},
+{
+"source": "The Decoder",
+"title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+"link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+"summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article…",
+"published": 1798720409.0
+},
+{
+"source": "InfoQ 中国",
+"title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
+"link": "https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798718400.0
+},
+{
+"source": "InfoQ 中国",
+"title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
+"link": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798716131.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+"link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+"summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says …",
+"published": 1798715275.0
+},
 {
 "source": "InfoQ 中国",
 "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
@@ -25,14 +158,336 @@
 "published": 1798711200.0
 },
 {
+"source": "The Decoder",
+"title": "Washington's latest encryption warning names the algorithms companies should replace first",
+"link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+"summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want …",
+"published": 1798710957.0
+},
+{
 "source": "InfoQ 中国",
 "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
 "link": "https://www.infoq.cn/article/sO7irahYBCZD4916Q8iB?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798707600.0
+},
+{
+"source": "量子位",
+"title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+"link": "https://www.qbitai.com/2026/12/520277.html",
+"summary": "",
+"published": 1798688483.0
+},
+{
+"source": "量子位",
+"title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+"link": "https://www.qbitai.com/2026/12/520260.html",
+"summary": "让前沿模型真正服务于生产",
+"published": 1798687013.0
 }
 ],
 "科技": [
+{
+"source": "爱范儿",
+"title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+"link": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "依旧力大飞砖#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798761041.0
+},
+{
+"source": "爱范儿",
+"title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+"link": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "云备份，来得有点晚#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798758030.0
+},
+{
+"source": "TechCrunch",
+"title": "AI is coming up with math that even experts find strange",
+"link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+"summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+"published": 1798745278.0
+},
+{
+"source": "The Verge",
+"title": "What made California storms bad enough to postpone the Rose Parade",
+"link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+"summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flo…",
+"published": 1798745094.0
+},
+{
+"source": "TechCrunch",
+"title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+"link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+"summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+"published": 1798741800.0
+},
+{
+"source": "TechCrunch",
+"title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+"link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+"summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+"published": 1798740803.0
+},
+{
+"source": "TechCrunch",
+"title": "The next wave of fusion power startups promises to do it cheaper and faster",
+"link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+"summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+"published": 1798733400.0
+},
+{
+"source": "TechCrunch",
+"title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+"link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+"summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+"published": 1798732800.0
+},
+{
+"source": "Solidot",
+"title": "4chan 全站限制色情内容",
+"link": "https://www.solidot.org/story?sid=86312",
+"summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
+"published": 1798729856.0
+},
+{
+"source": "Solidot",
+"title": "职业经理人担任 CEO 的企业更可能降低薪水",
+"link": "https://www.solidot.org/story?sid=86311",
+"summary": "马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。聘请商科背景管理者的企业，其发展趋势并无特殊之处，且在任命后并未实现更高的产出、投资或就业增长。研究人员证实上述影响具有因果关系，商科背景管理者上任后，企业改变了租金分享（rent-sharing）实践，原因是商科背景管理…",
+"published": 1798729371.0
+},
+{
+"source": "Solidot",
+"title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
+"link": "https://www.solidot.org/story?sid=86310",
+"summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统计显示，截至今年 5 月，浏览器选择屏为它带来了逾 600 万新用户。Mozil…",
+"published": 1798728337.0
+},
+{
+"source": "Solidot",
+"title": "卫星图像展示厄尔尼诺的全球影响",
+"link": "https://www.solidot.org/story?sid=86308",
+"summary": "正在发生的厄尔尼诺现象被认为是有记录以来最强的，其影响在卫星图像中也清晰可见。在厄尔尼诺现象期间，温暖的海水会在东太平洋聚集。这会导致世界一部分地区干旱加剧，另一部分地区降雨量增加，同时也推高了全球气温。在气候变化的影响叠加下，厄尔尼诺现象可能会使 2027 年成为有记录以来最热的一年。NASA 卫星的监视显示，中太平洋地区的叶绿素含量急剧下降，反映了过去一年浮游植物数量的减少。厄尔尼诺会削弱信风，而信风会将深海中较冷且富含营养的海水带至表层。营养物质的流失会抑制浮游植物的生…",
+"published": 1798723217.0
+},
+{
+"source": "The Verge",
+"title": "2026: a year in art on The Verge",
+"link": "https://www.theverge.com/tech/1063368/art-2026-best",
+"summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden …",
+"published": 1798722000.0
+},
+{
+"source": "36氪",
+"title": "热门中概股美股盘前多数走强，名创优品涨超3%",
+"link": "https://36kr.com/newsflashes/4136135660185094?f=rss",
+"summary": "36氪获悉，热门中概股美股盘前多数走强，截至发稿，名创优品涨超3%，哔哩哔哩涨超2%，阿里巴巴涨0.76%，京东涨0.38%，网易涨0.16%；老虎证券跌超1%，拼多多跌0.41%。",
+"published": 1798721686.0
+},
+{
+"source": "36氪",
+"title": "美股大型科技股盘前普跌，谷歌跌超1%",
+"link": "https://36kr.com/newsflashes/4136133454866185?f=rss",
+"summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，Meta跌0.81%，特斯拉跌0.71%，微软跌0.55%，苹果跌0.34%，奈飞跌0.3%。",
+"published": 1798721551.0
+},
+{
+"source": "36氪",
+"title": "工行副行长张伟武调任进出口银行党委委员，拟任副行长",
+"link": "https://36kr.com/newsflashes/4136121577580291?f=rss",
+"summary": "中国工商银行12月31日发布公告称，副行长张伟武因工作变动，于2026年12月31日提交辞呈，辞去副行长职务。另据中国进出口银行（以下简称“口行”），12月31日，中国进出口银行党委书记、董事长陈怀宇，党委副书记、行长王春英，党委委员张伟武，党委委员、副行长陈斌，董事会秘书许波一行先后来到运营管理部、财务会计部，听取部门工作汇报，看望慰问工作在年终决算一线的干部员工，向大家致以新年问候。该消息显示，张伟武已任口行党委委员，据悉，待履行相关程序后，张伟武将正式出任口行副行长一职…",
+"published": 1798720826.0
+},
+{
+"source": "36氪",
+"title": "超图软件：2026年新签涉AI技术/产品订单1.7亿元",
+"link": "https://36kr.com/newsflashes/4136113803404803?f=rss",
+"summary": "36氪获悉，超图软件公告，截至披露日，公司2026年新签涉AI技术/产品订单1.7亿元，同比增长47.5%，相关订单涉及公司自然资源、住建、水利、能源、机场等业务领域，涉及国内以及海外市场。",
+"published": 1798720352.0
+},
+{
+"source": "36氪",
+"title": "国产商用飞机C909和C919载客超5000万人次",
+"link": "https://36kr.com/newsflashes/4136109678241287?f=rss",
+"summary": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。（央视新闻）",
+"published": 1798720100.0
+},
+{
+"source": "36氪",
+"title": "北京中科信半导体股份有限公司科创板IPO获受理",
+"link": "https://36kr.com/newsflashes/4136109359671049?f=rss",
+"summary": "36氪获悉，据上交所，北京中科信半导体股份有限公司科创板IPO获受理，公司拟融资金额30亿元。",
+"published": 1798720081.0
+},
+{
+"source": "36氪",
+"title": "果栗智造（上海）技术股份有限公司科创板IPO获受理",
+"link": "https://36kr.com/newsflashes/4136103715251970?f=rss",
+"summary": "36氪获悉，据上交所，果栗智造（上海）技术股份有限公司科创板IPO获受理，公司拟融资金额14.86亿元。",
+"published": 1798719736.0
+},
+{
+"source": "36氪",
+"title": "CoreWeave信贷利差从逾1200个基点回落至928个基点，融资压力有所缓解",
+"link": "https://36kr.com/newsflashes/4136086714115843?f=rss",
+"summary": "AI云服务商CoreWeave信贷利差出现回落。Carson Investment Research数据显示，截至12月29日，CoreWeave五日中位数债券利差已降至928个基点，较2026年末高点的逾1200个基点明显收窄。近期，CoreWeave通过股票及认股权证发行筹集约30亿美元，并获得Meta支持的43.5亿美元项目贷款，流动性有所改善。不过，其信贷利差仍显著高于大型科技公司，融资成本及巨额资本开支压力仍值得关注。（财联社）",
+"published": 1798718698.0
+},
+{
+"source": "36氪",
+"title": "李强主持召开国务院常务会议",
+"link": "https://36kr.com/newsflashes/4136082243708675?f=rss",
+"summary": "国务院总理李强12月31日主持召开国务院常务会议，部署“两重”建设有关工作，听取安全生产治本攻坚三年行动收官情况汇报，研究新就业群体参加社会保险有关工作，听取深化供销合作社综合改革情况汇报。会议指出，要牢牢把握“两重”建设战略定位，加强与“十五五”规划重大工程和“六张网”建设统筹衔接，为推进中国式现代化夯实基础。要优化“两重”建设实施方式，强化部门间统筹协调，完善全链条管理，加快项目建设和资金拨付。要更好发挥“两重”建设带动作用，有效激发民间投资活力，在项目建设中积极吸纳就业…",
+"published": 1798718426.0
+},
+{
+"source": "The Verge",
+"title": "2026’s biggest power play",
+"link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+"summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet…",
+"published": 1798718400.0
+},
+{
+"source": "The Verge",
+"title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+"link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+"summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches fro…",
+"published": 1798718400.0
+},
+{
+"source": "爱范儿",
+"title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+"link": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "逃离数字，买回「麻烦」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798716030.0
+},
+{
+"source": "爱范儿",
+"title": "荷兰拒绝 AI 眼镜",
+"link": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798715408.0
+},
+{
+"source": "爱范儿",
+"title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+"link": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "用 iPhone，给 iPhone 写 App#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798715104.0
+},
+{
+"source": "少数派",
+"title": "新玩意 258｜少数派的编辑们最近买了啥？",
+"link": "https://sspai.com/post/122084",
+"summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+"published": 1798712985.0
+},
+{
+"source": "Solidot",
+"title": "朗兰兹纲领可能已部分解决",
+"link": "https://www.solidot.org/story?sid=86305",
+"summary": "一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数学的大统一理论，它是数学中一系列影响深远的构想，联系数论、代数几何与约化群表示理论。MIT 数学家 Andrew Sutherland 对证明手稿的验证目前尚未…",
+"published": 1798712203.0
+},
+{
+"source": "36氪",
+"title": "不追热点的户外品牌，靠什么吸引户外人？",
+"link": "https://36kr.com/p/4135956935911174?f=rss",
+"summary": "这几年的户外市场，热闹非凡。 逛一圈户外店，或者刷一刷社交平台，很多人都有类似的感觉：冲锋衣的版型越看越像，品牌讲的故事也大同小异。一个品类刚火起来，各家几乎同时上架相近的产品。开店节奏、流量投放和上新频率，成了许多品牌互相比较的指标。 在这样的市场环境中，可隆选择了一条相对独立的经营路径。围绕中国消费者的需求，品牌从产品企划、渠道布局到零售服务和社群运营，逐步建立起自己的经营体系。它关注产品的品质与设计，也在意消费者从认识品牌、选购产品到走进户外的完整体验。 对可隆来说，经…",
+"published": 1798711063.0
+},
+{
+"source": "36氪",
+"title": "2027年，很可能是AI游戏元年？| 游戏风向标",
+"link": "https://36kr.com/p/4135869922961152?f=rss",
+"summary": "文 | 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。 2月2日，OpenAI发布编程工具Codex的桌面应用，曾拿一款叫《Voxel Velocity》的卡丁车游戏作为样例。而12月19日，开发者社区LINUX DO上一位叫「花色毛衣」的网友，也晒了一段八人同屏飙车的演示。 他以前没设计过游戏，这回想趁过年，跟家里人挤在一块儿玩。这俩游戏除了对手分别是电脑和玩家，其他设计几乎不存在太大差别。考虑到操作问题，花色毛衣让AI额外设计了一套功能：大家掏出…",
+"published": 1798708309.0
+},
+{
+"source": "36氪",
+"title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板第187期",
+"link": "https://36kr.com/p/4069176073343879?f=rss",
+"summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第187期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购垣信老股份额（预期估值面议） 交易价格：预期估值面议 资…",
+"published": 1798707820.0
+},
+{
+"source": "36氪",
+"title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
+"link": "https://36kr.com/p/3989837206338560?f=rss",
+"summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期…",
+"published": 1798707781.0
+},
+{
+"source": "36氪",
+"title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+"link": "https://36kr.com/p/3929011297746054?f=rss",
+"summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第185期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期…",
+"published": 1798707733.0
+},
+{
+"source": "爱范儿",
+"title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+"link": "https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "独一无二的车王，和他独一无二的车。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798706505.0
+},
+{
+"source": "Solidot",
+"title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
+"link": "https://www.solidot.org/story?sid=86304",
+"summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加密技术名单，其中包括：DSA（Digital Signature Algorithm），已弃用的 Diffie-Hellman（DH）参数组（如 IKE 第 22、2…",
+"published": 1798705129.0
+},
+{
+"source": "少数派",
+"title": "告别 2026，用这些数据回顾这一年",
+"link": "https://sspai.com/post/121840",
+"summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+"published": 1798703926.0
+},
+{
+"source": "Solidot",
+"title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+"link": "https://www.solidot.org/story?sid=86303",
+"summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的高层得知 SpaceX 工程师的行为程度时，他们向 SpaceX 的领导层提出了…",
+"published": 1798701259.0
+},
+{
+"source": "36氪",
+"title": "盒马成了这届年轻人的「仪式感供应商」",
+"link": "https://36kr.com/p/4135772565415688?f=rss",
+"summary": "撰文｜芋头 当朋友圈被各类“年度报告”刷屏的时候，意味着一年又快要过去了。 不知道你有没有发现：今年刷到的报告变“小”了，少了精确到小数点后两位的统计数字，更多的是一些小事： 深夜三点听到的一首歌、把每天刷的帖子写成一首诗、给自己做出了一顿漂亮饭、给小猫织了一件毛衣、给家里换了新的布置……越来越多具体的“小事”成了年轻人的“年度高光时刻”。 周末的小火锅，在盒马鲜生一站购齐 “大水大睡理论”影响下的年轻人，逐渐脱离那些“看起来很隆重”的里程碑数字，不再纠结于0点0分那一刻的跨…",
+"published": 1798699741.0
+},
+{
+"source": "Solidot",
+"title": "新浏览器 Ladybird 释出首个 Windows 版本",
+"link": "https://www.solidot.org/story?sid=86302",
+"summary": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版本相同的引擎，使用 Direct3D 页面渲染，GPU 视频解码，在沙盒环境运行网页内容。它还集成了拼写检查、媒体控制等 …",
+"published": 1798698642.0
+},
+{
+"source": "爱范儿",
+"title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+"link": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798698444.0
+},
+{
+"source": "爱范儿",
+"title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+"link": "https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "手机「养老」也有代价#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798690291.0
+},
+{
+"source": "36氪",
+"title": "200元/盒的国产流感新药，比想象中降价更快",
+"link": "https://36kr.com/p/4134576327943681?f=rss",
+"summary": "文丨刘凌果 胡香赟 编辑丨海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后，往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价…",
+"published": 1798688612.0
+},
 {
 "source": "36氪",
 "title": "工信部：到2030年深化重点领域标准推广应用，制修订标准1000项以上",
@@ -53,6 +508,13 @@
 "link": "https://36kr.com/newsflashes/4135558790358791?f=rss",
 "summary": "今天了解到，为规范强制性产品认证机构和实验室管理，保障强制性产品认证制度有效实施，市场监管总局修订公布《强制性产品认证机构和实验室管理办法》，自2027年2月1日起施行。《办法》围绕严格指定条件、细化从业规范、健全监管机制、强化责任追究等内容进行修订完善，进一步强化强制性产品认证全链条监管，筑牢产品质量安全防线。（央视新闻）",
 "published": 1798686476.0
+},
+{
+"source": "少数派",
+"title": "城市漫游指南：在神户、在山与海之间散步",
+"link": "https://sspai.com/post/121822",
+"summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
+"published": 1798686295.0
 },
 {
 "source": "36氪",
@@ -123,6 +585,13 @@
 "link": "https://36kr.com/newsflashes/4135516923668226?f=rss",
 "summary": "韩国央行周四表示，受耐用消费品和个人服务价格上涨的影响，预计下个月消费者价格通胀率将维持在3%左右。韩国央行副行长李智浩（Lee Ji-ho）在评估通胀走势的会议上表示：“12月份，随着加工食品价格上涨以及核心商品和服务价格持续攀升，消费者价格进一步走高；不过，受政府主导的油价上限下调影响，石油产品价格的涨幅有所放缓。预计明年1月份的消费者价格涨幅将维持在3%左右的高位，这主要是由耐用消费品和个人服务等领域的核心通胀所推动的。”（新浪财经）",
 "published": 1798683921.0
+},
+{
+"source": "爱范儿",
+"title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+"link": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+"summary": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+"published": 1798683752.0
 },
 {
 "source": "36氪",
@@ -231,6 +700,83 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "Datadog confirms leaked employee credentials gave hackers access to partner accounts",
+"link": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/",
+"summary": "Observability and security platform company Datadog Inc. today confirmed that the leaked credentials of an employee gave hackers access to accounts belonging to a small number of its partners. Citing The Information, which first broke the n…",
+"published": 1798757961.0
+},
+{
+"source": "SiliconANGLE",
+"title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+"link": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+"summary": "Elon Musk’s artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for the new…",
+"published": 1798756514.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+"link": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+"summary": "Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wro…",
+"published": 1798751359.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+"link": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+"summary": "Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The…",
+"published": 1798745607.0
+},
+{
+"source": "EU-Startups",
+"title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)",
+"link": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31/",
+"summary": "This article is visible for CLUB members only. If you are already a member but don’t see the content of this article, please login here. If you’re not a CLUB member yet, but you’d like to read members-only content like this one, have unrest…",
+"published": 1798732593.0
+},
+{
+"source": "SiliconANGLE",
+"title": "Is anthropomorphism skewing our understanding of AI risks?",
+"link": "https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/",
+"summary": "As large language models push the frontier of technical sophistication, they drive concerns about inherent dangers in the technology. Discussions of such risks from artificial intelligence have overwhelmed the blogosphere. AI hallucinates! …",
+"published": 1798732266.0
+},
+{
+"source": "EU-Startups",
+"title": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
+"link": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
+"summary": "London-based CleanTech startup Arenko, which develops software to optimise battery energy storage and renewable energy assets, has raised approximately €3.8 million (£3.24 million) through a new share issuance, according to filings reviewed…",
+"published": 1798728741.0
+},
+{
+"source": "EU-Startups",
+"title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+"link": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+"summary": "Vocals, a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone, has raised €1.3 million in a pre-Seed funding round. The round was led by Abac Nest Ventures, the venture arm of Aba…",
+"published": 1798718766.0
+},
+{
+"source": "EU-Startups",
+"title": "Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX",
+"link": "https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/",
+"summary": "SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx confirmed that peopleIX, which had ra…",
+"published": 1798710338.0
+},
+{
+"source": "EU-Startups",
+"title": "Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology",
+"link": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/",
+"summary": "intoDNA, a Krakow-based BioTech company providing biopharma and clinicians with decision-grade insights into DNA damage and repair biology, has raised €1 million. The early-stage funding came from Bitspiration VC through its Bitspiration Bi…",
+"published": 1798704069.0
+},
+{
+"source": "EU-Startups",
+"title": "French MedTech IMPLANET secures about €4.1 million for working capital and international expansion",
+"link": "https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/",
+"summary": "IMPLANET, a French MedTech company that makes orthopaedic surgery implants and distributes medical equipment, has secured approximately €4.1 million. The raise came through two financing transactions, combining a €2.7 million loan from Chin…",
+"published": 1798699041.0
+},
 {
 "source": "SiliconANGLE",
 "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",

@@ -1,8 +1,78 @@
 {
 "date": "2027-01-01",
-"total": 20,
+"total": 62,
 "categories": {
 "AI": [
+{
+"source": "HN AI 热门",
+"title": "Detecting speech without AI in just 18 KiB of C",
+"link": "https://arxiv.org/abs/2612.49265",
+"summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 158 # Comments: 30",
+"published": 1798836843.0
+},
+{
+"source": "The Decoder",
+"title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+"link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+"summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single atta…",
+"published": 1798823570.0
+},
+{
+"source": "HN AI 热门",
+"title": "Crusader Kings III and AI Use",
+"link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+"summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 104 # Comments: 145",
+"published": 1798820672.0
+},
+{
+"source": "The Decoder",
+"title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+"summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launche…",
+"published": 1798819311.0
+},
+{
+"source": "HN AI 热门",
+"title": "The frustrations of Show HN in the AI age",
+"link": "https://timjansen.id/p/feed/post/21",
+"summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 304 # Comments: 192",
+"published": 1798818140.0
+},
+{
+"source": "HN AI 热门",
+"title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+"link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+"summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 436 # Comments: 387",
+"published": 1798815889.0
+},
+{
+"source": "The Decoder",
+"title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+"link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+"summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Fo…",
+"published": 1798815512.0
+},
+{
+"source": "HN AI 热门",
+"title": "Ask HN: What tools are you using to avoid AI lock in?",
+"link": "https://news.ycombinator.com/item?id=51147014",
+"summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people a…",
+"published": 1798812739.0
+},
+{
+"source": "HN AI 热门",
+"title": "Ask HN: What career will you switch to when AI replaces developers?",
+"link": "https://news.ycombinator.com/item?id=51146328",
+"summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 431 # Comments: 910",
+"published": 1798808689.0
+},
+{
+"source": "InfoQ 中国",
+"title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+"link": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798804800.0
+},
 {
 "source": "InfoQ 中国",
 "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
@@ -16,9 +86,226 @@
 "link": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
 "summary": "点击查看原文>",
 "published": 1798797600.0
+},
+{
+"source": "The Decoder",
+"title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+"link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+"summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in p…",
+"published": 1798794107.0
+},
+{
+"source": "The Decoder",
+"title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+"link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+"summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally s…",
+"published": 1798790471.0
+},
+{
+"source": "HN AI 热门",
+"title": "AI isn't out of control. Its CEOs are",
+"link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+"summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 194 # Comments: 49",
+"published": 1798766418.0
+},
+{
+"source": "InfoQ 中国",
+"title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+"link": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+"summary": "点击查看原文>",
+"published": 1798762320.0
 }
 ],
 "科技": [
+{
+"source": "The Verge",
+"title": "Plaud says a hacker may have accessed your private recordings and conversations",
+"link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually a…",
+"published": 1798837711.0
+},
+{
+"source": "The Verge",
+"title": "Google raises Pixel 11 prices by up to $350",
+"link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+"summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base P…",
+"published": 1798826612.0
+},
+{
+"source": "TechCrunch",
+"title": "How to regain control of your feed if you’re sticking with social media",
+"link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+"summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+"published": 1798826400.0
+},
+{
+"source": "TechCrunch",
+"title": "SPACs are back, and robot makers are lining up to use them",
+"link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+"summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+"published": 1798822800.0
+},
+{
+"source": "The Verge",
+"title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+"summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we…",
+"published": 1798822607.0
+},
+{
+"source": "36氪",
+"title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
+"link": "https://36kr.com/p/4137741513877249?f=rss",
+"summary": "文 | 樊舒琪 编辑 | 李勤 36氪从多位产业人士处了解到，华为与上汽集团的合作的鸿蒙智行品牌—尚界将有所调整，双方将采用轻量化的模式合作。 与问界的调整类似，未来尚界车型的产品定义、产品设计、渠道零售、服务体系将由上汽集团主导，部分车型的品牌营销，华为还会深度参与。有知情人士透露，这一调整最终于本周初敲定。 尚界是上汽与华为通过智选车模式联合打造的汽车品牌。智选车模式又称鸿蒙智行模式，在这种合作模式下，华为深度参与乃至主导整车的产品定义、品牌营销与渠道。 携科技圈的粉丝基…",
+"published": 1798819712.0
+},
+{
+"source": "36氪",
+"title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
+"link": "https://36kr.com/p/4137736861886209?f=rss",
+"summary": "文 | 樊舒琪 编辑 李勤 36氪独家了解到，今日，博世智能驾控（XC）中国区总裁吴永桥，面向事业部全员发布了一封信。信中，吴永桥总结，2026年是博世XC中国区核心业务持续突破的一年。一些量化指标可以佐证吴永桥这一论断：2026年，博世XC中国区销售额同比增长 8%，创历史新高；新项目获取额达到年度目标的 145%。除此之外，36氪了解到，博世XC中国区销售额首次突破百亿，创内部新高。不过，在吴永桥看来，眼下仍未到可以松懈的时候，明年汽车行业的挑战还会更复杂。 从宏观层面来…",
+"published": 1798819524.0
+},
+{
+"source": "Solidot",
+"title": "2026 年可能是程序员停止手写代码的第一年",
+"link": "https://www.solidot.org/story?sid=86317",
+"summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，…",
+"published": 1798816061.0
+},
+{
+"source": "Solidot",
+"title": "英国对未成年人的终身禁烟令正式生效",
+"link": "https://www.solidot.org/story?sid=86316",
+"summary": "英国禁止向任何在 2009 年 1 月 1 日及之后出生的人出售香烟的法律正式生效。从 2027 年 1 月 1 日起，年满 18 岁的年轻人将永远无法合法购买香烟或烟草制品，这是英国政府打造无烟一代计划的一部分。英国政府表示，禁令将保护后代，到本世纪末，有望预防数十万例中风、肺癌以及与吸烟相关的死亡病例，同时还能减轻医疗服务体系的压力。支持者称这是一项具有里程碑意义的法律，而反对者则认为它不自由。该禁令不适用于电子烟。",
+"published": 1798814264.0
+},
+{
+"source": "Solidot",
+"title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+"link": "https://www.solidot.org/story?sid=86315",
+"summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；…",
+"published": 1798813640.0
+},
+{
+"source": "Solidot",
+"title": "新疆 MERS 一患者家属抗体呈阳性",
+"link": "https://www.solidot.org/story?sid=86314",
+"summary": "WHO 更新了报告，新疆 MERS 一确诊患者家属的抗体呈阳性，但无症状，也无动物接触史或外出旅行史。去年底，中国向 WHO 通报乌鲁木齐确诊三例 MERS 病例，三人都有基础病，其中一人已死亡。三名确诊病例在症状出现前 14 天内均无国际旅行史，也未离开过乌鲁木齐市，未接触过骆驼或相关产品。WHO 称，病例一为男性，年龄在 50-59 岁之间，2026 年 11 月 12 日出现症状，11 月 21 日入住医院，11 月 30 日检出 MERS-CoV 病毒，该患者已康复。…",
+"published": 1798813066.0
+},
+{
+"source": "The Verge",
+"title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+"link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+"summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings fr…",
+"published": 1798812000.0
+},
+{
+"source": "Solidot",
+"title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+"link": "https://www.solidot.org/story?sid=86313",
+"summary": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然也能被人类欺骗。利用原本用于对付人类的社会工程技术，这位网友成功套取了机器人的 API 密钥，利用密钥登录了控制面板，发现界面语言是俄语，整个运作看起来相当复杂…",
+"published": 1798810918.0
+},
+{
+"source": "The Verge",
+"title": "Meet the new tech laws of 2027",
+"link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+"summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds f…",
+"published": 1798808400.0
+},
+{
+"source": "The Verge",
+"title": "What to expect at CES 2027",
+"link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+"summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best p…",
+"published": 1798808400.0
+},
+{
+"source": "少数派",
+"title": "本周看什么 | 最近值得一看的 9 部作品",
+"link": "https://sspai.com/post/122079",
+"summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文",
+"published": 1798794000.0
+},
+{
+"source": "36氪",
+"title": "今天全社会跨区域人员流动量预计20553万人次",
+"link": "https://36kr.com/newsflashes/4137253077362179?f=rss",
+"summary": "记者从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。其中：铁路客运量预计1888万人次，环比增长9.6%，同比增长1.7%。公路人员流动量预计18423万人次，环比增长1.4%。水路客运量预计63万人次，环比增长11.2%。民航客运量预计179万人次。（央视新闻）",
+"published": 1798789888.0
+},
+{
+"source": "36氪",
+"title": "我国完成万米级浮空风电试验验证",
+"link": "https://36kr.com/newsflashes/4137175671842563?f=rss",
+"summary": "今天（1月1日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。浮空风电系统，是通过充氦浮空平台将发电模块送至高空，利用涵道风轮发电机组捕获稳定强风进行发电，并通过电缆将电能传输至地面。此次云川10000项目试验，最大驻空海拔10017米，刷新系留浮空器稳定驻空高度纪录。试验全面检验了平台运行稳定性与系统可靠性，还同步采集了4000米至10000米高度层的风场参数与气象数据，为后续技术迭代积累了一…",
+"published": 1798786841.0
+},
+{
+"source": "36氪",
+"title": "美国再次批准太空数据中心项目",
+"link": "https://36kr.com/newsflashes/4137175300122120?f=rss",
+"summary": "美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。此前，该委员会已批准美国太空探索技术公司建设太空数据中心。据美国媒体报道，美国联邦通信委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。（新华社）",
+"published": 1798785140.0
+},
+{
+"source": "36氪",
+"title": "金饰克价结束连跌，周生生单日上涨18元",
+"link": "https://36kr.com/newsflashes/4137121024058889?f=rss",
+"summary": "国内品牌金饰克价今日集体上调，此前已连跌4天。周生生金饰克价报1076元，单日上涨18元；老凤祥足金饰品克价报1075元，单日上涨15元；周大福金饰克价报1075元，单日上涨13元。（财联社）",
+"published": 1798783746.0
+},
+{
+"source": "36氪",
+"title": "巴斯夫印度农业业务分拆方案于今日正式生效",
+"link": "https://36kr.com/newsflashes/4137120013870857?f=rss",
+"summary": "巴斯夫印度公司（BASF India Limited）拆分其农业解决方案业务的计划于今日（2027年1月1日）正式生效。根据安排方案，该农业业务已剥离并入独立实体巴斯夫农业解决方案印度有限公司（BASIL）。巴斯夫印度合资格股东将按1：1的比例获配新公司股份，BASIL随后将在印度孟买证券交易所（BSE）和国家证券交易所（NSE）独立挂牌上市。（新浪财经）",
+"published": 1798782841.0
+},
+{
+"source": "36氪",
+"title": "极氪：2026交付新车超38万辆，同比增长70.4%",
+"link": "https://36kr.com/newsflashes/4137118957954823?f=rss",
+"summary": "36氪获悉，极氪2026年全年交付新车381927辆，同比增长70.4%。全年海外销量超12万辆，同比增长超360%。",
+"published": 1798781702.0
+},
+{
+"source": "36氪",
+"title": "蔚来：2026年全年共交付新车404451台",
+"link": "https://36kr.com/newsflashes/4137077185292032?f=rss",
+"summary": "36氪获悉，2026年12月，蔚来公司交付新车35581台。其中，蔚来品牌交付17280台；乐道品牌交付新车7401台；firefly萤火虫品牌交付新车10900台，同比增长53.9%，连续四个月创历史新高。2026年第四季度，蔚来公司交付新车104150台。2026年全年，蔚来公司共交付新车404451台，创历史新高，同比增长24.1%。截至目前，蔚来公司已累计交付新车1402043台。",
+"published": 1798779152.0
+},
+{
+"source": "36氪",
+"title": "三峡枢纽2026年通过量达1.64亿吨",
+"link": "https://36kr.com/newsflashes/4137027419268865?f=rss",
+"summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创历史新高。（央视新闻）",
+"published": 1798778090.0
+},
+{
+"source": "36氪",
+"title": "鸿蒙智行：全年交付47.6万台，累计交付达167万台",
+"link": "https://36kr.com/newsflashes/4137026756912902?f=rss",
+"summary": "36氪获悉，据鸿蒙智行消息，鸿蒙智行2026年12月交付38930台，全系成交均价近42万元，创年内新高；全年交付47.6万台，累计交付达167万台。",
+"published": 1798776074.0
+},
+{
+"source": "36氪",
+"title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
+"link": "https://36kr.com/newsflashes/4136994610832905?f=rss",
+"summary": "Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，确保用户在使用产品时不仅能够构建未来，也能感到安全和支持。为此，他列出了接下来几天到几周内用户可以期待的举措：…",
+"published": 1798775251.0
+},
+{
+"source": "36氪",
+"title": "民用无人机唯一产品识别码国标今起实施",
+"link": "https://36kr.com/newsflashes/4136995762808576?f=rss",
+"summary": "《民用无人驾驶航空器唯一产品识别码》强制性国家标准今天起正式实施。该标准将民用无人机的唯一产品识别码设定为20位字符，并根据生产主体的不同，对于制造商生产的无人机和个人组装或拼装的无人机，分两种情况规定了编码结构。同时，标准明确规定，在我国境内生产、销售、使用的民用无人机，均须在民用无人机产品信息系统上进行登记备案。另外，标准在无人机存储和安全方面，无人机飞行过程中识别码的报送和广播也作出了规定。（央视新闻）",
+"published": 1798774182.0
+},
 {
 "source": "36氪",
 "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
@@ -119,6 +406,13 @@
 }
 ],
 "创投": [
+{
+"source": "SiliconANGLE",
+"title": "2027 will be the year of the AI backlash",
+"link": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+"summary": "A relatively slow week closing out 2026 left room for a lot of people to muse on how artificial intelligence will be less humanity’s big opportunity in 2027 than its biggest challenge. And it’s one that by most accounts we’re unprepared to …",
+"published": 1798817456.0
+},
 {
 "source": "SiliconANGLE",
 "title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
